@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tangents and Normals – A-Level Maths Printable Cheat Sheet</title>
+<meta name="description" content="Printable A-Level Maths revision notes for Tangents and Normals: key formulas, 7 SymPy-verified worked examples, common exam mistakes, and practice question.">
+<link rel="canonical" href="https://yuxinshiu63.github.io/alevel-maths-sheets/topics/tangents-and-normals.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Tangents and Normals – A-Level Maths Cheat Sheet", "educationalLevel": "A-Level", "learningResourceType": "Study Guide", "description": "Printable A-Level Maths revision sheet for Tangents and Normals: key formulas, 7 worked examples, common exam mistakes, and practice question.", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<header class="hdr no-print">
+  <div class="wrap hdr-in">
+    <a class="brand" href="../index.html">A-Level Maths Cheat Sheets</a>
+    <nav class="nav">
+      <a href="../index.html">All 25 Topics</a>
+      <a href="../formulas.html">Master Formula Sheet</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+    <div class="crumb no-print"><a href="../index.html">Home</a> / <span>Differentiation</span> / <strong>Tangents and Normals</strong></div>
+    <div class="topic-head">
+      <div>
+        <span class="strand-pill">Differentiation</span>
+        <h1>Tangents and Normals</h1>
+        <p class="sub">A-level Maths · the equations of tangents and normals to curves</p>
+      </div>
+      <button type="button" class="print-btn no-print" onclick="window.print()">Print / Save PDF</button>
+    </div>
+    
+        <section class="key-box">
+          <div class="key-label">KEY FORMULA &amp; EXAM RECIPE</div>
+          <div class="key-formula math">m × <span class="delim">(</span>−<span class="frac"><span class="num">1</span><span class="den">m</span></span><span class="delim">)</span> = −1</div>
+          <p class="recipe">Find the point   →   gradient <span class="math">m</span> from <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span>   →   tangent through the point   →   normal: gradient <span class="math">−<span class="frac"><span class="num">1</span><span class="den">m</span></span></span></p>
+        </section>
+    
+    <section class="card"><h2>The method</h2><div class="m-step"><span class="m-num">1</span><span>Find the point: put <span class="math">x<sub>1</sub></span> into the curve&#x27;s equation to get <span class="math">y<sub>1</sub></span>.</span></div><div class="m-step"><span class="m-num">2</span><span>Differentiate, then substitute <span class="math">x<sub>1</sub></span> into <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span>: that is the tangent&#x27;s gradient <span class="math">m</span>.</span></div><div class="m-step"><span class="m-num">3</span><span>Tangent: the straight line through the point with gradient <span class="math">m</span>.</span></div><div class="m-math math">y−y<sub>1</sub> = m(x−x<sub>1</sub>)</div><div class="m-step"><span class="m-num">4</span><span>Normal: the same formula, with gradient <span class="math">−<span class="frac"><span class="num">1</span><span class="den">m</span></span></span> in place of <span class="math">m</span>.</span></div></section>
+    <section class="sec">
+      <h2>Worked Examples (7 Step-by-Step)</h2>
+      
+        <article class="ex-card">
+          <h3>Example 1 <span class="ex-sub">— tangent to a cubic</span></h3>
+          <p class="q">Find an equation of the tangent to the curve <span class="math">y = x<sup>3</sup>−2x<sup>2</sup> + 1</span> at the point where <span class="math">x = 2</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">y = (2)<sup>3</sup>−2(2)<sup>2</sup> + 1 = 8−8 + 1 = 1</div><div class="cap">Substitute <span class="math">x = 2</span>: the point is <span class="math">(2,1)</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 3x<sup>2</sup>−4x</div><div class="cap">Differentiate each term</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 3(2)<sup>2</sup>−4(2) = 12−8 = 4</div><div class="cap">The gradient at <span class="math">x = 2</span></div></div><div class="step-row"><div class="eq math">y−1 = 4(x−2)</div><div class="cap">Through <span class="math">(2,1)</span> with gradient 4</div></div><div class="step-row final"><div class="eq math">y = 4x−7</div><div class="cap">Expand the bracket, then add 1</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 2 <span class="ex-sub">— a normal with integers</span></h3>
+          <p class="q">Find an equation of the normal to the curve <span class="math">y = 2x<sup>2</sup>−5x + 1</span> at the point where <span class="math">x = 2</span>. Give it with integer coefficients and all its terms on one side, equal to zero.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">y = 2(2)<sup>2</sup>−5(2) + 1 = 8−10 + 1 = −1</div><div class="cap">Substitute <span class="math">x = 2</span>: the point is <span class="math">(2,−1)</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 4x−5</div><div class="cap">Differentiate</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 4(2)−5 = 8−5 = 3</div><div class="cap">The tangent&#x27;s gradient at <span class="math">x = 2</span></div></div><div class="step-row"><div class="eq math">y + 1 = −<span class="frac"><span class="num">1</span><span class="den">3</span></span>(x−2)</div><div class="cap">Normal gradient: <span class="math">−1 ÷  3 = −<span class="frac"><span class="num">1</span><span class="den">3</span></span></span></div></div><div class="step-row"><div class="eq math">3y + 3 = −x + 2</div><div class="cap">Multiply both sides by 3</div></div><div class="step-row final"><div class="eq math">x + 3y + 1 = 0</div><div class="cap">Collect terms. Check <span class="math">(2,−1)</span>: <span class="math">2−3 + 1 = 0</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 3 <span class="ex-sub">— negative and fractional powers</span></h3>
+          <p class="q">Find an equation of the tangent to the curve <span class="math">y = <span class="frac"><span class="num">16</span><span class="den">x</span></span> + <span class="sqrt"><span class="rad">√</span><span class="radicand">x</span></span></span> at the point where <span class="math">x = 4</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">y = <span class="frac"><span class="num">16</span><span class="den">(4)</span></span> + <span class="sqrt"><span class="rad">√</span><span class="radicand">(4)</span></span> = 4 + 2 = 6</div><div class="cap">Substitute <span class="math">x = 4</span>: the point is <span class="math">(4,6)</span></div></div><div class="step-row"><div class="eq math">y = 16x<sup>−1</sup> + x<sup><span class="frac"><span class="num">1</span><span class="den">2</span></span></sup></div><div class="cap">Write each term as a power of <span class="math">x</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = −16x<sup>−2</sup> + <span class="frac"><span class="num">1</span><span class="den">2</span></span>x<sup>−<span class="frac"><span class="num">1</span><span class="den">2</span></span></sup></div><div class="cap">Multiply by the power, then lower the power by one</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = −<span class="frac"><span class="num">16</span><span class="den">(4)<sup>2</sup></span></span> + <span class="frac"><span class="num">1</span><span class="den">2<span class="sqrt"><span class="rad">√</span><span class="radicand">(4)</span></span></span></span> = −1 + <span class="frac"><span class="num">1</span><span class="den">4</span></span> = −<span class="frac"><span class="num">3</span><span class="den">4</span></span></div><div class="cap">The gradient at <span class="math">x = 4</span></div></div><div class="step-row"><div class="eq math">y−6 = −<span class="frac"><span class="num">3</span><span class="den">4</span></span>(x−4)</div><div class="cap">Through <span class="math">(4,6)</span> with gradient <span class="math">−<span class="frac"><span class="num">3</span><span class="den">4</span></span></span></div></div><div class="step-row final"><div class="eq math">y = −<span class="frac"><span class="num">3</span><span class="den">4</span></span>x + 9</div><div class="cap">Expand: <span class="math">−<span class="frac"><span class="num">3</span><span class="den">4</span></span> × (−4) = 3</span>, and <span class="math">3 + 6 = 9</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 4 <span class="ex-sub">— a given gradient</span></h3>
+          <p class="q">Find the two points on the curve <span class="math">y = x<sup>3</sup>−3x + 2</span> where the tangent has gradient 9, that is, where <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 9</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">y = x<sup>3</sup>−3x + 2</div><div class="cap">The curve</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 3x<sup>2</sup>−3</div><div class="cap">Differentiate</div></div><div class="step-row"><div class="eq math">3x<sup>2</sup>−3 = 9</div><div class="cap">The tangent&#x27;s gradient is 9</div></div><div class="step-row"><div class="eq math">3x<sup>2</sup> = 12</div><div class="cap">Add 3 to both sides</div></div><div class="step-row"><div class="eq math">x<sup>2</sup> = 4</div><div class="cap">Divide both sides by 3</div></div><div class="step-row final"><div class="eq math">x = 2&nbsp;<span class="mtext">or</span>&nbsp;−2</div><div class="cap">Both square roots: the points are <span class="math">(2,4)</span> and <span class="math">(−2,0)</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 <span class="ex-sub">— the normal meets the curve</span></h3>
+          <p class="q">Find an equation of the normal to the curve <span class="math">y = x<sup>2</sup>−3x + 4</span> at the point where <span class="math">x = 1</span>, and the point <span class="math">Q</span> where the normal meets the curve again.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 2x−3</div><div class="cap">Differentiate</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 2(1)−3 = −1</div><div class="cap">The tangent&#x27;s gradient at <span class="math">x = 1</span></div></div><div class="step-row"><div class="eq math">y−2 = 1(x−1)</div><div class="cap">Normal gradient: <span class="math">−1 ÷ (−1) = 1</span></div></div><div class="step-row final"><div class="eq math">y = x + 1</div><div class="cap">The normal at <span class="math">x = 1</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 (continued) <span class="ex-sub">— the normal meets the curve</span></h3>
+          <p class="q">The normal to the curve <span class="math">y = x<sup>2</sup>−3x + 4</span> at the point <span class="math">(1,2)</span> is <span class="math">y = x + 1</span>. Find the point <span class="math">Q</span> where the normal meets the curve again.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">y = x + 1</div><div class="cap">The normal at <span class="math">(1,2)</span></div></div><div class="step-row"><div class="eq math">x<sup>2</sup>−3x + 4 = x + 1</div><div class="cap">Where they meet, the <span class="math">y</span> values are equal</div></div><div class="step-row"><div class="eq math">x<sup>2</sup>−4x + 3 = 0</div><div class="cap">Collect terms on one side</div></div><div class="step-row"><div class="eq math">(x−1)(x−3) = 0</div><div class="cap">Factorise</div></div><div class="step-row final"><div class="eq math">x = 1&nbsp;<span class="mtext">or</span>&nbsp;3</div><div class="cap">One root gives <span class="math">(1,2)</span>, the point we started from</div></div><div class="step-row"><div class="eq math">y = 2&nbsp;<span class="mtext">or</span>&nbsp;4</div><div class="cap">On the normal: <span class="math">Q</span> is <span class="math">(3,4)</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 6 (exam-style) <span class="ex-sub">— exam-style triangle</span></h3>
+          <p class="q">The curve <span class="math">C</span> has equation <span class="math">y = x<sup>2</sup>−4x + 7</span>. The tangent and the normal to <span class="math">C</span> at the point <span class="math">P</span> with coordinates <span class="math">(3,4)</span> meet the <span class="math">x</span>-axis at <span class="math">A</span> and <span class="math">B</span>. Find the area of triangle <span class="math">APB</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 2x−4</div><div class="cap">Differentiate</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 2(3)−4 = 2</div><div class="cap">The gradient at <span class="math">P</span></div></div><div class="step-row"><div class="eq math">y−4 = 2(x−3)</div><div class="cap">Tangent through <span class="math">(3,4)</span></div></div><div class="step-row"><div class="eq math">y = 2x−2</div><div class="cap"><span class="math">A</span> is on the <span class="math">x</span>-axis, so <span class="math">A</span> is <span class="math">(1,0)</span></div></div><div class="step-row"><div class="eq math">y−4 = −<span class="frac"><span class="num">1</span><span class="den">2</span></span>(x−3)</div><div class="cap">Normal gradient: <span class="math">−1 ÷  2 = −<span class="frac"><span class="num">1</span><span class="den">2</span></span></span></div></div><div class="step-row"><div class="eq math">x + 2y−11 = 0</div><div class="cap"><span class="math">B</span> is on the <span class="math">x</span>-axis, so <span class="math">B</span> is <span class="math">(11,0)</span></div></div><div class="step-row final"><div class="eq math"><span class="frac"><span class="num">1</span><span class="den">2</span></span> ×  10 ×  4 = 20</div><div class="cap">Base <span class="math">11−1 = 10</span>, height 4: the <span class="math">y</span>-coordinate of <span class="math">P</span></div></div></div>
+        </article>
+    </section>
+    <section class="card page-break"><h2>Common Exam Mistakes to Avoid</h2>
+            <div class="m-pair">
+              <div class="m-title">1.  Tangent to <span class="math">y = x<sup>2</sup> + 1</span> at <span class="math">(2,5)</span></div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">y−5 = 5(x−2)</div><div class="mnote">5 is the <span class="math">y</span>-coordinate, not the gradient</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">y−5 = 4(x−2)</div><div class="mnote">Gradient: <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 2(2) = 4</span></div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">2.  Normal to <span class="math">y = x<sup>3</sup></span> at <span class="math">(1,1)</span></div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">y−1 = <span class="frac"><span class="num">1</span><span class="den">3</span></span>(x−1)</div><div class="mnote">The minus sign is missing</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">y−1 = −<span class="frac"><span class="num">1</span><span class="den">3</span></span>(x−1)</div><div class="mnote">Gradient <span class="math">−1 ÷  3 = −<span class="frac"><span class="num">1</span><span class="den">3</span></span></span></div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">3.  Tangent to <span class="math">y = x<sup>2</sup> + x + 5</span> at <span class="math">(−2,7)</span></div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">y−7 = −3(x−2)</div><div class="mnote">This line misses the point <span class="math">(−2,7)</span></div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">y−7 = −3(x + 2)</div><div class="mnote"><span class="math">x−(−2) = x + 2</span></div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">4.  Normal to <span class="math">y = x<sup>2</sup></span> at <span class="math">(1,1)</span>, cleared of fractions</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">2y−1 = −x + 1</div><div class="mnote">Only <span class="math">y</span> was doubled</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">2y−2 = −x + 1</div><div class="mnote">Double every term: <span class="math">2(y−1) = 2y−2</span></div></div>
+              </div>
+            </div></section>
+    
+        <section class="card practice-card">
+          <h2>Your Turn — Practice Question</h2>
+          <p class="q">Find an equation of the normal to the curve <span class="math">y = x<sup>2</sup> + <span class="frac"><span class="num">8</span><span class="den">x</span></span></span> at the point where <span class="math">x = 2</span>, with integer coefficients and all its terms on one side, equal to zero.</p>
+          <details class="sol-toggle">
+            <summary>Show / Hide Step-by-Step Verified Solution</summary>
+            <div class="steps"><div class="step-row"><div class="eq math">y = (2)<sup>2</sup> + <span class="frac"><span class="num">8</span><span class="den">(2)</span></span> = 4 + 4 = 8</div><div class="cap">Substitute <span class="math">x = 2</span>: the point is <span class="math">(2,8)</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 2x−8x<sup>−2</sup></div><div class="cap">Write <span class="math"><span class="frac"><span class="num">8</span><span class="den">x</span></span></span> as <span class="math">8x<sup>−1</sup></span>, then differentiate</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 2(2)−<span class="frac"><span class="num">8</span><span class="den">(2)<sup>2</sup></span></span> = 4−2 = 2</div><div class="cap">The tangent&#x27;s gradient at <span class="math">x = 2</span></div></div><div class="step-row"><div class="eq math">y−8 = −<span class="frac"><span class="num">1</span><span class="den">2</span></span>(x−2)</div><div class="cap">Normal gradient: <span class="math">−1 ÷  2 = −<span class="frac"><span class="num">1</span><span class="den">2</span></span></span></div></div><div class="step-row final"><div class="eq math">x + 2y−18 = 0</div><div class="cap">Multiply by 2 and collect terms</div></div></div>
+          </details>
+        </section>
+    <nav class="pager no-print"><a href="../index.html">← All 25 Topics</a> <a href="product-and-quotient-rules.html">← The Product and Quotient Rules</a> <a href="implicit-differentiation.html">Implicit Differentiation →</a></nav>
+    
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Companion printable revision notes for <strong>A-Level Maths, Step by Step</strong> · All worked examples verified symbolically with SymPy · Free for students and teachers to print.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Chain Rule – A-Level Maths Printable Cheat Sheet</title>
+<meta name="description" content="Printable A-Level Maths revision notes for The Chain Rule: key formulas, 9 SymPy-verified worked examples, common exam mistakes, and practice question.">
+<link rel="canonical" href="https://yuxinshiu63.github.io/alevel-maths-sheets/topics/chain-rule.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "The Chain Rule – A-Level Maths Cheat Sheet", "educationalLevel": "A-Level", "learningResourceType": "Study Guide", "description": "Printable A-Level Maths revision sheet for The Chain Rule: key formulas, 9 worked examples, common exam mistakes, and practice question.", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<header class="hdr no-print">
+  <div class="wrap hdr-in">
+    <a class="brand" href="../index.html">A-Level Maths Cheat Sheets</a>
+    <nav class="nav">
+      <a href="../index.html">All 25 Topics</a>
+      <a href="../formulas.html">Master Formula Sheet</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+    <div class="crumb no-print"><a href="../index.html">Home</a> / <span>Differentiation</span> / <strong>The Chain Rule</strong></div>
+    <div class="topic-head">
+      <div>
+        <span class="strand-pill">Differentiation</span>
+        <h1>The Chain Rule</h1>
+        <p class="sub">A-level Maths · differentiating a function of a function</p>
+      </div>
+      <button type="button" class="print-btn no-print" onclick="window.print()">Print / Save PDF</button>
+    </div>
+    
+        <section class="key-box">
+          <div class="key-label">KEY FORMULA &amp; EXAM RECIPE</div>
+          <div class="key-formula math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = <span class="frac"><span class="num">dy</span><span class="den">du</span></span> × <span class="frac"><span class="num">du</span><span class="den">dx</span></span></div>
+          <p class="recipe">Differentiate the outside, leave the inside alone, then multiply by the derivative of the inside.</p>
+        </section>
+    <section class="card yt-card no-print"><h2>Watch the Video Lesson</h2><a class="yt-main" href="https://youtu.be/5KNs9hZ5Ja0" target="_blank" rel="noopener">▶ Watch Full Lesson: Chain Rule Explained | A Level Maths</a><div class="yt-shorts"><p class="yt-sub">60-Second Worked Example Shorts:</p><ul><li><a href="https://youtu.be/RbsJRBS9xxE" target="_blank" rel="noopener">⚡ (3x^2+1)^5 | Chain Rule Differentiation Examples</a></li><li><a href="https://youtu.be/bV6lJIPkCyQ" target="_blank" rel="noopener">⚡ 8/√(2x+5) | Chain Rule A Level Maths</a></li><li><a href="https://youtu.be/Sa2dw39QIhY" target="_blank" rel="noopener">⚡ sin^2(3x) | Chain Rule Differentiation Trigonometry</a></li><li><a href="https://youtu.be/qncXANwzBeM" target="_blank" rel="noopener">⚡ y = (x^2−5)^3 | Chain Rule Differentiation A Level Maths</a></li><li><a href="https://youtu.be/L3OA2oIqeCI" target="_blank" rel="noopener">⚡ dV/dt = dV/dr × dr/dt | Connected Rates of Change</a></li><li><a href="https://youtu.be/LVSAF5PH8kQ" target="_blank" rel="noopener">⚡ Your turn: differentiate y = (5-2x)⁶ | The Chain Rule | A-level Maths</a></li><li><a href="https://youtu.be/eW_W1psTQgU" target="_blank" rel="noopener">⚡ Your turn: gradient of y = ln(3x²+1) at x = 1 | The Chain Rule | A-level Maths</a></li></ul></div></section>
+    <section class="card"><h2>The chain rule</h2><div class="m-math math"><span class="frac"><span class="num">δ y</span><span class="den">δ x</span></span> = <span class="frac"><span class="num">δ y</span><span class="den">δ u</span></span> × <span class="frac"><span class="num">δ u</span><span class="den">δ x</span></span></div><div class="m-math math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = <span class="frac"><span class="num">dy</span><span class="den">du</span></span> × <span class="frac"><span class="num">du</span><span class="den">dx</span></span></div><h3 class="m-sub">In words</h3><div class="m-step"><span class="m-num">1</span><span>Differentiate the outside function, leaving the inside alone.</span></div><div class="m-step"><span class="m-num">2</span><span>Multiply by the derivative of the inside.</span></div></section>
+    <section class="sec">
+      <h2>Worked Examples (9 Step-by-Step)</h2>
+      
+        <article class="ex-card">
+          <h3>Example 1 <span class="ex-sub">— a power of a bracket</span></h3>
+          <p class="q">Differentiate <span class="math">y = (3x<sup>2</sup> + 1)<sup>5</sup></span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">u = 3x<sup>2</sup> + 1</div><div class="cap">The inside: let <span class="math">u = 3x<sup>2</sup> + 1</span></div></div><div class="step-row"><div class="eq math">y = u<sup>5</sup></div><div class="cap">The outside: <span class="math">y = u<sup>5</sup></span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">du</span></span> = 5u<sup>4</sup></div><div class="cap">Differentiate the outside</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">du</span><span class="den">dx</span></span> = 6x</div><div class="cap">Differentiate the inside</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = <span class="frac"><span class="num">dy</span><span class="den">du</span></span> × <span class="frac"><span class="num">du</span><span class="den">dx</span></span> = 5u<sup>4</sup> ×  6x</div><div class="cap">Multiply the rates</div></div><div class="step-row final"><div class="eq math eq-cont"> = 30x(3x<sup>2</sup> + 1)<sup>4</sup></div><div class="cap">Put <span class="math">u = 3x<sup>2</sup> + 1</span> back and tidy up</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 2 <span class="ex-sub">— roots and negative powers</span></h3>
+          <p class="q">Differentiate <span class="math">y = <span class="frac"><span class="num">8</span><span class="den"><span class="sqrt"><span class="rad">√</span><span class="radicand">2x + 5</span></span></span></span></span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">y = 8(2x + 5)<sup>−<span class="frac"><span class="num">1</span><span class="den">2</span></span></sup></div><div class="cap">Rewrite the root as a power: <span class="math"><span class="sqrt"><span class="rad">√</span><span class="radicand">2x + 5</span></span> = (2x + 5)<sup><span class="frac"><span class="num">1</span><span class="den">2</span></span></sup></span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 8 × <span class="delim">(</span>−<span class="frac"><span class="num">1</span><span class="den">2</span></span><span class="delim">)</span>(2x + 5)<sup>−<span class="frac"><span class="num">3</span><span class="den">2</span></span></sup> ×  2</div><div class="cap">Outside: power rule, inside left alone. Inside: <span class="math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span>(2x + 5) = 2</span></div></div><div class="step-row"><div class="eq math eq-cont"> = −8(2x + 5)<sup>−<span class="frac"><span class="num">3</span><span class="den">2</span></span></sup></div><div class="cap"><span class="math">8 × <span class="delim">(</span>−<span class="frac"><span class="num">1</span><span class="den">2</span></span><span class="delim">)</span> ×  2 = −8</span></div></div><div class="step-row final"><div class="eq math eq-cont"> = −<span class="frac"><span class="num">8</span><span class="den">(2x + 5)<sup><span class="frac"><span class="num">3</span><span class="den">2</span></span></sup></span></span></div><div class="cap">A negative power means divide</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 3 (a) <span class="ex-sub">— e and ln</span></h3>
+          <p class="q">Differentiate <span class="math">y = e<sup>x<sup>2</sup>−4x</sup></span>. Where is the gradient zero?</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = e<sup>x<sup>2</sup>−4x</sup> × (2x−4)</div><div class="cap">Outside: <span class="math"><span class="frac"><span class="num">d</span><span class="den">du</span></span>(e<sup>u</sup>) = e<sup>u</sup></span>. Inside: <span class="math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span>(x<sup>2</sup>−4x) = 2x−4</span></div></div><div class="step-row final"><div class="eq math eq-cont"> = (2x−4)e<sup>x<sup>2</sup>−4x</sup></div><div class="cap">Write the inside&#x27;s derivative in front</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = (2(2)−4)e<sup>(2)<sup>2</sup>−4(2)</sup> = 0</div><div class="cap">The exponential is never zero, so only the bracket can be: <span class="math">x = 2</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 3 (b) <span class="ex-sub">— e and ln</span></h3>
+          <p class="q">Differentiate <span class="math">y = <span class="op">ln</span>(x<sup>2</sup> + 9)</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = <span class="frac"><span class="num">1</span><span class="den">x<sup>2</sup> + 9</span></span> ×  2x</div><div class="cap">Outside: <span class="math"><span class="frac"><span class="num">d</span><span class="den">du</span></span>(<span class="op">ln</span> u) = <span class="frac"><span class="num">1</span><span class="den">u</span></span></span>. Inside: <span class="math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span>(x<sup>2</sup> + 9) = 2x</span></div></div><div class="step-row final"><div class="eq math eq-cont"> = <span class="frac"><span class="num">2x</span><span class="den">x<sup>2</sup> + 9</span></span></div><div class="cap">The derivative of the inside, over the inside</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 4 <span class="ex-sub">— trig with three layers</span></h3>
+          <p class="q">Differentiate <span class="math">y = <span class="op">sin</span><sup>2</sup>(3x)</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">y = <span class="delim">(</span><span class="op">sin</span>(3x)<span class="delim">)</span><sup>2</sup></div><div class="cap"><span class="math"><span class="op">sin</span><sup>2</sup>(3x) = (<span class="op">sin</span>(3x))<sup>2</sup></span>: three layers</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 2<span class="op">sin</span>(3x) × <span class="op">cos</span>(3x) ×  3</div><div class="cap">Square, then sine, then <span class="math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span>(3x) = 3</span></div></div><div class="step-row final"><div class="eq math eq-cont"> = 6<span class="op">sin</span>(3x)<span class="op">cos</span>(3x)</div><div class="cap">Multiply the three factors</div></div><div class="step-row"><div class="eq math eq-cont"> = 3<span class="op">sin</span>(6x)</div><div class="cap">Optional: <span class="math">2<span class="op">sin</span>(3x)<span class="op">cos</span>(3x) = <span class="op">sin</span>(6x)</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 <span class="ex-sub">— tangent and normal</span></h3>
+          <p class="q">The curve <span class="math">C</span> has equation <span class="math">y = (x<sup>2</sup>−5)<sup>3</sup></span>. Find the equations of the tangent and the normal to <span class="math">C</span> at the point <span class="math">(2,−1)</span>, giving the normal with integer coefficients.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 3(x<sup>2</sup>−5)<sup>2</sup> ×  2x = 6x(x<sup>2</sup>−5)<sup>2</sup></div><div class="cap">Chain rule, with <span class="math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span>(x<sup>2</sup>−5) = 2x</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 6(2)((2)<sup>2</sup>−5)<sup>2</sup> = 12</div><div class="cap">Gradient at <span class="math">x = 2</span></div></div><div class="step-row"><div class="eq math">y + 1 = 12(x−2)</div><div class="cap">Tangent: gradient <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 12</span>, through <span class="math">(2,−1)</span></div></div><div class="step-row final"><div class="eq math">y = 12x−25</div><div class="cap">Tangent: gradient <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 12</span>, through <span class="math">(2,−1)</span></div></div><div class="step-row"><div class="eq math">y + 1 = −<span class="frac"><span class="num">1</span><span class="den">12</span></span>(x−2)</div><div class="cap">Normal: gradient <span class="math">−1 ÷ <span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = −<span class="frac"><span class="num">1</span><span class="den">12</span></span></span></div></div><div class="step-row"><div class="eq math">12y + 12 = −x + 2</div><div class="cap">Multiply both sides by 12</div></div><div class="step-row final"><div class="eq math">x + 12y + 10 = 0</div><div class="cap">Everything on one side, integer coefficients</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 6 <span class="ex-sub">— connected rates of change</span></h3>
+          <p class="q">Air is pumped into a spherical balloon at 50 cm³ per second. How fast is the radius increasing when the radius is 10 cm?</p>
+          <div class="steps"><div class="step-row"><div class="eq math">V = <span class="frac"><span class="num">4</span><span class="den">3</span></span>π r<sup>3</sup></div><div class="cap">Volume of a sphere</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dV</span><span class="den">dr</span></span> = 4π r<sup>2</sup></div><div class="cap">Differentiate with respect to <span class="math">r</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dV</span><span class="den">dt</span></span> = 50</div><div class="cap">Given: the rate the volume grows</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dV</span><span class="den">dt</span></span> = <span class="frac"><span class="num">dV</span><span class="den">dr</span></span> × <span class="frac"><span class="num">dr</span><span class="den">dt</span></span></div><div class="cap">The chain rule links the three rates</div></div><div class="step-row"><div class="eq math">50 = 4π r<sup>2</sup> × <span class="frac"><span class="num">dr</span><span class="den">dt</span></span></div><div class="cap">Substitute what you know</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dr</span><span class="den">dt</span></span> = <span class="frac"><span class="num">50</span><span class="den">4π r<sup>2</sup></span></span></div><div class="cap">Rearrange</div></div><div class="step-row final"><div class="eq math"><span class="frac"><span class="num">dr</span><span class="den">dt</span></span> = <span class="frac"><span class="num">50</span><span class="den">4π(10)<sup>2</sup></span></span> = <span class="frac"><span class="num">1</span><span class="den">8π</span></span> ≈  0.0398&nbsp;<span class="mtext">cm</span>&thinsp;<span class="mtext">s</span><sup>−1</sup></div><div class="cap">At <span class="math">r = 10</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Your turn (1)</h3>
+          <p class="q">Differentiate <span class="math">y = (5−2x)<sup>6</sup></span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 6(5−2x)<sup>5</sup> × (−2)</div><div class="cap">The inside gives <span class="math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span>(5−2x) = −2</span></div></div><div class="step-row final"><div class="eq math eq-cont"> = −12(5−2x)<sup>5</sup></div><div class="cap"><span class="math">6 × (−2) = −12</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Your turn (2)</h3>
+          <p class="q">Find the gradient of the curve <span class="math">y = <span class="op">ln</span>(3x<sup>2</sup> + 1)</span> at the point where <span class="math">x = 1</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = <span class="frac"><span class="num">6x</span><span class="den">3x<sup>2</sup> + 1</span></span></div><div class="cap">The derivative of the inside, over the inside</div></div><div class="step-row final"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = <span class="frac"><span class="num">6(1)</span><span class="den">3(1)<sup>2</sup> + 1</span></span> = <span class="frac"><span class="num">3</span><span class="den">2</span></span></div><div class="cap">Substitute <span class="math">x = 1</span></div></div></div>
+        </article>
+    </section>
+    <section class="card page-break"><h2>Common Exam Mistakes to Avoid</h2>
+            <div class="m-pair">
+              <div class="m-title">1.  Forgetting the inside</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span><span class="delim">(</span>(4x−1)<sup>3</sup><span class="delim">)</span> = 3(4x−1)<sup>2</sup></div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span><span class="delim">(</span>(4x−1)<sup>3</sup><span class="delim">)</span> = 12(4x−1)<sup>2</sup></div><div class="mnote">times <span class="math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span>(4x−1) = 4</span></div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">2.  Changing the inside</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span><span class="delim">(</span><span class="op">sin</span>(x<sup>2</sup>)<span class="delim">)</span> = <span class="op">cos</span>(2x)</div><div class="mnote">the inside must not change</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span><span class="delim">(</span><span class="op">sin</span>(x<sup>2</sup>)<span class="delim">)</span> = 2x<span class="op">cos</span>(x<sup>2</sup>)</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">3.  The power of <span class="math">e</span> never comes down</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span><span class="delim">(</span>e<sup>x<sup>2</sup></sup><span class="delim">)</span> = x<sup>2</sup>e<sup>x<sup>2</sup>−1</sup></div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span><span class="delim">(</span>e<sup>x<sup>2</sup></sup><span class="delim">)</span> = 2xe<sup>x<sup>2</sup></sup></div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">4.  Logs of a multiple of <span class="math">x</span></div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span><span class="delim">(</span><span class="op">ln</span>(5x)<span class="delim">)</span> = <span class="frac"><span class="num">5</span><span class="den">x</span></span></div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span><span class="delim">(</span><span class="op">ln</span>(5x)<span class="delim">)</span> = <span class="frac"><span class="num">5</span><span class="den">5x</span></span> = <span class="frac"><span class="num">1</span><span class="den">x</span></span></div></div>
+              </div>
+            </div></section>
+    
+    <nav class="pager no-print"><a href="../index.html">← All 25 Topics</a> <a href="differentiation-first-principles.html">← Differentiation from First Principles</a> <a href="product-and-quotient-rules.html">The Product and Quotient Rules →</a></nav>
+    
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Companion printable revision notes for <strong>A-Level Maths, Step by Step</strong> · All worked examples verified symbolically with SymPy · Free for students and teachers to print.</p>
+  </div>
+</footer>
+</body>
+</html>

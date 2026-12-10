@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Binomial Distribution – A-Level Maths Printable Cheat Sheet</title>
+<meta name="description" content="Printable A-Level Maths revision notes for The Binomial Distribution: key formulas, 6 SymPy-verified worked examples, common exam mistakes, and practice question.">
+<link rel="canonical" href="https://yuxinshiu63.github.io/alevel-maths-sheets/topics/binomial-distribution.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "The Binomial Distribution – A-Level Maths Cheat Sheet", "educationalLevel": "A-Level", "learningResourceType": "Study Guide", "description": "Printable A-Level Maths revision sheet for The Binomial Distribution: key formulas, 6 worked examples, common exam mistakes, and practice question.", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<header class="hdr no-print">
+  <div class="wrap hdr-in">
+    <a class="brand" href="../index.html">A-Level Maths Cheat Sheets</a>
+    <nav class="nav">
+      <a href="../index.html">All 25 Topics</a>
+      <a href="../formulas.html">Master Formula Sheet</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+    <div class="crumb no-print"><a href="../index.html">Home</a> / <span>Statistics &amp; Mechanics</span> / <strong>The Binomial Distribution</strong></div>
+    <div class="topic-head">
+      <div>
+        <span class="strand-pill">Statistics &amp; Mechanics</span>
+        <h1>The Binomial Distribution</h1>
+        <p class="sub">A-level Maths · counting successes in a fixed number of trials</p>
+      </div>
+      <button type="button" class="print-btn no-print" onclick="window.print()">Print / Save PDF</button>
+    </div>
+    
+        <section class="key-box">
+          <div class="key-label">KEY FORMULA &amp; EXAM RECIPE</div>
+          <div class="key-formula math">P(X ≥  x) = 1−P(X ≤  x−1)</div>
+          <p class="recipe">Check the four conditions and define <span class="math">X</span>. Exactly <span class="math">r</span> successes: use the formula. Anything else: rewrite the event with <span class="math"> ≤ </span> and use the calculator. The mean is <span class="math">np</span>.</p>
+        </section>
+    
+    <section class="card"><h2>When is it binomial?</h2><div class="m-step"><span class="m-num">1</span><span>A fixed number of trials, <span class="math">n</span></span></div><div class="m-step"><span class="m-num">2</span><span>Each trial is a success or a failure</span></div><div class="m-step"><span class="m-num">3</span><span>The trials are independent</span></div><div class="m-step"><span class="m-num">4</span><span>The same probability of success, <span class="math">p</span>, every time</span></div><p class="m-note">If all four hold, the number of successes <span class="math">X</span> is binomial:</p><div class="m-math math">X ∼  B(n,&nbsp;p),&emsp; P(X = r) = <span class="binom"><span class="bpar">(</span><span class="bstack"><span>n</span><span>r</span></span><span class="bpar">)</span></span>p<sup>r</sup>(1−p)<sup>n−r</sup></div></section>
+    <section class="sec">
+      <h2>Worked Examples (6 Step-by-Step)</h2>
+      
+        <article class="ex-card">
+          <h3>Example 1 <span class="ex-sub">— exactly r successes, by hand</span></h3>
+          <p class="q">A fair dice is rolled 10 times. Find the probability of getting exactly two sixes.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">X ∼  B<span class="delim">(</span>10,&nbsp;<span class="frac"><span class="num">1</span><span class="den">6</span></span><span class="delim">)</span></div><div class="cap">Fixed <span class="math">n = 10</span>, six or not, independent rolls, always <span class="math">p = <span class="frac"><span class="num">1</span><span class="den">6</span></span></span></div></div><div class="step-row"><div class="eq math">P(X = 2) = <span class="binom"><span class="bpar">(</span><span class="bstack"><span>10</span><span>2</span></span><span class="bpar">)</span></span><span class="delim">(</span><span class="frac"><span class="num">1</span><span class="den">6</span></span><span class="delim">)</span><sup>2</sup><span class="delim">(</span><span class="frac"><span class="num">5</span><span class="den">6</span></span><span class="delim">)</span><sup>8</sup></div><div class="cap">Choose which 2 of the 10 rolls are sixes</div></div><div class="step-row final"><div class="eq math eq-cont"> = 45 × <span class="frac"><span class="num">1</span><span class="den">36</span></span> × <span class="delim">(</span><span class="frac"><span class="num">5</span><span class="den">6</span></span><span class="delim">)</span><sup>8</sup> ≈  0.2907</div><div class="cap">Round only at the end: about 0.2907</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 2 <span class="ex-sub">— at most and at least</span></h3>
+          <p class="q">An archer hits the centre of the target with probability 0.4 on each arrow, independently. She shoots 15 arrows. Find the probability that she hits the centre (a) at most five times, (b) at least eight times.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">X ∼  B(15,&nbsp;0.4)</div><div class="cap"><span class="math">X</span>: centre hits out of 15 arrows</div></div><div class="step-row"><div class="eq math">P(X ≤  5) ≈  0.4032</div><div class="cap">(a) At most 5: straight from the calculator</div></div><div class="step-row final"><div class="eq math">P(X ≥  8) = 1−P(X ≤  7) ≈  0.2131</div><div class="cap">(b) Calculator: <span class="math">P(X ≤  7) ≈  0.7869</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 3 <span class="ex-sub">— fewer than and more than</span></h3>
+          <p class="q">15% of a type of seed fail to germinate. 20 seeds are planted. Assuming they fail independently, find the probability that (a) fewer than three fail, (b) more than five fail.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">X ∼  B(20,&nbsp;0.15)</div><div class="cap"><span class="math">X</span>: seeds that fail, out of 20</div></div><div class="step-row"><div class="eq math">P(X &lt; 3) = P(X ≤  2) ≈  0.4049</div><div class="cap">(a) Fewer than 3 stops at 2</div></div><div class="step-row final"><div class="eq math">P(X &gt; 5) = P(X ≥  6) = 1−P(X ≤  5) ≈  0.0673</div><div class="cap">(b) More than 5 starts at 6</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 4 <span class="ex-sub">— the mean, and a range of values</span></h3>
+          <p class="q">Each customer at a café buys a muffin with probability 0.2, independently. One morning there are 30 customers. (a) Find the mean number who buy a muffin. (b) Find the probability that the number who buy a muffin is within two of the mean.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">X ∼  B(30,&nbsp;0.2)</div><div class="cap"><span class="math">X</span>: customers out of 30 who buy a muffin</div></div><div class="step-row"><div class="eq math">np = 30 ×  0.2 = 6</div><div class="cap">(a) The mean is <span class="math">np</span></div></div><div class="step-row"><div class="eq math">P(4 ≤  X ≤  8) = P(X ≤  8)−P(X ≤  3)</div><div class="cap">(b) From 4 to 8, both ends counted</div></div><div class="step-row final"><div class="eq math eq-cont"> ≈  0.7486</div><div class="cap"><span class="math">P(X ≤  8) ≈  0.8713</span> and <span class="math">P(X ≤  3) ≈  0.1227</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 <span class="ex-sub">— exam-style, in context</span></h3>
+          <p class="q">Phone screens are packed in boxes of 25. Each screen is faulty with probability 0.08. (a) Suggest a model for the number of faulty screens in a box, with two assumptions. (b) A box is rejected if more than three screens are faulty. Find the probability that a box is rejected.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">X ∼  B(25,&nbsp;0.08)</div><div class="cap">(a) Screens faulty independently, each with the same <span class="math">p = 0.08</span></div></div><div class="step-row"><div class="eq math">P(X &gt; 3) = P(X ≥  4) = 1−P(X ≤  3)</div><div class="cap">(b) More than 3 faulty: 4 or more</div></div><div class="step-row final"><div class="eq math eq-cont"> ≈  0.1351</div><div class="cap">Calculator: <span class="math">P(X ≤  3) ≈  0.8649</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 (continued) <span class="ex-sub">— exam-style, in context</span></h3>
+          <p class="q">(c) A shop receives 6 boxes. Find the probability that at most one box is rejected.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">Y ∼  B(6,&nbsp;0.1351)</div><div class="cap"><span class="math">Y</span>: rejected boxes out of 6, with <span class="math">p</span> from part (b)</div></div><div class="step-row"><div class="eq math">P(Y ≤  1) = P(Y = 0) + P(Y = 1)</div><div class="cap">At most one: none, or exactly one</div></div><div class="step-row final"><div class="eq math eq-cont"> = (0.8649)<sup>6</sup> + 6 ×  0.1351 × (0.8649)<sup>5</sup> ≈  0.8109</div><div class="cap">Or straight from the calculator</div></div></div>
+        </article>
+    </section>
+    <section class="card page-break"><h2>Common Exam Mistakes to Avoid</h2>
+            <div class="m-pair">
+              <div class="m-title">1.  At least</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">P(X ≥  8) = 1−P(X ≤  8)</div><div class="mnote">this removes 8 as well</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">P(X ≥  8) = 1−P(X ≤  7) ≈  0.2131</div><div class="mnote">keep 8: subtract only up to 7</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">2.  Fewer than</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">P(X &lt; 3) = P(X ≤  3)</div><div class="mnote">counts 3, which is not fewer than 3</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">P(X &lt; 3) = P(X ≤  2) ≈  0.4049</div><div class="mnote">fewer than 3 stops at 2</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">3.  Between, both ends counted</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">P(4 ≤  X ≤  8) = P(X ≤  8)−P(X ≤  4)</div><div class="mnote">this removes 4 as well</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">P(4 ≤  X ≤  8) = P(X ≤  8)−P(X ≤  3) ≈  0.7486</div><div class="mnote">keep 4: subtract only up to 3</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">4.  Forgetting n choose r</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">P(X = 2) = <span class="delim">(</span><span class="frac"><span class="num">1</span><span class="den">6</span></span><span class="delim">)</span><sup>2</sup><span class="delim">(</span><span class="frac"><span class="num">5</span><span class="den">6</span></span><span class="delim">)</span><sup>8</sup></div><div class="mnote">the chance of one order only</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">P(X = 2) = <span class="binom"><span class="bpar">(</span><span class="bstack"><span>10</span><span>2</span></span><span class="bpar">)</span></span><span class="delim">(</span><span class="frac"><span class="num">1</span><span class="den">6</span></span><span class="delim">)</span><sup>2</sup><span class="delim">(</span><span class="frac"><span class="num">5</span><span class="den">6</span></span><span class="delim">)</span><sup>8</sup></div><div class="mnote">times the number of orders</div></div>
+              </div>
+            </div></section>
+    
+        <section class="card practice-card">
+          <h2>Your Turn — Practice Question</h2>
+          <p class="q">A biased coin lands on heads with probability 0.6. It is tossed 9 times. Find the probability of (a) exactly six heads, (b) at least six heads.</p>
+          <details class="sol-toggle">
+            <summary>Show / Hide Step-by-Step Verified Solution</summary>
+            <div class="steps"><div class="step-row"><div class="eq math">X ∼  B(9,&nbsp;0.6)</div><div class="cap"><span class="math">X</span>: heads in 9 tosses</div></div><div class="step-row"><div class="eq math">P(X = 6) = <span class="binom"><span class="bpar">(</span><span class="bstack"><span>9</span><span>6</span></span><span class="bpar">)</span></span>(0.6)<sup>6</sup>(0.4)<sup>3</sup></div><div class="cap">(a) Choose which 6 of the 9 tosses are heads</div></div><div class="step-row"><div class="eq math"> = 84 ×  0.046656 ×  0.064 ≈  0.2508</div><div class="cap">Round only at the end</div></div><div class="step-row final"><div class="eq math">P(X ≥  6) = 1−P(X ≤  5) ≈  0.4826</div><div class="cap">(b) At least 6: subtract only up to 5</div></div></div>
+          </details>
+        </section>
+    <nav class="pager no-print"><a href="../index.html">← All 25 Topics</a> <a href="differential-equations.html">← Separable Differential Equations</a> <a href="hypothesis-testing.html">Hypothesis Testing with the Binomial Distribution →</a></nav>
+    
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Companion printable revision notes for <strong>A-Level Maths, Step by Step</strong> · All worked examples verified symbolically with SymPy · Free for students and teachers to print.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integrating x^n ln x – A-Level Maths Printable Cheat Sheet</title>
+<meta name="description" content="Printable A-Level Maths revision notes for Integrating x^n ln x: key formulas, 5 SymPy-verified worked examples, common exam mistakes, and practice question.">
+<link rel="canonical" href="https://yuxinshiu63.github.io/alevel-maths-sheets/topics/integrating-xn-ln-x.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Integrating x^n ln x – A-Level Maths Cheat Sheet", "educationalLevel": "A-Level", "learningResourceType": "Study Guide", "description": "Printable A-Level Maths revision sheet for Integrating x^n ln x: key formulas, 5 worked examples, common exam mistakes, and practice question.", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<header class="hdr no-print">
+  <div class="wrap hdr-in">
+    <a class="brand" href="../index.html">A-Level Maths Cheat Sheets</a>
+    <nav class="nav">
+      <a href="../index.html">All 25 Topics</a>
+      <a href="../formulas.html">Master Formula Sheet</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+    <div class="crumb no-print"><a href="../index.html">Home</a> / <span>Integration &amp; Differential Equations</span> / <strong>Integrating x^n ln x</strong></div>
+    <div class="topic-head">
+      <div>
+        <span class="strand-pill">Integration &amp; Differential Equations</span>
+        <h1>Integrating x^n ln x</h1>
+        <p class="sub">A-level Maths  ·  Pure</p>
+      </div>
+      <button type="button" class="print-btn no-print" onclick="window.print()">Print / Save PDF</button>
+    </div>
+    
+        <section class="key-box">
+          <div class="key-label">KEY FORMULA &amp; EXAM RECIPE</div>
+          <div class="key-formula math"><span class="bigop">∫</span> x<sup>n</sup><span class="op">ln</span> x&thinsp;dx = <span class="frac"><span class="num">x<sup>n + 1</sup><span class="op">ln</span> x</span><span class="den">n + 1</span></span>−<span class="frac"><span class="num">x<sup>n + 1</sup></span><span class="den">(n + 1)<sup>2</sup></span></span> + c</div>
+          <p class="recipe"><span class="math">u</span> is <span class="math"><span class="op">ln</span> x</span>   →   divide by <span class="math">n + 1</span> twice   →   for n = −1, the answer is <span class="math"><span class="frac"><span class="num">1</span><span class="den">2</span></span>(<span class="op">ln</span> x)<sup>2</sup> + c</span></p>
+        </section>
+    <section class="card yt-card no-print"><h2>Watch the Video Lesson</h2><div class="yt-shorts"><p class="yt-sub">60-Second Worked Example Shorts:</p><ul><li><a href="https://youtu.be/gh57Qawth8w" target="_blank" rel="noopener">⚡ Find ∫ ln x / x² dx | Integration by Parts | A-level Maths</a></li><li><a href="https://youtu.be/-Od_XsaVBgY" target="_blank" rel="noopener">⚡ Your turn: find ∫ ln x / x³ dx | Integration by Parts | A-level Maths</a></li><li><a href="https://youtu.be/xOBpGrdnZ3A" target="_blank" rel="noopener">⚡ Find ∫ ln x / x dx | Integration by Parts | A-level Maths</a></li></ul></div></section>
+    <section class="card"><h2>Where does the 9 come from?</h2><div class="m-math math"><span class="bigop">∫</span> x<sup>2</sup><span class="op">ln</span> x&thinsp;dx = <span class="frac"><span class="num">1</span><span class="den">3</span></span>x<sup>3</sup><span class="op">ln</span> x−<span class="frac"><span class="num">1</span><span class="den">9</span></span>x<sup>3</sup> + c</div><p class="m-note">Pascal&#x27;s triangle has 1, 3, 6, 10 along one diagonal. So should the 9 be a 6?</p></section><section class="card"><h2>Why the squares: 1, 4, 9, 16</h2><div class="m-math math"><span class="bigop">∫</span><span class="op">ln</span> x&thinsp;dx = x<span class="op">ln</span> x−x + c</div><div class="m-math math"><span class="bigop">∫</span> x<span class="op">ln</span> x&thinsp;dx = <span class="frac"><span class="num">1</span><span class="den">2</span></span>x<sup>2</sup><span class="op">ln</span> x−<span class="frac"><span class="num">1</span><span class="den">4</span></span>x<sup>2</sup> + c</div><div class="m-math math"><span class="bigop">∫</span> x<sup>2</sup><span class="op">ln</span> x&thinsp;dx = <span class="frac"><span class="num">1</span><span class="den">3</span></span>x<sup>3</sup><span class="op">ln</span> x−<span class="frac"><span class="num">1</span><span class="den">9</span></span>x<sup>3</sup> + c</div><div class="m-math math"><span class="bigop">∫</span> x<sup>3</sup><span class="op">ln</span> x&thinsp;dx = <span class="frac"><span class="num">1</span><span class="den">4</span></span>x<sup>4</sup><span class="op">ln</span> x−<span class="frac"><span class="num">1</span><span class="den">16</span></span>x<sup>4</sup> + c</div><p class="m-note">Dividing by <span class="math">n + 1</span> twice gives the squares. Pascal&#x27;s 1, 3, 6, 10 belong to binomial expansions, not to this integral.</p></section><section class="card"><h2>The one gap: n = −1</h2><div class="m-math math"><span class="bigop">∫</span> x<sup>n</sup>&thinsp;dx = <span class="frac"><span class="num">x<sup>n + 1</sup></span><span class="den">n + 1</span></span> + c</div><p class="m-note">This works for every power except <span class="math">x<sup>−1</sup></span>, where <span class="math">n + 1</span> is zero</p><div class="m-math math"><span class="bigop">∫</span><span class="frac"><span class="num">1</span><span class="den">x</span></span>&thinsp;dx = <span class="op">ln</span>|x| + c</div><p class="m-note">The natural log fills the gap. Our formula has the same gap, for the same reason</p></section>
+    <section class="sec">
+      <h2>Worked Examples (5 Step-by-Step)</h2>
+      
+        <article class="ex-card">
+          <h3>Any power</h3>
+          <p class="q">Find <span class="math"><span class="bigop">∫</span> x<sup>n</sup><span class="op">ln</span> x&thinsp;dx</span>, where <span class="math">n ≠  −1</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">u = <span class="op">ln</span> x</div><div class="cap">The log is <span class="math">u</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">du</span><span class="den">dx</span></span> = <span class="frac"><span class="num">1</span><span class="den">x</span></span></div><div class="cap">Differentiate <span class="math">u</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dv</span><span class="den">dx</span></span> = x<sup>n</sup></div><div class="cap">The power of <span class="math">x</span></div></div><div class="step-row"><div class="eq math">v = <span class="frac"><span class="num">x<sup>n + 1</sup></span><span class="den">n + 1</span></span></div><div class="cap">Integrate: the first division by <span class="math">n + 1</span></div></div><div class="step-row"><div class="eq math"><span class="bigop">∫</span> x<sup>n</sup><span class="op">ln</span> x&thinsp;dx = <span class="frac"><span class="num">x<sup>n + 1</sup><span class="op">ln</span> x</span><span class="den">n + 1</span></span>−<span class="bigop">∫</span><span class="frac"><span class="num">x<sup>n + 1</sup></span><span class="den">n + 1</span></span> · <span class="frac"><span class="num">1</span><span class="den">x</span></span>&thinsp;dx</div><div class="cap">Apply the formula</div></div><div class="step-row"><div class="eq math eq-cont"> = <span class="frac"><span class="num">x<sup>n + 1</sup><span class="op">ln</span> x</span><span class="den">n + 1</span></span>−<span class="bigop">∫</span><span class="frac"><span class="num">x<sup>n</sup></span><span class="den">n + 1</span></span>&thinsp;dx</div><div class="cap"><span class="math">x<sup>n + 1</sup> ÷  x</span> is <span class="math">x<sup>n</sup></span>: the log has gone</div></div><div class="step-row final"><div class="eq math eq-cont"> = <span class="frac"><span class="num">x<sup>n + 1</sup><span class="op">ln</span> x</span><span class="den">n + 1</span></span>−<span class="frac"><span class="num">x<sup>n + 1</sup></span><span class="den">(n + 1)<sup>2</sup></span></span> + c</div><div class="cap">Integrate again: the second division by <span class="math">n + 1</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 1</h3>
+          <p class="q">Find <span class="math"><span class="bigop">∫</span><span class="frac"><span class="num"><span class="op">ln</span> x</span><span class="den">x<sup>2</sup></span></span>&thinsp;dx</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="bigop">∫</span><span class="frac"><span class="num"><span class="op">ln</span> x</span><span class="den">x<sup>2</sup></span></span>&thinsp;dx = <span class="bigop">∫</span> x<sup>−2</sup><span class="op">ln</span> x&thinsp;dx</div><div class="cap">Write it as a power: n is −2, so n + 1 is −1</div></div><div class="step-row"><div class="eq math eq-cont"> = <span class="frac"><span class="num">x<sup>−1</sup><span class="op">ln</span> x</span><span class="den">−1</span></span>−<span class="frac"><span class="num">x<sup>−1</sup></span><span class="den">(−1)<sup>2</sup></span></span> + c</div><div class="cap">Put n + 1 = −1 into the formula</div></div><div class="step-row final"><div class="eq math eq-cont"> = −<span class="frac"><span class="num"><span class="op">ln</span> x</span><span class="den">x</span></span>−<span class="frac"><span class="num">1</span><span class="den">x</span></span> + c</div><div class="cap">Tidy up</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 2</h3>
+          <p class="q">Find <span class="math"><span class="bigop">∫</span><span class="sqrt"><span class="rad">√</span><span class="radicand">x</span></span><span class="op">ln</span> x&thinsp;dx</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="bigop">∫</span><span class="sqrt"><span class="rad">√</span><span class="radicand">x</span></span><span class="op">ln</span> x&thinsp;dx = <span class="bigop">∫</span> x<sup><span class="frac"><span class="num">1</span><span class="den">2</span></span></sup><span class="op">ln</span> x&thinsp;dx</div><div class="cap">Here n is a half, so n + 1 is three halves</div></div><div class="step-row"><div class="eq math eq-cont"> = <span class="frac"><span class="num">x<sup><span class="frac"><span class="num">3</span><span class="den">2</span></span></sup><span class="op">ln</span> x</span><span class="den"><span class="frac"><span class="num">3</span><span class="den">2</span></span></span></span>−<span class="frac"><span class="num">x<sup><span class="frac"><span class="num">3</span><span class="den">2</span></span></sup></span><span class="den"><span class="delim">(</span><span class="frac"><span class="num">3</span><span class="den">2</span></span><span class="delim">)</span><sup>2</sup></span></span> + c</div><div class="cap">Divide by three halves, then by nine quarters</div></div><div class="step-row final"><div class="eq math eq-cont"> = <span class="frac"><span class="num">2</span><span class="den">3</span></span>x<sup><span class="frac"><span class="num">3</span><span class="den">2</span></span></sup><span class="op">ln</span> x−<span class="frac"><span class="num">4</span><span class="den">9</span></span>x<sup><span class="frac"><span class="num">3</span><span class="den">2</span></span></sup> + c</div><div class="cap">Dividing by a fraction: multiply by its reciprocal</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 3</h3>
+          <p class="q">Find <span class="math"><span class="bigop">∫</span><span class="frac"><span class="num"><span class="op">ln</span> x</span><span class="den">x</span></span>&thinsp;dx</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">u = <span class="op">ln</span> x</div><div class="cap">The log is still <span class="math">u</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">du</span><span class="den">dx</span></span> = <span class="frac"><span class="num">1</span><span class="den">x</span></span></div><div class="cap">Differentiate <span class="math">u</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dv</span><span class="den">dx</span></span> = <span class="frac"><span class="num">1</span><span class="den">x</span></span></div><div class="cap">Here n is −1</div></div><div class="step-row"><div class="eq math">v = <span class="op">ln</span> x</div><div class="cap"><span class="math"><span class="frac"><span class="num">1</span><span class="den">x</span></span></span> integrates to a log, not a power</div></div><div class="step-row"><div class="eq math"><span class="bigop">∫</span><span class="frac"><span class="num"><span class="op">ln</span> x</span><span class="den">x</span></span>&thinsp;dx = (<span class="op">ln</span> x)<sup>2</sup>−<span class="bigop">∫</span><span class="frac"><span class="num"><span class="op">ln</span> x</span><span class="den">x</span></span>&thinsp;dx</div><div class="cap">Apply the formula: the same integral comes back</div></div><div class="step-row"><div class="eq math">2<span class="bigop">∫</span><span class="frac"><span class="num"><span class="op">ln</span> x</span><span class="den">x</span></span>&thinsp;dx = (<span class="op">ln</span> x)<sup>2</sup> + c</div><div class="cap">Add it to both sides</div></div><div class="step-row final"><div class="eq math"><span class="bigop">∫</span><span class="frac"><span class="num"><span class="op">ln</span> x</span><span class="den">x</span></span>&thinsp;dx = <span class="frac"><span class="num">1</span><span class="den">2</span></span>(<span class="op">ln</span> x)<sup>2</sup> + c</div><div class="cap">Divide both sides by 2</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 4 (exam-style)</h3>
+          <p class="q">Find the exact value of <span class="math"><span class="limop"><span class="bigop">∫</span><span class="limstack"><span class="lsup">e</span><span class="lsub">1</span></span></span>x<sup>2</sup><span class="op">ln</span> x&thinsp;dx</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="limop"><span class="bigop">∫</span><span class="limstack"><span class="lsup">e</span><span class="lsub">1</span></span></span>x<sup>2</sup><span class="op">ln</span> x&thinsp;dx = <span class="delim">[</span><span class="frac"><span class="num">1</span><span class="den">3</span></span>x<sup>3</sup><span class="op">ln</span> x−<span class="frac"><span class="num">1</span><span class="den">9</span></span>x<sup>3</sup><span class="delim">]</span><sub>1</sub><sup>e</sup></div><div class="cap">The formula with n = 2</div></div><div class="step-row"><div class="eq math eq-cont"> = <span class="delim">(</span><span class="frac"><span class="num">1</span><span class="den">3</span></span>e<sup>3</sup>−<span class="frac"><span class="num">1</span><span class="den">9</span></span>e<sup>3</sup><span class="delim">)</span>−<span class="delim">(</span>0−<span class="frac"><span class="num">1</span><span class="den">9</span></span><span class="delim">)</span></div><div class="cap"><span class="math"><span class="op">ln</span> e = 1</span> and <span class="math"><span class="op">ln</span> 1 = 0</span></div></div><div class="step-row final"><div class="eq math eq-cont"> = <span class="frac"><span class="num">2e<sup>3</sup> + 1</span><span class="den">9</span></span></div><div class="cap"><span class="math"><span class="frac"><span class="num">1</span><span class="den">3</span></span>−<span class="frac"><span class="num">1</span><span class="den">9</span></span></span> is <span class="math"><span class="frac"><span class="num">2</span><span class="den">9</span></span></span></div></div></div>
+        </article>
+    </section>
+    <section class="card page-break"><h2>Common Exam Mistakes to Avoid</h2>
+            <div class="m-pair">
+              <div class="m-title">1.  Using Pascal&#x27;s 6 instead of 9</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math"><span class="bigop">∫</span> x<sup>2</sup><span class="op">ln</span> x&thinsp;dx = <span class="frac"><span class="num">1</span><span class="den">3</span></span>x<sup>3</sup><span class="op">ln</span> x−<span class="frac"><span class="num">1</span><span class="den">6</span></span>x<sup>3</sup> + c</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math"><span class="bigop">∫</span> x<sup>2</sup><span class="op">ln</span> x&thinsp;dx = <span class="frac"><span class="num">1</span><span class="den">3</span></span>x<sup>3</sup><span class="op">ln</span> x−<span class="frac"><span class="num">1</span><span class="den">9</span></span>x<sup>3</sup> + c</div><div class="mnote">Divide by 3 twice</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">2.  Dividing by n + 1 only once</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math"><span class="bigop">∫</span> x<span class="op">ln</span> x&thinsp;dx = <span class="frac"><span class="num">1</span><span class="den">2</span></span>x<sup>2</sup><span class="op">ln</span> x−<span class="frac"><span class="num">1</span><span class="den">2</span></span>x<sup>2</sup> + c</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math"><span class="bigop">∫</span> x<span class="op">ln</span> x&thinsp;dx = <span class="frac"><span class="num">1</span><span class="den">2</span></span>x<sup>2</sup><span class="op">ln</span> x−<span class="frac"><span class="num">1</span><span class="den">4</span></span>x<sup>2</sup> + c</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">3.  Losing the half when n = −1</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math"><span class="bigop">∫</span><span class="frac"><span class="num"><span class="op">ln</span> x</span><span class="den">x</span></span>&thinsp;dx = (<span class="op">ln</span> x)<sup>2</sup> + c</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math"><span class="bigop">∫</span><span class="frac"><span class="num"><span class="op">ln</span> x</span><span class="den">x</span></span>&thinsp;dx = <span class="frac"><span class="num">1</span><span class="den">2</span></span>(<span class="op">ln</span> x)<sup>2</sup> + c</div></div>
+              </div>
+            </div></section>
+    
+        <section class="card practice-card">
+          <h2>Your Turn — Practice Question</h2>
+          <p class="q">Find <span class="math"><span class="bigop">∫</span><span class="frac"><span class="num"><span class="op">ln</span> x</span><span class="den">x<sup>3</sup></span></span>&thinsp;dx</span>.</p>
+          <details class="sol-toggle">
+            <summary>Show / Hide Step-by-Step Verified Solution</summary>
+            <div class="steps"><div class="step-row"><div class="eq math"><span class="bigop">∫</span><span class="frac"><span class="num"><span class="op">ln</span> x</span><span class="den">x<sup>3</sup></span></span>&thinsp;dx = <span class="bigop">∫</span> x<sup>−3</sup><span class="op">ln</span> x&thinsp;dx</div><div class="cap">Here n is −3, so n + 1 is −2</div></div><div class="step-row"><div class="eq math"> = <span class="frac"><span class="num">x<sup>−2</sup><span class="op">ln</span> x</span><span class="den">−2</span></span>−<span class="frac"><span class="num">x<sup>−2</sup></span><span class="den">(−2)<sup>2</sup></span></span> + c</div><div class="cap">Divide by −2, then by 4</div></div><div class="step-row final"><div class="eq math"> = −<span class="frac"><span class="num"><span class="op">ln</span> x</span><span class="den">2x<sup>2</sup></span></span>−<span class="frac"><span class="num">1</span><span class="den">4x<sup>2</sup></span></span> + c</div><div class="cap">Tidy up</div></div></div>
+          </details>
+        </section>
+    <nav class="pager no-print"><a href="../index.html">← All 25 Topics</a> <a href="integration-by-parts.html">← Integration by Parts</a> <a href="checking-integrals.html">Checking Your Integral →</a></nav>
+    
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Companion printable revision notes for <strong>A-Level Maths, Step by Step</strong> · All worked examples verified symbolically with SymPy · Free for students and teachers to print.</p>
+  </div>
+</footer>
+</body>
+</html>

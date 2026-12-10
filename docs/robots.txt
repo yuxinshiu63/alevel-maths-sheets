@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yuxinshiu63.github.io/alevel-maths-sheets/sitemap.xml

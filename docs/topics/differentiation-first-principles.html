@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Differentiation from First Principles – A-Level Maths Printable Cheat Sheet</title>
+<meta name="description" content="Printable A-Level Maths revision notes for Differentiation from First Principles: key formulas, 5 SymPy-verified worked examples, common exam mistakes, and practice question.">
+<link rel="canonical" href="https://yuxinshiu63.github.io/alevel-maths-sheets/topics/differentiation-first-principles.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Differentiation from First Principles – A-Level Maths Cheat Sheet", "educationalLevel": "A-Level", "learningResourceType": "Study Guide", "description": "Printable A-Level Maths revision sheet for Differentiation from First Principles: key formulas, 5 worked examples, common exam mistakes, and practice question.", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<header class="hdr no-print">
+  <div class="wrap hdr-in">
+    <a class="brand" href="../index.html">A-Level Maths Cheat Sheets</a>
+    <nav class="nav">
+      <a href="../index.html">All 25 Topics</a>
+      <a href="../formulas.html">Master Formula Sheet</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+    <div class="crumb no-print"><a href="../index.html">Home</a> / <span>Differentiation</span> / <strong>Differentiation from First Principles</strong></div>
+    <div class="topic-head">
+      <div>
+        <span class="strand-pill">Differentiation</span>
+        <h1>Differentiation from First Principles</h1>
+        <p class="sub">A-level Maths  ·  Pure</p>
+      </div>
+      <button type="button" class="print-btn no-print" onclick="window.print()">Print / Save PDF</button>
+    </div>
+    
+        <section class="key-box">
+          <div class="key-label">KEY FORMULA &amp; EXAM RECIPE</div>
+          <div class="key-formula math">f&#x27;(x) = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span><span class="frac"><span class="num">f(x + h)−f(x)</span><span class="den">h</span></span></div>
+          <p class="recipe">Substitute   →   subtract   →   divide by h   →   let h tend to 0</p>
+        </section>
+    <section class="card yt-card no-print"><h2>Watch the Video Lesson</h2><a class="yt-main" href="https://youtu.be/Gxp8nh56SY8" target="_blank" rel="noopener">▶ Watch Full Lesson: Differentiation from First Principles Explained | A Level Maths</a><div class="yt-shorts"><p class="yt-sub">60-Second Worked Example Shorts:</p><ul><li><a href="https://youtu.be/psPh1LgRhoY" target="_blank" rel="noopener">⚡ x^2 | Differentiation from First Principles Examples</a></li><li><a href="https://youtu.be/rfL7BlQYtgo" target="_blank" rel="noopener">⚡ x^3 | Differentiation from First Principles A Level Maths</a></li><li><a href="https://youtu.be/fynNOKgZKoo" target="_blank" rel="noopener">⚡ Differentiation sin x from First Principles | A Level Maths</a></li><li><a href="https://youtu.be/mVQ8CeB2A4M" target="_blank" rel="noopener">⚡ Differentiation sin x from First Principles | A Level Maths</a></li></ul></div></section>
+    <section class="card"><h2>The definition, in four moves</h2><div class="m-math math">f&#x27;(x) = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span><span class="frac"><span class="num">f(x + h)−f(x)</span><span class="den">h</span></span></div><p class="m-note">The fraction is the gradient of the chord from <span class="math">x</span> to <span class="math">x + h</span>.</p><div class="m-step"><span class="m-num">1</span><span>Substitute: write out <span class="math">f(x + h)</span>, with <span class="math">x + h</span> in brackets, and expand.</span></div><div class="m-step"><span class="m-num">2</span><span>Subtract <span class="math">f(x)</span>: for a polynomial, every term without an <span class="math">h</span> cancels.</span></div><div class="m-step"><span class="m-num">3</span><span>Divide every term by <span class="math">h</span>. This is allowed, because <span class="math">h ≠  0</span>.</span></div><div class="m-step"><span class="m-num">4</span><span>Only now take the limit. For <span class="math">x<sup>2</sup></span>: <span class="math"><span class="limop"><span class="op">lim</span><sub>h →  0</sub></span>&thinsp;(2x + h) = 2x</span>.</span></div></section>
+    <section class="sec">
+      <h2>Worked Examples (5 Step-by-Step)</h2>
+      
+        <article class="ex-card">
+          <h3>Example 1 <span class="ex-sub">— x squared</span></h3>
+          <p class="q">Differentiate <span class="math">f(x) = x<sup>2</sup></span> from first principles.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">f(x + h) = (x + h)<sup>2</sup> = x<sup>2</sup> + 2xh + h<sup>2</sup></div><div class="cap">Move 1: substitute, then expand the bracket</div></div><div class="step-row"><div class="eq math">f(x + h)−f(x) = 2xh + h<sup>2</sup></div><div class="cap">Move 2: subtract; the <span class="math">x<sup>2</sup></span> terms cancel</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">f(x + h)−f(x)</span><span class="den">h</span></span> = 2x + h</div><div class="cap">Move 3: divide each term by <span class="math">h</span></div></div><div class="step-row final"><div class="eq math">f&#x27;(x) = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span>&thinsp;(2x + h) = 2x</div><div class="cap">Move 4: as <span class="math">h →  0</span>, <span class="math">2x + h →  2x</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 2 <span class="ex-sub">— x cubed</span></h3>
+          <p class="q">Prove from first principles that, if <span class="math">f(x) = x<sup>3</sup></span>, then <span class="math">f&#x27;(x) = 3x<sup>2</sup></span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">f&#x27;(x) = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span><span class="frac"><span class="num">(x + h)<sup>3</sup>−x<sup>3</sup></span><span class="den">h</span></span></div><div class="cap">Start from the definition</div></div><div class="step-row"><div class="eq math eq-cont"> = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span><span class="frac"><span class="num">x<sup>3</sup> + 3x<sup>2</sup>h + 3xh<sup>2</sup> + h<sup>3</sup>−x<sup>3</sup></span><span class="den">h</span></span></div><div class="cap">Expand: the coefficients 1, 3, 3, 1 come from Pascal&#x27;s triangle</div></div><div class="step-row"><div class="eq math eq-cont"> = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span><span class="frac"><span class="num">3x<sup>2</sup>h + 3xh<sup>2</sup> + h<sup>3</sup></span><span class="den">h</span></span></div><div class="cap">The <span class="math">x<sup>3</sup></span> terms cancel</div></div><div class="step-row"><div class="eq math eq-cont"> = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span>&thinsp;(3x<sup>2</sup> + 3xh + h<sup>2</sup>)</div><div class="cap">Divide each term by <span class="math">h</span>; keep the limit</div></div><div class="step-row final"><div class="eq math eq-cont"> = 3x<sup>2</sup></div><div class="cap">As <span class="math">h →  0</span>, <span class="math">3xh + h<sup>2</sup> →  0</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 3 <span class="ex-sub">— any quadratic</span></h3>
+          <p class="q">Differentiate <span class="math">f(x) = ax<sup>2</sup> + bx + c</span> from first principles, where <span class="math">a</span>, <span class="math">b</span> and <span class="math">c</span> are constants.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">f(x + h) = a(x + h)<sup>2</sup> + b(x + h) + c</div><div class="cap">Substitute <span class="math">(x + h)</span> for every <span class="math">x</span>; <span class="math">c</span> stays as <span class="math">c</span></div></div><div class="step-row"><div class="eq math eq-cont"> = ax<sup>2</sup> + 2axh + ah<sup>2</sup> + bx + bh + c</div><div class="cap">Expand the brackets</div></div><div class="step-row"><div class="eq math">f(x + h)−f(x) = 2axh + ah<sup>2</sup> + bh</div><div class="cap">Subtract <span class="math">f(x)</span>: three terms cancel</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">f(x + h)−f(x)</span><span class="den">h</span></span> = 2ax + ah + b</div><div class="cap">Divide each term by <span class="math">h</span></div></div><div class="step-row final"><div class="eq math">f&#x27;(x) = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span>&thinsp;(2ax + ah + b) = 2ax + b</div><div class="cap">As <span class="math">h →  0</span>, <span class="math">ah →  0</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 4 <span class="ex-sub">— root x</span></h3>
+          <p class="q">For <span class="math">f(x) = <span class="sqrt"><span class="rad">√</span><span class="radicand">x</span></span></span>, <span class="math">x &gt; 0</span>, find <span class="math">f&#x27;(x)</span> from first principles, and the gradient at <span class="math">x = 9</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">f&#x27;(x) = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span><span class="frac"><span class="num"><span class="sqrt"><span class="rad">√</span><span class="radicand">x + h</span></span>−<span class="sqrt"><span class="rad">√</span><span class="radicand">x</span></span></span><span class="den">h</span></span></div><div class="cap">Substitute. As <span class="math">h →  0</span>, the top <span class="math"><span class="sqrt"><span class="rad">√</span><span class="radicand">x + h</span></span>−<span class="sqrt"><span class="rad">√</span><span class="radicand">x</span></span> →  0</span>, like the bottom</div></div><div class="step-row"><div class="eq math eq-cont"> = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span><span class="frac"><span class="num">(<span class="sqrt"><span class="rad">√</span><span class="radicand">x + h</span></span>−<span class="sqrt"><span class="rad">√</span><span class="radicand">x</span></span>)(<span class="sqrt"><span class="rad">√</span><span class="radicand">x + h</span></span> + <span class="sqrt"><span class="rad">√</span><span class="radicand">x</span></span>)</span><span class="den">h(<span class="sqrt"><span class="rad">√</span><span class="radicand">x + h</span></span> + <span class="sqrt"><span class="rad">√</span><span class="radicand">x</span></span>)</span></span></div><div class="cap">Multiply top and bottom by <span class="math"><span class="sqrt"><span class="rad">√</span><span class="radicand">x + h</span></span> + <span class="sqrt"><span class="rad">√</span><span class="radicand">x</span></span></span></div></div><div class="step-row"><div class="eq math eq-cont"> = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span><span class="frac"><span class="num">(x + h)−x</span><span class="den">h(<span class="sqrt"><span class="rad">√</span><span class="radicand">x + h</span></span> + <span class="sqrt"><span class="rad">√</span><span class="radicand">x</span></span>)</span></span> = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span><span class="frac"><span class="num">1</span><span class="den"><span class="sqrt"><span class="rad">√</span><span class="radicand">x + h</span></span> + <span class="sqrt"><span class="rad">√</span><span class="radicand">x</span></span></span></span></div><div class="cap">Difference of two squares on top: <span class="math">(x + h)−x = h</span>, so cancel</div></div><div class="step-row final"><div class="eq math eq-cont"> = <span class="frac"><span class="num">1</span><span class="den">2<span class="sqrt"><span class="rad">√</span><span class="radicand">x</span></span></span></span> = <span class="frac"><span class="num">1</span><span class="den">2</span></span>x<sup>−<span class="frac"><span class="num">1</span><span class="den">2</span></span></sup></div><div class="cap">As <span class="math">h →  0</span>, <span class="math"><span class="sqrt"><span class="rad">√</span><span class="radicand">x + h</span></span> + <span class="sqrt"><span class="rad">√</span><span class="radicand">x</span></span> →  2<span class="sqrt"><span class="rad">√</span><span class="radicand">x</span></span></span></div></div><div class="step-row"><div class="eq math">f&#x27;(9) = <span class="frac"><span class="num">1</span><span class="den">2<span class="sqrt"><span class="rad">√</span><span class="radicand">9</span></span></span></span> = <span class="frac"><span class="num">1</span><span class="den">6</span></span></div><div class="cap">Hence the gradient at <span class="math">x = 9</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 (exam style) <span class="ex-sub">— exam proof for sin x</span></h3>
+          <p class="q">Given that, as <span class="math">h →  0</span>, <span class="math"><span class="frac"><span class="num"><span class="op">sin</span> h</span><span class="den">h</span></span> →  1</span> and <span class="math"><span class="frac"><span class="num"><span class="op">cos</span> h−1</span><span class="den">h</span></span> →  0</span>, prove from first principles that the derivative of <span class="math"><span class="op">sin</span> x</span> is <span class="math"><span class="op">cos</span> x</span>.   (5 marks)</p>
+          <div class="steps"><div class="step-row"><div class="eq math">f&#x27;(x) = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span><span class="frac"><span class="num"><span class="op">sin</span>(x + h)−<span class="op">sin</span> x</span><span class="den">h</span></span></div><div class="cap">Mark 1: the definition, with <span class="math">f(x) = <span class="op">sin</span> x</span></div></div><div class="step-row"><div class="eq math eq-cont"> = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span><span class="frac"><span class="num"><span class="op">sin</span> x<span class="op">cos</span> h + <span class="op">cos</span> x<span class="op">sin</span> h−<span class="op">sin</span> x</span><span class="den">h</span></span></div><div class="cap">Mark 2: expand <span class="math"><span class="op">sin</span>(x + h)</span> with the addition formula</div></div><div class="step-row"><div class="eq math eq-cont"> = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span><span class="delim">(</span><span class="frac"><span class="num"><span class="op">cos</span> h−1</span><span class="den">h</span></span><span class="op">sin</span> x + <span class="frac"><span class="num"><span class="op">sin</span> h</span><span class="den">h</span></span><span class="op">cos</span> x<span class="delim">)</span></div><div class="cap">Mark 3: group the <span class="math"><span class="op">sin</span> x</span> terms; split the fraction</div></div><div class="step-row"><div class="eq math eq-cont"> = 0 × <span class="op">sin</span> x + 1 × <span class="op">cos</span> x</div><div class="cap">Mark 4: use the two given limits</div></div><div class="step-row final"><div class="eq math eq-cont"> = <span class="op">cos</span> x</div><div class="cap">Mark 5: so the derivative of <span class="math"><span class="op">sin</span> x</span> is <span class="math"><span class="op">cos</span> x</span></div></div></div>
+        </article>
+    </section>
+    <section class="card page-break"><h2>Common Exam Mistakes to Avoid</h2>
+            <div class="m-pair">
+              <div class="m-title">1.  Squaring a bracket term by term</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">(x + h)<sup>2</sup> = x<sup>2</sup> + h<sup>2</sup></div><div class="mnote">The <span class="math">2xh</span> is missing</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">(x + h)<sup>2</sup> = x<sup>2</sup> + 2xh + h<sup>2</sup></div><div class="mnote">Expand fully</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">2.  Not bracketing <span class="math">f(x) = x<sup>2</sup>−3</span> when subtracting</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">f(x + h)−f(x) = 2xh + h<sup>2</sup>−6</div><div class="mnote"><span class="math">−6</span> has no <span class="math">h</span>: a warning sign</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">f(x + h)−f(x) = 2xh + h<sup>2</sup></div><div class="mnote">Every term has an <span class="math">h</span></div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">3.  Leaving <span class="math">h</span> in the answer, for <span class="math">f(x) = x<sup>2</sup></span></div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">f&#x27;(x) = 2x + h</div><div class="mnote">A chord gradient</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">f&#x27;(x) = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span>&thinsp;(2x + h) = 2x</div><div class="mnote">Take the limit</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">4.  Splitting <span class="math"><span class="op">sin</span>(x + h)</span></div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math"><span class="op">sin</span>(x + h) = <span class="op">sin</span> x + <span class="op">sin</span> h</div><div class="mnote">Sine is not a bracket</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math"><span class="op">sin</span>(x + h) = <span class="op">sin</span> x<span class="op">cos</span> h + <span class="op">cos</span> x<span class="op">sin</span> h</div><div class="mnote">Addition formula</div></div>
+              </div>
+            </div></section>
+    
+        <section class="card practice-card">
+          <h2>Your Turn — Practice Question</h2>
+          <p class="q">(a) Prove from first principles that, if <span class="math">f(x) = <span class="frac"><span class="num">1</span><span class="den">x</span></span></span>, then <span class="math">f&#x27;(x) = −<span class="frac"><span class="num">1</span><span class="den">x<sup>2</sup></span></span></span>.   (b) Hence find the gradient of <span class="math">y = <span class="frac"><span class="num">1</span><span class="den">x</span></span></span> at <span class="math">x = 2</span>.</p>
+          <details class="sol-toggle">
+            <summary>Show / Hide Step-by-Step Verified Solution</summary>
+            <div class="steps"><div class="step-row"><div class="eq math">f&#x27;(x) = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span><span class="frac"><span class="num">1</span><span class="den">h</span></span><span class="delim">(</span><span class="frac"><span class="num">1</span><span class="den">x + h</span></span>−<span class="frac"><span class="num">1</span><span class="den">x</span></span><span class="delim">)</span></div><div class="cap">(a)  Substitute into the definition</div></div><div class="step-row"><div class="eq math"> = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span><span class="frac"><span class="num">1</span><span class="den">h</span></span> · <span class="frac"><span class="num">x−(x + h)</span><span class="den">x(x + h)</span></span></div><div class="cap">Combine the fractions over <span class="math">x(x + h)</span></div></div><div class="step-row"><div class="eq math"> = <span class="limop"><span class="op">lim</span><sub>h →  0</sub></span><span class="frac"><span class="num">−1</span><span class="den">x(x + h)</span></span></div><div class="cap">The top is <span class="math">x−(x + h) = −h</span>: cancel the <span class="math">h</span></div></div><div class="step-row final"><div class="eq math"> = −<span class="frac"><span class="num">1</span><span class="den">x<sup>2</sup></span></span></div><div class="cap">As <span class="math">h →  0</span>, <span class="math">x(x + h) →  x<sup>2</sup></span></div></div><div class="step-row final"><div class="eq math">f&#x27;(2) = −<span class="frac"><span class="num">1</span><span class="den">2<sup>2</sup></span></span> = −<span class="frac"><span class="num">1</span><span class="den">4</span></span></div><div class="cap">(b)  Put <span class="math">x = 2</span></div></div></div>
+          </details>
+        </section>
+    <nav class="pager no-print"><a href="../index.html">← All 25 Topics</a> <a href="trig-identities.html">← Trig Identities: Prove and Solve</a> <a href="chain-rule.html">The Chain Rule →</a></nav>
+    
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Companion printable revision notes for <strong>A-Level Maths, Step by Step</strong> · All worked examples verified symbolically with SymPy · Free for students and teachers to print.</p>
+  </div>
+</footer>
+</body>
+</html>

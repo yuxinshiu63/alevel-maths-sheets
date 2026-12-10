@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hypothesis Testing with the Binomial Distribution – A-Level Maths Printable Cheat Sheet</title>
+<meta name="description" content="Printable A-Level Maths revision notes for Hypothesis Testing with the Binomial Distribution: key formulas, 8 SymPy-verified worked examples, common exam mistakes, and practice question.">
+<link rel="canonical" href="https://yuxinshiu63.github.io/alevel-maths-sheets/topics/hypothesis-testing.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Hypothesis Testing with the Binomial Distribution – A-Level Maths Cheat Sheet", "educationalLevel": "A-Level", "learningResourceType": "Study Guide", "description": "Printable A-Level Maths revision sheet for Hypothesis Testing with the Binomial Distribution: key formulas, 8 worked examples, common exam mistakes, and practice question.", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<header class="hdr no-print">
+  <div class="wrap hdr-in">
+    <a class="brand" href="../index.html">A-Level Maths Cheat Sheets</a>
+    <nav class="nav">
+      <a href="../index.html">All 25 Topics</a>
+      <a href="../formulas.html">Master Formula Sheet</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+    <div class="crumb no-print"><a href="../index.html">Home</a> / <span>Statistics &amp; Mechanics</span> / <strong>Hypothesis Testing with the Binomial Distribution</strong></div>
+    <div class="topic-head">
+      <div>
+        <span class="strand-pill">Statistics &amp; Mechanics</span>
+        <h1>Hypothesis Testing with the Binomial Distribution</h1>
+        <p class="sub">A-level Maths · binomial tests from hypotheses to conclusion</p>
+      </div>
+      <button type="button" class="print-btn no-print" onclick="window.print()">Print / Save PDF</button>
+    </div>
+    
+        <section class="key-box">
+          <div class="key-label">KEY FORMULA &amp; EXAM RECIPE</div>
+          <div class="key-formula math">P(X ≥  x) = 1−P(X ≤  x−1)</div>
+          <p class="recipe">Hypotheses about <span class="math">p</span>, distribution under <span class="math">H<sub>0</sub></span>, p-value or critical region, half the level per tail if two-tailed, then a conclusion in context.</p>
+        </section>
+    
+    <section class="card"><h2>A binomial test in six steps</h2><div class="m-step"><span class="m-num">1</span><span>Define <span class="math">p</span>: the proportion in the whole population</span></div><div class="m-step"><span class="m-num">2</span><span>Write <span class="math">H<sub>0</sub></span> and <span class="math">H<sub>1</sub></span> using <span class="math">p</span>; <span class="math">H<sub>1</sub></span> fixes the tail</span></div><div class="m-step"><span class="m-num">3</span><span>State the distribution of <span class="math">X</span> if <span class="math">H<sub>0</sub></span> is true</span></div><div class="m-step"><span class="m-num">4</span><span>Find the p-value, or the critical region</span></div><div class="m-step"><span class="m-num">5</span><span>Compare with the significance level (half of it per tail if two-tailed)</span></div><div class="m-step"><span class="m-num">6</span><span>Conclude in context: evidence, never proof</span></div><div class="m-math math">P(X ≥  x) = 1−P(X ≤  x−1)</div></section>
+    <section class="sec">
+      <h2>Worked Examples (8 Step-by-Step)</h2>
+      
+        <article class="ex-card">
+          <h3>Example 1 <span class="ex-sub">— upper tail with a p-value</span></h3>
+          <p class="q">On a website, 10% of visitors click the Buy button. After a redesign, 7 of a random sample of 30 visitors click it. Test, at the 5% level, whether the proportion has increased.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">H<sub>0</sub>:&nbsp;p = 0.1</div><div class="cap"><span class="math">p</span>: proportion of all visitors who click Buy</div></div><div class="step-row"><div class="eq math">H<sub>1</sub>:&nbsp;p &gt; 0.1</div><div class="cap">Looking for an increase: upper tail</div></div><div class="step-row"><div class="eq math">X ∼  B(30,&nbsp;0.1)</div><div class="cap"><span class="math">X</span>: clicks in the sample, if <span class="math">H<sub>0</sub></span> is true</div></div><div class="step-row"><div class="eq math">P(X ≥  7) = 1−P(X ≤  6) ≈  0.0258</div><div class="cap">p-value: 7 or more, as extreme or more</div></div><div class="step-row"><div class="eq math">0.0258 &lt; 0.05</div><div class="cap">Compare with the significance level</div></div><div class="step-row final"><div class="eq math"><span class="mtext">Reject </span>H<sub>0</sub></div><div class="cap">There is evidence at the 5% level that more visitors now click Buy</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 2 <span class="ex-sub">— lower tail</span></h3>
+          <p class="q">A café owner believes 40% of customers order a pastry. After a price rise, 5 of a random sample of 20 customers order one. Test, at the 10% level, whether the proportion has fallen.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">H<sub>0</sub>:&nbsp;p = 0.4</div><div class="cap"><span class="math">p</span>: proportion of all customers who order a pastry</div></div><div class="step-row"><div class="eq math">H<sub>1</sub>:&nbsp;p &lt; 0.4</div><div class="cap">A fall: lower tail</div></div><div class="step-row"><div class="eq math">X ∼  B(20,&nbsp;0.4)</div><div class="cap">Under <span class="math">H<sub>0</sub></span>, the mean is <span class="math">np = 8</span>; 5 is below the mean</div></div><div class="step-row"><div class="eq math">P(X ≤  5) ≈  0.1256</div><div class="cap">Lower tail: 5 or fewer</div></div><div class="step-row"><div class="eq math">0.1256 &gt; 0.1</div><div class="cap">Not below the significance level</div></div><div class="step-row final"><div class="eq math"><span class="mtext">Do not reject </span>H<sub>0</sub></div><div class="cap">Not enough evidence at the 10% level that the proportion has fallen</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 3 <span class="ex-sub">— finding a critical region</span></h3>
+          <p class="q">A seed company claims 85% of its seeds germinate. A gardener plants 20 of them. Find the critical region for a 10% test of whether the rate is lower than claimed, and the actual significance level.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">H<sub>0</sub>:&nbsp;p = 0.85</div><div class="cap"><span class="math">p</span>: proportion of all the company&#x27;s seeds that germinate</div></div><div class="step-row"><div class="eq math">H<sub>1</sub>:&nbsp;p &lt; 0.85</div><div class="cap">Fewer than claimed: lower tail</div></div><div class="step-row"><div class="eq math">X ∼  B(20,&nbsp;0.85)</div><div class="cap">Number of the 20 seeds that germinate, under <span class="math">H<sub>0</sub></span></div></div><div class="step-row"><div class="eq math">P(X ≤  15) ≈  0.1702</div><div class="cap"><span class="math">0.1702 &gt; 0.1</span>, so 15 is not in the region</div></div><div class="step-row"><div class="eq math">P(X ≤  14) ≈  0.0673</div><div class="cap"><span class="math">0.0673 &lt; 0.1</span>, so 14 is in the region</div></div><div class="step-row"><div class="eq math"><span class="mtext">CR: </span>X ≤  14</div><div class="cap">The largest lower tail with probability at most 10%</div></div><div class="step-row final"><div class="eq math">P(X ≤  14) ≈  0.0673 = 6.73%</div><div class="cap">Actual significance level: P(reject <span class="math">H<sub>0</sub></span> when it is true)</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 4 <span class="ex-sub">— a two-tailed test</span></h3>
+          <p class="q">A footballer has always scored from half of his penalties. This season he scores 17 out of 24. Test, at the 5% level, whether his scoring rate has changed.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">H<sub>0</sub>:&nbsp;p = 0.5</div><div class="cap"><span class="math">p</span>: probability that he scores from a penalty</div></div><div class="step-row"><div class="eq math">H<sub>1</sub>:&nbsp;p ≠  0.5</div><div class="cap">Changed, in either direction: two tails</div></div><div class="step-row"><div class="eq math">X ∼  B(24,&nbsp;0.5)</div><div class="cap">Under <span class="math">H<sub>0</sub></span>, the mean is <span class="math">np = 12</span></div></div><div class="step-row"><div class="eq math">P(X ≥  17) = 1−P(X ≤  16) ≈  0.0320</div><div class="cap">17 is above the mean: upper tail</div></div><div class="step-row"><div class="eq math">0.0320 &gt; 0.025</div><div class="cap">Each tail gets half: <span class="math"><span class="frac"><span class="num">0.05</span><span class="den">2</span></span> = 0.025</span></div></div><div class="step-row final"><div class="eq math"><span class="mtext">Do not reject </span>H<sub>0</sub></div><div class="cap">Insufficient evidence at the 5% level that his rate has changed</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 (exam-style) <span class="ex-sub">— exam-style question</span></h3>
+          <p class="q">In a town, 40% of adults hold a bus pass. An officer believes this has changed and will survey a random sample of 30 adults. (a) Find the critical region at the 5% level, with at most 2.5% in each tail.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">H<sub>0</sub>:&nbsp;p = 0.4</div><div class="cap"><span class="math">p</span>: proportion of all adults in the town with a pass</div></div><div class="step-row"><div class="eq math">H<sub>1</sub>:&nbsp;p ≠  0.4</div><div class="cap">&#x27;Changed&#x27;: two-tailed</div></div><div class="step-row"><div class="eq math">X ∼  B(30,&nbsp;0.4)</div><div class="cap">Adults in the sample with a pass, if <span class="math">H<sub>0</sub></span> is true</div></div><div class="step-row"><div class="eq math">P(X ≤  6) ≈  0.0172</div><div class="cap">Lower tail: <span class="math">0.0172 &lt; 0.025</span></div></div><div class="step-row"><div class="eq math">P(X ≤  7) ≈  0.0435</div><div class="cap"><span class="math">0.0435 &gt; 0.025</span>, so 7 is not included</div></div><div class="step-row"><div class="eq math">P(X ≥  18) = 1−P(X ≤  17) ≈  0.0212</div><div class="cap">Upper tail: <span class="math">0.0212 &lt; 0.025</span></div></div><div class="step-row"><div class="eq math">P(X ≥  17) = 1−P(X ≤  16) ≈  0.0481</div><div class="cap"><span class="math">0.0481 &gt; 0.025</span>, so 17 is not included</div></div><div class="step-row final"><div class="eq math"><span class="mtext">CR: </span>X ≤  6&nbsp;<span class="mtext">or</span>&nbsp;X ≥  18</div><div class="cap">Both tails together</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 (continued) <span class="ex-sub">— exam-style question</span></h3>
+          <p class="q">(b) State the actual significance level. (c) In the sample, 5 adults hold a bus pass. Complete the test.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">P(X ≤  6) + P(X ≥  18) ≈  0.0384 = 3.84%</div><div class="cap">(b) Actual significance level: both tails</div></div><div class="step-row"><div class="eq math">5 ≤  6</div><div class="cap">(c) The observed 5 is in the critical region</div></div><div class="step-row final"><div class="eq math"><span class="mtext">Reject </span>H<sub>0</sub></div><div class="cap">Evidence at the 5% level that the proportion with a pass has changed</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Your turn (1)</h3>
+          <p class="q">At a gym, 35% of members cycle there. Using a random sample of 25 members, find the critical region for a 5% test of whether this proportion has fallen.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">H<sub>0</sub>:&nbsp;p = 0.35</div><div class="cap"><span class="math">p</span>: proportion of all members who cycle</div></div><div class="step-row"><div class="eq math">H<sub>1</sub>:&nbsp;p &lt; 0.35</div><div class="cap">A fall: lower tail</div></div><div class="step-row"><div class="eq math">X ∼  B(25,&nbsp;0.35)</div><div class="cap">Under <span class="math">H<sub>0</sub></span></div></div><div class="step-row"><div class="eq math">P(X ≤  4) ≈  0.0320</div><div class="cap"><span class="math">0.0320 &lt; 0.05</span>: 4 is in the region</div></div><div class="step-row"><div class="eq math">P(X ≤  5) ≈  0.0826</div><div class="cap"><span class="math">0.0826 &gt; 0.05</span>: 5 is not</div></div><div class="step-row final"><div class="eq math"><span class="mtext">CR: </span>X ≤  4</div><div class="cap">Critical region</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Your turn (2)</h3>
+          <p class="q">A spinner should land on red with probability 0.2. In 15 spins it lands on red 7 times. Test, at the 1% level, whether it lands on red more often than it should.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">H<sub>0</sub>:&nbsp;p = 0.2</div><div class="cap"><span class="math">p</span>: probability that the spinner lands on red</div></div><div class="step-row"><div class="eq math">H<sub>1</sub>:&nbsp;p &gt; 0.2</div><div class="cap">More often: upper tail</div></div><div class="step-row"><div class="eq math">X ∼  B(15,&nbsp;0.2)</div><div class="cap">Under <span class="math">H<sub>0</sub></span></div></div><div class="step-row"><div class="eq math">P(X ≥  7) = 1−P(X ≤  6) ≈  0.0181</div><div class="cap">The p-value</div></div><div class="step-row"><div class="eq math">0.0181 &gt; 0.01</div><div class="cap">Compare with 1%</div></div><div class="step-row final"><div class="eq math"><span class="mtext">Do not reject </span>H<sub>0</sub></div><div class="cap">Not enough evidence at the 1% level that red comes up more often</div></div></div>
+        </article>
+    </section>
+    <section class="card page-break"><h2>Common Exam Mistakes to Avoid</h2>
+            <div class="m-pair">
+              <div class="m-title">1.  Hypotheses about the sample</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">H<sub>1</sub>:&nbsp;x &gt; 0.1</div><div class="mnote"><span class="math">x</span> is a count from one sample</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">H<sub>1</sub>:&nbsp;p &gt; 0.1</div><div class="mnote"><span class="math">p</span> belongs to the whole population</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">2.  One value instead of the tail</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math"><span class="mtext">p-value</span> = P(X = 7) ≈  0.0180</div><div class="mnote">only the single value 7</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math"><span class="mtext">p-value</span> = P(X ≥  7) ≈  0.0258</div><div class="mnote">7 or more, as in Example 1</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">3.  Two tails, full significance level</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">0.0320 &lt; 0.05 ⇒ <span class="mtext">reject </span>H<sub>0</sub></div><div class="mnote">the whole 5% used on one tail</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">0.0320 &gt; 0.025 ⇒ <span class="mtext">do not reject </span>H<sub>0</sub></div><div class="mnote">each tail gets 2.5%, as in Example 4</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">4.  Claiming proof</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math"><span class="mtext">This proves </span>H<sub>0</sub><span class="mtext"> is true</span></div><div class="mnote">a test never proves a hypothesis</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math"><span class="mtext">Not enough evidence to reject </span>H<sub>0</sub></div><div class="mnote">as in Example 2</div></div>
+              </div>
+            </div></section>
+    
+    <nav class="pager no-print"><a href="../index.html">← All 25 Topics</a> <a href="binomial-distribution.html">← The Binomial Distribution</a> <a href="suvat-equations.html">SUVAT Equations →</a></nav>
+    
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Companion printable revision notes for <strong>A-Level Maths, Step by Step</strong> · All worked examples verified symbolically with SymPy · Free for students and teachers to print.</p>
+  </div>
+</footer>
+</body>
+</html>

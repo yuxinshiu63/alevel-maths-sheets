@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Trapezium Rule – A-Level Maths Printable Cheat Sheet</title>
+<meta name="description" content="Printable A-Level Maths revision notes for The Trapezium Rule: key formulas, 6 SymPy-verified worked examples, common exam mistakes, and practice question.">
+<link rel="canonical" href="https://yuxinshiu63.github.io/alevel-maths-sheets/topics/trapezium-rule.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "The Trapezium Rule – A-Level Maths Cheat Sheet", "educationalLevel": "A-Level", "learningResourceType": "Study Guide", "description": "Printable A-Level Maths revision sheet for The Trapezium Rule: key formulas, 6 worked examples, common exam mistakes, and practice question.", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<header class="hdr no-print">
+  <div class="wrap hdr-in">
+    <a class="brand" href="../index.html">A-Level Maths Cheat Sheets</a>
+    <nav class="nav">
+      <a href="../index.html">All 25 Topics</a>
+      <a href="../formulas.html">Master Formula Sheet</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+    <div class="crumb no-print"><a href="../index.html">Home</a> / <span>Integration &amp; Differential Equations</span> / <strong>The Trapezium Rule</strong></div>
+    <div class="topic-head">
+      <div>
+        <span class="strand-pill">Integration &amp; Differential Equations</span>
+        <h1>The Trapezium Rule</h1>
+        <p class="sub">A-level Maths · estimating an integral with trapezia</p>
+      </div>
+      <button type="button" class="print-btn no-print" onclick="window.print()">Print / Save PDF</button>
+    </div>
+    
+        <section class="key-box">
+          <div class="key-label">KEY FORMULA &amp; EXAM RECIPE</div>
+          <div class="key-formula math"><span class="frac"><span class="num">h</span><span class="den">2</span></span>(y<sub>0</sub> + y<sub>1</sub>) + <span class="frac"><span class="num">h</span><span class="den">2</span></span>(y<sub>1</sub> + y<sub>2</sub>) + <span class="frac"><span class="num">h</span><span class="den">2</span></span>(y<sub>2</sub> + y<sub>3</sub>) = <span class="frac"><span class="num">h</span><span class="den">2</span></span><span class="delim">[</span>y<sub>0</sub> + y<sub>3</sub> + 2(y<sub>1</sub> + y<sub>2</sub>)<span class="delim">]</span></div>
+          <p class="recipe">Width <span class="math">h</span> is <span class="math"><span class="frac"><span class="num">b−a</span><span class="den">n</span></span></span>   →   <span class="math">n + 1</span> heights   →   ends once, middles twice   →   times <span class="math"><span class="frac"><span class="num">h</span><span class="den">2</span></span></span></p>
+        </section>
+    
+    <section class="card"><h2>The trapezium rule</h2><div class="m-step"><span class="m-num">1</span><span>Split <span class="math">a</span> to <span class="math">b</span> into <span class="math">n</span> strips. Each has width <span class="math">h</span>, which is <span class="math"><span class="frac"><span class="num">b−a</span><span class="den">n</span></span></span>.</span></div><div class="m-step"><span class="m-num">2</span><span>Find the <span class="math">n + 1</span> heights, <span class="math">y<sub>0</sub></span> to <span class="math">y<sub>n</sub></span>, all to the same number of decimal places.</span></div><div class="m-math math"><span class="limop"><span class="bigop">∫</span><span class="limstack"><span class="lsup">b</span><span class="lsub">a</span></span></span>y&thinsp;dx ≈ <span class="frac"><span class="num">h</span><span class="den">2</span></span><span class="delim">[</span>y<sub>0</sub> + y<sub>n</sub> + 2(y<sub>1</sub> + y<sub>2</sub> + … + y<sub>n−1</sub>)<span class="delim">]</span></div><div class="m-step"><span class="m-num">3</span><span>Ends once, middles twice. Round only the final answer.</span></div><div class="m-step"><span class="m-num">4</span><span>Curve bends down: an underestimate. Bends up: an overestimate. More strips: a better estimate.</span></div></section>
+    <section class="sec">
+      <h2>Worked Examples (6 Step-by-Step)</h2>
+      
+        <article class="ex-card">
+          <h3>Example 1 <span class="ex-sub">— exact heights</span></h3>
+          <p class="q">Use the trapezium rule with 3 strips to estimate <span class="math"><span class="limop"><span class="bigop">∫</span><span class="limstack"><span class="lsup">3</span><span class="lsub">0</span></span></span><span class="frac"><span class="num">12</span><span class="den">x + 1</span></span>&thinsp;dx</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">h = <span class="frac"><span class="num">3−0</span><span class="den">3</span></span> = 1</div><div class="cap">3 strips, so 4 heights</div></div><div class="step-row"><div class="eq math">y<sub>0</sub> = f(0) = 12</div><div class="cap"><span class="math">f(x) = <span class="frac"><span class="num">12</span><span class="den">x + 1</span></span></span></div></div><div class="step-row"><div class="eq math">y<sub>1</sub> = f(1) = 6</div><div class="cap"></div></div><div class="step-row"><div class="eq math">y<sub>2</sub> = f(2) = 4</div><div class="cap"></div></div><div class="step-row"><div class="eq math">y<sub>3</sub> = f(3) = 3</div><div class="cap">Exact, so no rounding</div></div><div class="step-row"><div class="eq math">T = <span class="frac"><span class="num">h</span><span class="den">2</span></span><span class="delim">[</span>y<sub>0</sub> + y<sub>3</sub> + 2(y<sub>1</sub> + y<sub>2</sub>)<span class="delim">]</span> = <span class="frac"><span class="num">1</span><span class="den">2</span></span><span class="delim">[</span>12 + 3 + 2(6 + 4)<span class="delim">]</span></div><div class="cap">Ends once, middles twice</div></div><div class="step-row final"><div class="eq math eq-cont"> = <span class="frac"><span class="num">1</span><span class="den">2</span></span> ×  35 = 17.5</div><div class="cap">The estimate</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 2 <span class="ex-sub">— rounding the heights</span></h3>
+          <p class="q">Use the trapezium rule with 4 strips to estimate <span class="math"><span class="limop"><span class="bigop">∫</span><span class="limstack"><span class="lsup">2</span><span class="lsub">0</span></span></span><span class="sqrt"><span class="rad">√</span><span class="radicand">1 + x<sup>3</sup></span></span>&thinsp;dx</span>, giving your answer to 3 decimal places.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">h = <span class="frac"><span class="num">2−0</span><span class="den">4</span></span> = 0.5</div><div class="cap">4 strips, so 5 heights</div></div><div class="step-row"><div class="eq math">f(0) = <span class="sqrt"><span class="rad">√</span><span class="radicand">1</span></span> = 1</div><div class="cap"><span class="math">f(x) = <span class="sqrt"><span class="rad">√</span><span class="radicand">1 + x<sup>3</sup></span></span></span></div></div><div class="step-row"><div class="eq math">f(0.5) = <span class="sqrt"><span class="rad">√</span><span class="radicand">1.125</span></span> ≈  1.0607</div><div class="cap">Every height to 4 decimal places</div></div><div class="step-row"><div class="eq math">f(1) = <span class="sqrt"><span class="rad">√</span><span class="radicand">2</span></span> ≈  1.4142</div><div class="cap"></div></div><div class="step-row"><div class="eq math">f(1.5) = <span class="sqrt"><span class="rad">√</span><span class="radicand">4.375</span></span> ≈  2.0917</div><div class="cap"></div></div><div class="step-row"><div class="eq math">f(2) = <span class="sqrt"><span class="rad">√</span><span class="radicand">9</span></span> = 3</div><div class="cap"></div></div><div class="step-row"><div class="eq math">T = <span class="frac"><span class="num">0.5</span><span class="den">2</span></span><span class="delim">[</span>1 + 3 + 2(1.0607 + 1.4142 + 2.0917)<span class="delim">]</span> = 0.25 ×  13.1332</div><div class="cap">Ends once, middles twice</div></div><div class="step-row final"><div class="eq math eq-cont"> = 3.2833 ≈  3.283</div><div class="cap">Round only at the end</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 3 <span class="ex-sub">— more strips, smaller error</span></h3>
+          <p class="q">Estimate <span class="math"><span class="limop"><span class="bigop">∫</span><span class="limstack"><span class="lsup">2</span><span class="lsub">0</span></span></span>x<sup>3</sup>&thinsp;dx</span> with the trapezium rule, using 2 strips and then 4 strips. Find the percentage error in each estimate.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">T<sub>2</sub> = <span class="frac"><span class="num">1</span><span class="den">2</span></span><span class="delim">[</span>0 + 8 + 2 ×  1<span class="delim">]</span> = 5</div><div class="cap">2 strips of width 1</div></div><div class="step-row"><div class="eq math">T<sub>4</sub> = <span class="frac"><span class="num">0.5</span><span class="den">2</span></span><span class="delim">[</span>0 + 8 + 2(0.125 + 1 + 3.375)<span class="delim">]</span></div><div class="cap">4 strips of width 0.5</div></div><div class="step-row"><div class="eq math eq-cont"> = 0.25 ×  17 = 4.25</div><div class="cap"></div></div><div class="step-row"><div class="eq math">A = <span class="limop"><span class="bigop">∫</span><span class="limstack"><span class="lsup">2</span><span class="lsub">0</span></span></span>x<sup>3</sup>&thinsp;dx = <span class="delim">[</span><span class="frac"><span class="num">1</span><span class="den">4</span></span>x<sup>4</sup><span class="delim">]</span><sub>0</sub><sup>2</sup> = 4</div><div class="cap">The exact value</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">T<sub>2</sub>−A</span><span class="den">A</span></span> ×  100% = <span class="frac"><span class="num">1</span><span class="den">4</span></span> ×  100% = 25%</div><div class="cap">Percentage error with 2 strips</div></div><div class="step-row final"><div class="eq math"><span class="frac"><span class="num">T<sub>4</sub>−A</span><span class="den">A</span></span> ×  100% = <span class="frac"><span class="num">0.25</span><span class="den">4</span></span> ×  100% = 6.25%</div><div class="cap">With 4 strips: a quarter of the error</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 4 <span class="ex-sub">— an underestimate, and hence</span></h3>
+          <p class="q">Use the trapezium rule with 4 strips to estimate <span class="math"><span class="limop"><span class="bigop">∫</span><span class="limstack"><span class="lsup">3</span><span class="lsub">1</span></span></span><span class="op">ln</span> x&thinsp;dx</span> to 3 decimal places. Hence estimate <span class="math"><span class="limop"><span class="bigop">∫</span><span class="limstack"><span class="lsup">3</span><span class="lsub">1</span></span></span><span class="op">ln</span>(x<sup>3</sup>)&thinsp;dx</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">h = <span class="frac"><span class="num">3−1</span><span class="den">4</span></span> = 0.5</div><div class="cap">4 strips, so 5 heights</div></div><div class="step-row"><div class="eq math">f(1.5) = <span class="op">ln</span> 1.5 ≈  0.4055</div><div class="cap"><span class="math">f(1) = <span class="op">ln</span> 1 = 0</span></div></div><div class="step-row"><div class="eq math">f(2) = <span class="op">ln</span> 2 ≈  0.6931</div><div class="cap"></div></div><div class="step-row"><div class="eq math">f(2.5) = <span class="op">ln</span> 2.5 ≈  0.9163</div><div class="cap"></div></div><div class="step-row"><div class="eq math">f(3) = <span class="op">ln</span> 3 ≈  1.0986</div><div class="cap"></div></div><div class="step-row"><div class="eq math">T = <span class="frac"><span class="num">0.5</span><span class="den">2</span></span><span class="delim">[</span>0 + 1.0986 + 2(0.4055 + 0.6931 + 0.9163)<span class="delim">]</span> = 0.25 ×  5.1284</div><div class="cap">Ends once, middles twice</div></div><div class="step-row final"><div class="eq math eq-cont"> = 1.2821 ≈  1.282</div><div class="cap">Bends down: an underestimate</div></div><div class="step-row final"><div class="eq math">3 ×  1.282 = 3.846</div><div class="cap"><span class="math"><span class="op">ln</span>(x<sup>3</sup>) = 3<span class="op">ln</span> x</span>, so 3 times as big</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 (exam-style) <span class="ex-sub">— exam-style</span></h3>
+          <p class="q"><span class="math">R</span> is the region under <span class="math">y = xe<sup>x</sup></span> for <span class="math">x</span> from 0 to 1. (a) Use the trapezium rule with 4 strips to estimate the area of <span class="math">R</span> to 3 decimal places. (b) Find the exact area. (c) Find the percentage error. (d) Is (a) an overestimate or an underestimate? Explain why.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">h = <span class="frac"><span class="num">1−0</span><span class="den">4</span></span> = 0.25</div><div class="cap">(a) 4 strips, so 5 heights</div></div><div class="step-row"><div class="eq math">f(0.25) = 0.25e<sup>0.25</sup> ≈  0.3210</div><div class="cap"><span class="math">f(x) = xe<sup>x</sup></span>, and <span class="math">f(0) = 0</span></div></div><div class="step-row"><div class="eq math">f(0.5) = 0.5e<sup>0.5</sup> ≈  0.8244</div><div class="cap"></div></div><div class="step-row"><div class="eq math">f(0.75) = 0.75e<sup>0.75</sup> ≈  1.5878</div><div class="cap"></div></div><div class="step-row"><div class="eq math">f(1) = e ≈  2.7183</div><div class="cap"></div></div><div class="step-row"><div class="eq math">T = <span class="frac"><span class="num">0.25</span><span class="den">2</span></span><span class="delim">[</span>0 + 2.7183 + 2(0.3210 + 0.8244 + 1.5878)<span class="delim">]</span></div><div class="cap">Ends once, middles twice</div></div><div class="step-row final"><div class="eq math eq-cont"> = 0.125 ×  8.1847 ≈  1.023</div><div class="cap">(a) to 3 decimal places</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 (continued) <span class="ex-sub">— exam-style</span></h3>
+          <p class="q">The trapezium rule with 4 strips gives 1.023 for the area under <span class="math">y = xe<sup>x</sup></span>, for <span class="math">x</span> from 0 to 1. (b) Find the exact area. (c) Find the percentage error. (d) Is 1.023 an overestimate or an underestimate? Explain why.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">A = <span class="limop"><span class="bigop">∫</span><span class="limstack"><span class="lsup">1</span><span class="lsub">0</span></span></span>xe<sup>x</sup>&thinsp;dx = <span class="delim">[</span>xe<sup>x</sup><span class="delim">]</span><sub>0</sub><sup>1</sup>−<span class="limop"><span class="bigop">∫</span><span class="limstack"><span class="lsup">1</span><span class="lsub">0</span></span></span>e<sup>x</sup>&thinsp;dx</div><div class="cap">(b) By parts: differentiate <span class="math">x</span>, integrate <span class="math">e<sup>x</sup></span></div></div><div class="step-row final"><div class="eq math eq-cont"> = e−(e−1) = 1</div><div class="cap">The exact area</div></div><div class="step-row final"><div class="eq math"><span class="frac"><span class="num">1.023−A</span><span class="den">A</span></span> ×  100% = <span class="frac"><span class="num">0.023</span><span class="den">1</span></span> ×  100% = 2.3%</div><div class="cap">(c) Error over exact value, times 100%</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = xe<sup>x</sup> + e<sup>x</sup> = (x + 1)e<sup>x</sup></div><div class="cap">(d) Product rule</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">d<sup>2</sup>y</span><span class="den">dx<sup>2</sup></span></span> = (x + 1)e<sup>x</sup> + e<sup>x</sup> = (x + 2)e<sup>x</sup></div><div class="cap">Positive from 0 to 1: bends up, so an overestimate</div></div></div>
+        </article>
+    </section>
+    <section class="card page-break"><h2>Common Exam Mistakes to Avoid</h2>
+            <div class="m-pair">
+              <div class="m-title">1.  Dividing by the number of heights</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">h = <span class="frac"><span class="num">2−0</span><span class="den">5</span></span> = 0.4</div><div class="mnote">4 strips have 5 heights: this divides by 5</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">h = <span class="frac"><span class="num">2−0</span><span class="den">4</span></span> = 0.5</div><div class="mnote">Divide by the number of strips</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">2.  Doubling the ends, not the middles</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">T = <span class="frac"><span class="num">1</span><span class="den">2</span></span><span class="delim">[</span>2(12 + 3) + 6 + 4<span class="delim">]</span> = 20</div><div class="mnote">The ends counted twice</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">T = <span class="frac"><span class="num">1</span><span class="den">2</span></span><span class="delim">[</span>12 + 3 + 2(6 + 4)<span class="delim">]</span> = 17.5</div><div class="mnote">Ends once, middles twice</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">3.  Forgetting to halve <span class="math">h</span></div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">T = 0.5 ×  17 = 8.5</div><div class="mnote">Twice the right answer</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">T = 0.25 ×  17 = 4.25</div><div class="mnote"><span class="math">h</span> is 0.5, so half of <span class="math">h</span> is 0.25</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">4.  Rounding the heights too early</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">T = 0.25 ×  13.2 = 3.3</div><div class="mnote">Heights rounded to 1 decimal place first</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">T ≈  3.283</div><div class="mnote">Heights to 4 decimal places, then round the answer</div></div>
+              </div>
+            </div></section>
+    
+        <section class="card practice-card">
+          <h2>Your Turn — Practice Question</h2>
+          <p class="q">Use the trapezium rule with 4 strips to estimate <span class="math"><span class="limop"><span class="bigop">∫</span><span class="limstack"><span class="lsup">1</span><span class="lsub">0</span></span></span>e<sup>x<sup>2</sup></sup>&thinsp;dx</span> to 3 decimal places. Is it an overestimate or an underestimate?</p>
+          <details class="sol-toggle">
+            <summary>Show / Hide Step-by-Step Verified Solution</summary>
+            <div class="steps"><div class="step-row"><div class="eq math">h = <span class="frac"><span class="num">1−0</span><span class="den">4</span></span> = 0.25</div><div class="cap">4 strips, so 5 heights</div></div><div class="step-row"><div class="eq math">f(0.25) = e<sup>0.0625</sup> ≈  1.0645</div><div class="cap"><span class="math">f(x) = e<sup>x<sup>2</sup></sup></span>, and <span class="math">f(0) = 1</span></div></div><div class="step-row"><div class="eq math">f(0.5) = e<sup>0.25</sup> ≈  1.2840</div><div class="cap"></div></div><div class="step-row"><div class="eq math">f(0.75) = e<sup>0.5625</sup> ≈  1.7551</div><div class="cap"></div></div><div class="step-row"><div class="eq math">f(1) = e ≈  2.7183</div><div class="cap"></div></div><div class="step-row"><div class="eq math">T = <span class="frac"><span class="num">0.25</span><span class="den">2</span></span><span class="delim">[</span>1 + 2.7183 + 2(1.0645 + 1.2840 + 1.7551)<span class="delim">]</span></div><div class="cap">Ends once, middles twice</div></div><div class="step-row final"><div class="eq math"> = 0.125 ×  11.9255 ≈  1.491</div><div class="cap">Bends up: an overestimate</div></div></div>
+          </details>
+        </section>
+    <nav class="pager no-print"><a href="../index.html">← All 25 Topics</a> <a href="parametric-integration.html">← Parametric Integration</a> <a href="differential-equations.html">Separable Differential Equations →</a></nav>
+    
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Companion printable revision notes for <strong>A-Level Maths, Step by Step</strong> · All worked examples verified symbolically with SymPy · Free for students and teachers to print.</p>
+  </div>
+</footer>
+</body>
+</html>

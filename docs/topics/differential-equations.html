@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Separable Differential Equations – A-Level Maths Printable Cheat Sheet</title>
+<meta name="description" content="Printable A-Level Maths revision notes for Separable Differential Equations: key formulas, 6 SymPy-verified worked examples, common exam mistakes, and practice question.">
+<link rel="canonical" href="https://yuxinshiu63.github.io/alevel-maths-sheets/topics/differential-equations.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Separable Differential Equations – A-Level Maths Cheat Sheet", "educationalLevel": "A-Level", "learningResourceType": "Study Guide", "description": "Printable A-Level Maths revision sheet for Separable Differential Equations: key formulas, 6 worked examples, common exam mistakes, and practice question.", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<header class="hdr no-print">
+  <div class="wrap hdr-in">
+    <a class="brand" href="../index.html">A-Level Maths Cheat Sheets</a>
+    <nav class="nav">
+      <a href="../index.html">All 25 Topics</a>
+      <a href="../formulas.html">Master Formula Sheet</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+    <div class="crumb no-print"><a href="../index.html">Home</a> / <span>Integration &amp; Differential Equations</span> / <strong>Separable Differential Equations</strong></div>
+    <div class="topic-head">
+      <div>
+        <span class="strand-pill">Integration &amp; Differential Equations</span>
+        <h1>Separable Differential Equations</h1>
+        <p class="sub">A-level Maths · separating the variables</p>
+      </div>
+      <button type="button" class="print-btn no-print" onclick="window.print()">Print / Save PDF</button>
+    </div>
+    
+        <section class="key-box">
+          <div class="key-label">KEY FORMULA &amp; EXAM RECIPE</div>
+          <div class="key-formula math"><span class="frac"><span class="num">dP</span><span class="den">dt</span></span> = kP&thinsp; ⇒ &thinsp;P = Ae<sup>kt</sup></div>
+          <p class="recipe">Separate the variables   →   integrate both sides, one constant   →   use the condition to find c   →   rearrange for y</p>
+        </section>
+    
+    <section class="card"><h2>The method</h2><p class="m-note">Separable: <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span> is a function of <span class="math">x</span> times a function of <span class="math">y</span></p><div class="m-math math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = f(x)&thinsp;g(y)&nbsp; ⇒ &nbsp;<span class="bigop">∫</span><span class="frac"><span class="num">1</span><span class="den">g(y)</span></span>&thinsp;dy = <span class="bigop">∫</span> f(x)&thinsp;dx</div><div class="m-step"><span class="m-num">1</span><span>Separate: every <span class="math">y</span> with <span class="math">dy</span>, every <span class="math">x</span> with <span class="math">dx</span></span></div><div class="m-step"><span class="m-num">2</span><span>Integrate both sides, with one constant, <span class="math">c</span></span></div><div class="m-step"><span class="m-num">3</span><span>Put in the given values to find <span class="math">c</span></span></div><div class="m-step"><span class="m-num">4</span><span>Rearrange for <span class="math">y</span>, using <span class="math">e<sup>a + b</sup> = e<sup>a</sup>e<sup>b</sup></span></span></div></section>
+    <section class="sec">
+      <h2>Worked Examples (6 Step-by-Step)</h2>
+      
+        <article class="ex-card">
+          <h3>Example 1 <span class="ex-sub">— a general solution</span></h3>
+          <p class="q">Find the general solution of the differential equation <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 6x<sup>2</sup>y</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="frac"><span class="num">1</span><span class="den">y</span></span>&thinsp;<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 6x<sup>2</sup></div><div class="cap">Separate: divide both sides by <span class="math">y</span></div></div><div class="step-row"><div class="eq math"><span class="op">ln</span>|y| = 2x<sup>3</sup> + c</div><div class="cap">Integrate: <span class="math"><span class="bigop">∫</span><span class="frac"><span class="num">1</span><span class="den">y</span></span>&thinsp;dy</span> and <span class="math"><span class="bigop">∫</span> 6x<sup>2</sup>&thinsp;dx</span>, one constant</div></div><div class="step-row"><div class="eq math">|y| = e<sup>2x<sup>3</sup> + c</sup> = e<sup>c</sup>e<sup>2x<sup>3</sup></sup></div><div class="cap">Raise <span class="math">e</span> to each side: <span class="math">e<sup>a + b</sup> = e<sup>a</sup>e<sup>b</sup></span></div></div><div class="step-row final"><div class="eq math">y = Ae<sup>2x<sup>3</sup></sup></div><div class="cap"><span class="math">A</span> stands for <span class="math"> ±  e<sup>c</sup></span>: any constant</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 2 <span class="ex-sub">— a particular solution</span></h3>
+          <p class="q">Find the particular solution of <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = <span class="frac"><span class="num">2x + 1</span><span class="den">2y</span></span></span> for which <span class="math">y = 3</span> when <span class="math">x = 1</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">2y&thinsp;<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 2x + 1</div><div class="cap">Separate: multiply both sides by <span class="math">2y</span></div></div><div class="step-row"><div class="eq math">y<sup>2</sup> = x<sup>2</sup> + x + c</div><div class="cap">Integrate: <span class="math"><span class="bigop">∫</span> 2y&thinsp;dy</span> and <span class="math"><span class="bigop">∫</span>(2x + 1)&thinsp;dx</span>, one constant</div></div><div class="step-row"><div class="eq math">3<sup>2</sup> = 1<sup>2</sup> + 1 + c</div><div class="cap">Put in <span class="math">x = 1</span> and <span class="math">y = 3</span> now</div></div><div class="step-row"><div class="eq math">c = 9−2 = 7</div><div class="cap">Find <span class="math">c</span> before you rearrange</div></div><div class="step-row final"><div class="eq math">y = <span class="sqrt"><span class="rad">√</span><span class="radicand">x<sup>2</sup> + x + 7</span></span></div><div class="cap">Positive root, since <span class="math">y = 3</span> when <span class="math">x = 1</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 3 <span class="ex-sub">— exponential growth</span></h3>
+          <p class="q">The number of bacteria in a dish, <span class="math">P</span>, grows at a rate proportional to <span class="math">P</span>. There are 200 at first, and 400 after 5 hours. (a) Show that <span class="math">P = 200 ×  2<sup>t/5</sup></span>, where <span class="math">t</span> is the time in hours. (b) Find <span class="math">P</span> when <span class="math">t = 15</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dP</span><span class="den">dt</span></span> = kP</div><div class="cap">(a)  Proportional to <span class="math">P</span>: multiply by a constant, <span class="math">k</span></div></div><div class="step-row"><div class="eq math"><span class="op">ln</span> P = kt + c</div><div class="cap">Integrate: <span class="math"><span class="bigop">∫</span><span class="frac"><span class="num">1</span><span class="den">P</span></span>&thinsp;dP</span> and <span class="math"><span class="bigop">∫</span> k&thinsp;dt</span>; <span class="math">P</span> is positive</div></div><div class="step-row"><div class="eq math">P = e<sup>kt + c</sup> = Ae<sup>kt</sup></div><div class="cap"><span class="math">e<sup>kt + c</sup> = e<sup>c</sup>e<sup>kt</sup></span>; write <span class="math">A = e<sup>c</sup></span></div></div><div class="step-row"><div class="eq math">A = 200</div><div class="cap">At the start: <span class="math">e<sup>0</sup> = 1</span></div></div><div class="step-row"><div class="eq math">e<sup>5k</sup> = 2</div><div class="cap">After 5 hours: <span class="math">400 = 200e<sup>5k</sup></span></div></div><div class="step-row"><div class="eq math">P = 200e<sup>(t/5)<span class="op">ln</span> 2</sup> = 200 ×  2<sup>t/5</sup></div><div class="cap"><span class="math">5k = <span class="op">ln</span> 2</span>, so <span class="math">k = <span class="frac"><span class="num">1</span><span class="den">5</span></span><span class="op">ln</span> 2 ≈  0.139</span></div></div><div class="step-row final"><div class="eq math">P = 200 ×  2<sup>3</sup> = 1600</div><div class="cap">(b)  At <span class="math">t = 15</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 4 <span class="ex-sub">— forming the equation</span></h3>
+          <p class="q">A cup of tea cools in a room at 20 °C. Its temperature, <span class="math">T</span> °C, falls at a rate proportional to the difference between <span class="math">T</span> and 20. It is 90 °C at first, and 55 °C after 10 minutes. Find its temperature after 30 minutes.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dT</span><span class="den">dt</span></span> = −k(T−20)</div><div class="cap">Falling: a minus sign, with <span class="math">k &gt; 0</span></div></div><div class="step-row"><div class="eq math"><span class="op">ln</span>(T−20) = −kt + c</div><div class="cap">Integrate: <span class="math"><span class="bigop">∫</span><span class="frac"><span class="num">1</span><span class="den">T−20</span></span>&thinsp;dT</span> and <span class="math"><span class="bigop">∫</span>(−k)&thinsp;dt</span></div></div><div class="step-row"><div class="eq math">T = 20 + Ae<sup>−kt</sup></div><div class="cap"><span class="math">T−20 = e<sup>c</sup>e<sup>−kt</sup></span>; write <span class="math">A = e<sup>c</sup></span></div></div><div class="step-row"><div class="eq math">A = 90−20 = 70</div><div class="cap">At the start: <span class="math">90 = 20 + Ae<sup>0</sup></span></div></div><div class="step-row"><div class="eq math">e<sup>−10k</sup> = <span class="frac"><span class="num">55−20</span><span class="den">70</span></span> = <span class="frac"><span class="num">1</span><span class="den">2</span></span></div><div class="cap">After 10 minutes: <span class="math">55 = 20 + 70e<sup>−10k</sup></span></div></div><div class="step-row"><div class="eq math">T = 20 + 70e<sup>−30k</sup> = 20 + 70(e<sup>−10k</sup>)<sup>3</sup></div><div class="cap">After 30 minutes</div></div><div class="step-row final"><div class="eq math">T = 20 + 70 × <span class="frac"><span class="num">1</span><span class="den">8</span></span> = 28.75</div><div class="cap"><span class="math"><span class="delim">(</span><span class="frac"><span class="num">1</span><span class="den">2</span></span><span class="delim">)</span><sup>3</sup> = <span class="frac"><span class="num">1</span><span class="den">8</span></span></span>, so 28.75 °C</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 (exam-style) <span class="ex-sub">— exam-style</span></h3>
+          <p class="q">(a) Express <span class="math"><span class="frac"><span class="num">2</span><span class="den">(x + 1)(x + 3)</span></span></span> in partial fractions. (b) Hence find the particular solution of <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = <span class="frac"><span class="num">2y</span><span class="den">(x + 1)(x + 3)</span></span></span> for which <span class="math">y = 1</span> when <span class="math">x = 0</span>. Give <span class="math">y</span> as a single fraction.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="frac"><span class="num">2</span><span class="den">(x + 1)(x + 3)</span></span> = <span class="frac"><span class="num">1</span><span class="den">x + 1</span></span>−<span class="frac"><span class="num">1</span><span class="den">x + 3</span></span></div><div class="cap">(a)  Cover-up: <span class="math"><span class="frac"><span class="num">2</span><span class="den">−1 + 3</span></span> = 1</span> and <span class="math"><span class="frac"><span class="num">2</span><span class="den">−3 + 1</span></span> = −1</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">1</span><span class="den">y</span></span>&thinsp;<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = <span class="frac"><span class="num">2</span><span class="den">(x + 1)(x + 3)</span></span> = <span class="frac"><span class="num">1</span><span class="den">x + 1</span></span>−<span class="frac"><span class="num">1</span><span class="den">x + 3</span></span></div><div class="cap">(b)  Divide by <span class="math">y</span>, then use part (a): the &quot;hence&quot;</div></div><div class="step-row"><div class="eq math"><span class="op">ln</span>|y| = <span class="op">ln</span>|x + 1|−<span class="op">ln</span>|x + 3| + c</div><div class="cap">Integrate: each simple fraction gives a natural log</div></div><div class="step-row"><div class="eq math"><span class="op">ln</span> 1 = <span class="op">ln</span> 1−<span class="op">ln</span> 3 + c</div><div class="cap">Put in <span class="math">x = 0</span> and <span class="math">y = 1</span> now</div></div><div class="step-row"><div class="eq math">c = <span class="op">ln</span> 3</div><div class="cap"><span class="math"><span class="op">ln</span> 1 = 0</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 (continued) <span class="ex-sub">— exam-style</span></h3>
+          <p class="q">(b) continued: <span class="math"><span class="op">ln</span>|y| = <span class="op">ln</span>|x + 1|−<span class="op">ln</span>|x + 3| + <span class="op">ln</span> 3</span>, with <span class="math">y = 1</span> when <span class="math">x = 0</span>. Write <span class="math">y</span> as a single fraction, for <span class="math">x &gt; −1</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="op">ln</span> y = <span class="op">ln</span>(x + 1)−<span class="op">ln</span>(x + 3) + <span class="op">ln</span> 3</div><div class="cap">For <span class="math">x &gt; −1</span>, everything inside the logs is positive</div></div><div class="step-row"><div class="eq math"><span class="op">ln</span> y = <span class="op">ln</span><span class="delim">(</span><span class="frac"><span class="num">3(x + 1)</span><span class="den">x + 3</span></span><span class="delim">)</span></div><div class="cap">Adding logs multiplies; subtracting divides</div></div><div class="step-row final"><div class="eq math">y = <span class="frac"><span class="num">3(x + 1)</span><span class="den">x + 3</span></span></div><div class="cap">Check: at <span class="math">x = 0</span>, <span class="math">y = <span class="frac"><span class="num">3</span><span class="den">3</span></span> = 1</span></div></div></div>
+        </article>
+    </section>
+    <section class="card page-break"><h2>Common Exam Mistakes to Avoid</h2>
+            <div class="m-pair">
+              <div class="m-title">1.  Solving <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 6x<sup>2</sup>y</span></div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">y = 2x<sup>3</sup>y + c</div><div class="mnote"><span class="math">y</span> is not a constant: it changes with <span class="math">x</span></div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math"><span class="frac"><span class="num">1</span><span class="den">y</span></span>&thinsp;<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 6x<sup>2</sup> ⇒ <span class="op">ln</span>|y| = 2x<sup>3</sup> + c</div><div class="mnote">Separate first: divide by <span class="math">y</span>, then integrate</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">2.  <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 2xy</span>, with <span class="math">y = 3</span> when <span class="math">x = 0</span></div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math"><span class="op">ln</span>|y| = x<sup>2</sup> ⇒  y = e<sup>x<sup>2</sup></sup></div><div class="mnote">No constant, so nothing can fit the condition</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math"><span class="op">ln</span>|y| = x<sup>2</sup> + c ⇒  y = 3e<sup>x<sup>2</sup></sup></div><div class="mnote">Add <span class="math">c</span> as you integrate, then use the condition</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">3.  Rearranging <span class="math"><span class="op">ln</span>|y| = x<sup>2</sup> + c</span></div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">y = e<sup>x<sup>2</sup></sup> + c</div><div class="mnote">The constant can&#x27;t escape from the power</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">|y| = e<sup>x<sup>2</sup> + c</sup> = e<sup>c</sup>e<sup>x<sup>2</sup></sup></div><div class="mnote">So <span class="math">y = Ae<sup>x<sup>2</sup></sup></span>, where <span class="math">A</span> is <span class="math"> ±  e<sup>c</sup></span></div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">4.  <span class="math">T</span> falls at a rate proportional to <span class="math">T−20</span></div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math"><span class="frac"><span class="num">dT</span><span class="den">dt</span></span> = k(T−20)</div><div class="mnote">This says <span class="math">T</span> is rising</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math"><span class="frac"><span class="num">dT</span><span class="den">dt</span></span> = −k(T−20)</div><div class="mnote">Falling means a negative rate, with <span class="math">k &gt; 0</span></div></div>
+              </div>
+            </div></section>
+    
+        <section class="card practice-card">
+          <h2>Your Turn — Practice Question</h2>
+          <p class="q">Find the particular solution of <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = y<span class="op">cos</span> x</span> for which <span class="math">y = 3</span> when <span class="math">x = 0</span>.</p>
+          <details class="sol-toggle">
+            <summary>Show / Hide Step-by-Step Verified Solution</summary>
+            <div class="steps"><div class="step-row"><div class="eq math"><span class="frac"><span class="num">1</span><span class="den">y</span></span>&thinsp;<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = <span class="op">cos</span> x</div><div class="cap">Separate: divide both sides by <span class="math">y</span></div></div><div class="step-row"><div class="eq math"><span class="op">ln</span>|y| = <span class="op">sin</span> x + c</div><div class="cap">Integrate: <span class="math"><span class="bigop">∫</span><span class="frac"><span class="num">1</span><span class="den">y</span></span>&thinsp;dy</span> and <span class="math"><span class="bigop">∫</span><span class="op">cos</span> x&thinsp;dx</span></div></div><div class="step-row"><div class="eq math">c = <span class="op">ln</span> 3−<span class="op">sin</span> 0 = <span class="op">ln</span> 3</div><div class="cap">Put in <span class="math">x = 0</span> and <span class="math">y = 3</span></div></div><div class="step-row"><div class="eq math">|y| = e<sup><span class="op">sin</span> x + <span class="op">ln</span> 3</sup> = e<sup><span class="op">ln</span> 3</sup>e<sup><span class="op">sin</span> x</sup></div><div class="cap">Raise <span class="math">e</span> to each side</div></div><div class="step-row final"><div class="eq math">y = 3e<sup><span class="op">sin</span> x</sup></div><div class="cap"><span class="math">e<sup><span class="op">ln</span> 3</sup> = 3</span>, and <span class="math">y</span> is positive when <span class="math">x = 0</span></div></div></div>
+          </details>
+        </section>
+    <nav class="pager no-print"><a href="../index.html">← All 25 Topics</a> <a href="trapezium-rule.html">← The Trapezium Rule</a> <a href="binomial-distribution.html">The Binomial Distribution →</a></nav>
+    
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Companion printable revision notes for <strong>A-Level Maths, Step by Step</strong> · All worked examples verified symbolically with SymPy · Free for students and teachers to print.</p>
+  </div>
+</footer>
+</body>
+</html>

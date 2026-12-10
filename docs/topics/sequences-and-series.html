@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sequences and Series: Why the Sum Formulae Work – A-Level Maths Printable Cheat Sheet</title>
+<meta name="description" content="Printable A-Level Maths revision notes for Sequences and Series: Why the Sum Formulae Work: key formulas, 9 SymPy-verified worked examples, common exam mistakes, and practice question.">
+<link rel="canonical" href="https://yuxinshiu63.github.io/alevel-maths-sheets/topics/sequences-and-series.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Sequences and Series: Why the Sum Formulae Work – A-Level Maths Cheat Sheet", "educationalLevel": "A-Level", "learningResourceType": "Study Guide", "description": "Printable A-Level Maths revision sheet for Sequences and Series: Why the Sum Formulae Work: key formulas, 9 worked examples, common exam mistakes, and practice question.", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<header class="hdr no-print">
+  <div class="wrap hdr-in">
+    <a class="brand" href="../index.html">A-Level Maths Cheat Sheets</a>
+    <nav class="nav">
+      <a href="../index.html">All 25 Topics</a>
+      <a href="../formulas.html">Master Formula Sheet</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+    <div class="crumb no-print"><a href="../index.html">Home</a> / <span>Algebra &amp; Functions</span> / <strong>Sequences and Series: Why the Sum Formulae Work</strong></div>
+    <div class="topic-head">
+      <div>
+        <span class="strand-pill">Algebra &amp; Functions</span>
+        <h1>Sequences and Series: Why the Sum Formulae Work</h1>
+        <p class="sub">A-level Maths · arithmetic and geometric</p>
+      </div>
+      <button type="button" class="print-btn no-print" onclick="window.print()">Print / Save PDF</button>
+    </div>
+    
+        <section class="key-box">
+          <div class="key-label">KEY FORMULA &amp; EXAM RECIPE</div>
+          <div class="key-formula math">S<sub>∞</sub> = <span class="frac"><span class="num">a</span><span class="den">1−r</span></span></div>
+          <p class="recipe">Write down <span class="math">a</span>, <span class="math">d</span> or <span class="math">r</span>, and <span class="math">n</span> first. Count terms as top minus bottom plus one. Use <span class="math">S<sub>∞</sub></span> only when <span class="math">|r| &lt; 1</span>. Dividing by a negative log flips the sign.</p>
+        </section>
+    
+    <section class="card"><h2>The formulae, and one condition</h2><h3 class="m-sub">Arithmetic, add <span class="math">d</span>: <span class="math">u<sub>n</sub> = a + (n−1)d</span></h3><div class="m-math math">S<sub>n</sub> = <span class="frac"><span class="num">n</span><span class="den">2</span></span>(2a + (n−1)d) = <span class="frac"><span class="num">n</span><span class="den">2</span></span>(a + l)</div><h3 class="m-sub">Geometric, multiply by <span class="math">r</span>: <span class="math">u<sub>n</sub> = ar<sup>n−1</sup></span></h3><div class="m-math math">S<sub>n</sub> = <span class="frac"><span class="num">a(1−r<sup>n</sup>)</span><span class="den">1−r</span></span> = <span class="frac"><span class="num">a(r<sup>n</sup>−1)</span><span class="den">r−1</span></span></div><div class="m-math math">S<sub>∞</sub> = <span class="frac"><span class="num">a</span><span class="den">1−r</span></span></div><p class="m-note"><span class="math">S<sub>∞</sub></span> only when <span class="math">|r| &lt; 1</span>. Before substituting, write down <span class="math">a</span>, <span class="math">d</span> or <span class="math">r</span>, and <span class="math">n</span>.</p></section>
+    <section class="sec">
+      <h2>Worked Examples (9 Step-by-Step)</h2>
+      
+        <article class="ex-card">
+          <h3>Example 1 <span class="ex-sub">— nth term and sum</span></h3>
+          <p class="q">An arithmetic sequence begins <span class="math">7,&nbsp;11,&nbsp;15,&nbsp;…</span> Find the 30th term and the sum of the first 30 terms.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">d = 11−7 = 4</div><div class="cap">Common difference; the first term is <span class="math">a = 7</span></div></div><div class="step-row"><div class="eq math">u<sub>30</sub> = 7 + 29 ×  4 = 123</div><div class="cap"><span class="math">u<sub>n</sub> = a + (n−1)d</span></div></div><div class="step-row"><div class="eq math">S<sub>30</sub> = <span class="frac"><span class="num">30</span><span class="den">2</span></span>(2 ×  7 + 29 ×  4)</div><div class="cap"><span class="math">S<sub>n</sub> = <span class="frac"><span class="num">n</span><span class="den">2</span></span>(2a + (n−1)d)</span></div></div><div class="step-row final"><div class="eq math">S<sub>30</sub> = 15 ×  130 = 1950</div><div class="cap"><span class="math"><span class="frac"><span class="num">30</span><span class="den">2</span></span> = 15</span> and <span class="math">2 ×  7 + 29 ×  4 = 130</span></div></div><div class="step-row"><div class="eq math">S<sub>30</sub> = <span class="frac"><span class="num">30</span><span class="den">2</span></span>(7 + 123) = 1950</div><div class="cap">Check with <span class="math"><span class="frac"><span class="num">n</span><span class="den">2</span></span>(a + l)</span>: <span class="math">7 + 123 = 130</span> again</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 2 <span class="ex-sub">— finding a and d</span></h3>
+          <p class="q">The 5th term of an arithmetic series is 23 and the sum of the first 10 terms is 240. Find the first term and the common difference.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">a + 4d = 23</div><div class="cap"><span class="math">u<sub>5</sub> = a + 4d</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">10</span><span class="den">2</span></span>(2a + 9d) = 240</div><div class="cap"><span class="math">S<sub>10</sub> = <span class="frac"><span class="num">10</span><span class="den">2</span></span>(2a + 9d)</span></div></div><div class="step-row"><div class="eq math">2a + 9d = 48</div><div class="cap">Divide by <span class="math">5</span></div></div><div class="step-row"><div class="eq math">2(23−4d) + 9d = 48</div><div class="cap">Substitute <span class="math">a = 23−4d</span></div></div><div class="step-row"><div class="eq math">d = 2</div><div class="cap"><span class="math">46 + d = 48</span></div></div><div class="step-row final"><div class="eq math">a = 23−4 ×  2 = 15</div><div class="cap">Back into <span class="math">a = 23−4d</span></div></div><div class="step-row"><div class="eq math">S<sub>10</sub> = 5(30 + 18) = 240</div><div class="cap">Check: it matches the given sum</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 3 <span class="ex-sub">— a negative ratio</span></h3>
+          <p class="q">The 2nd term of a geometric series is 12 and the 5th term is <span class="math">−96</span>. Find the common ratio, the first term, and the sum of the first 10 terms.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">ar = 12</div><div class="cap"><span class="math">u<sub>2</sub> = ar</span></div></div><div class="step-row"><div class="eq math">ar<sup>4</sup> = −96</div><div class="cap"><span class="math">u<sub>5</sub> = ar<sup>4</sup></span></div></div><div class="step-row"><div class="eq math">r<sup>3</sup> = <span class="frac"><span class="num">−96</span><span class="den">12</span></span> = −8</div><div class="cap">Divide: <span class="math">a</span> cancels</div></div><div class="step-row"><div class="eq math">r = −2</div><div class="cap">A cube root has one real value</div></div><div class="step-row"><div class="eq math">a = <span class="frac"><span class="num">12</span><span class="den">−2</span></span> = −6</div><div class="cap">From <span class="math">ar = 12</span></div></div><div class="step-row"><div class="eq math">S<sub>10</sub> = <span class="frac"><span class="num">−6(1−(−2)<sup>10</sup>)</span><span class="den">1−(−2)</span></span></div><div class="cap"><span class="math">S<sub>n</sub> = <span class="frac"><span class="num">a(1−r<sup>n</sup>)</span><span class="den">1−r</span></span></span>, with brackets</div></div><div class="step-row final"><div class="eq math">S<sub>10</sub> = <span class="frac"><span class="num">−6 × (−1023)</span><span class="den">3</span></span> = 2046</div><div class="cap"><span class="math">(−2)<sup>10</sup> = 1024</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 4 <span class="ex-sub">— sigma notation</span></h3>
+          <p class="q">Evaluate <span class="math"><span class="limop"><span class="bigop">∑</span><span class="limstack"><span class="lsup">24</span><span class="lsub">r = 5</span></span></span>(2r−3)</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="limop"><span class="bigop">∑</span><span class="limstack"><span class="lsup">24</span><span class="lsub">r = 5</span></span></span>(2r−3) = 7 + 9 + 11 + … + 45</div><div class="cap">Write out the first few terms and the last</div></div><div class="step-row"><div class="eq math">n = 24−5 + 1 = 20</div><div class="cap">Count: top minus bottom, plus one</div></div><div class="step-row"><div class="eq math">S<sub>20</sub> = <span class="frac"><span class="num">20</span><span class="den">2</span></span>(7 + 45)</div><div class="cap">Arithmetic with <span class="math">a = 7</span>, <span class="math">d = 2</span>: first + last</div></div><div class="step-row final"><div class="eq math">S<sub>20</sub> = 10 ×  52 = 520</div><div class="cap">Evaluate</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 <span class="ex-sub">— when a sum to infinity exists</span></h3>
+          <p class="q">The series <span class="math">1 + 3x + 9x<sup>2</sup> + …</span> is geometric. (a) For which <span class="math">x</span> does it have a sum to infinity? (b) Given that the sum to infinity is 4, find <span class="math">x</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">r = <span class="frac"><span class="num">9x<sup>2</sup></span><span class="den">3x</span></span> = 3x</div><div class="cap">(a) Divide a term by the one before</div></div><div class="step-row"><div class="eq math">|3x| &lt; 1</div><div class="cap">A sum to infinity needs <span class="math">|r| &lt; 1</span></div></div><div class="step-row"><div class="eq math">−<span class="frac"><span class="num">1</span><span class="den">3</span></span> &lt; x &lt; <span class="frac"><span class="num">1</span><span class="den">3</span></span></div><div class="cap">Both ends: <span class="math">x &lt; <span class="frac"><span class="num">1</span><span class="den">3</span></span></span> alone would allow <span class="math">x = −1</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">1</span><span class="den">1−3x</span></span> = 4</div><div class="cap">(b) <span class="math">S<sub>∞</sub> = <span class="frac"><span class="num">a</span><span class="den">1−r</span></span> = 4</span></div></div><div class="step-row"><div class="eq math">1−3x = <span class="frac"><span class="num">1</span><span class="den">4</span></span></div><div class="cap">Take reciprocals</div></div><div class="step-row final"><div class="eq math">x = <span class="frac"><span class="num">1</span><span class="den">4</span></span></div><div class="cap">Inside the interval, so valid</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 6 <span class="ex-sub">— an exam-style question</span></h3>
+          <p class="q">A mine produces 60,000 tonnes in year 1, then 15% less each year. (a) Find the total for years 1 to 12, to the nearest tonne. (b) Show that the total never reaches 400,000 tonnes. (c) In which year does the total first exceed 390,000 tonnes?</p>
+          <div class="steps"><div class="step-row"><div class="eq math">r = 1−0.15 = 0.85</div><div class="cap">15% less each year: multiply by 0.85</div></div><div class="step-row final"><div class="eq math">S<sub>12</sub> = <span class="frac"><span class="num">60&thinsp;000(1−0.85<sup>12</sup>)</span><span class="den">1−0.85</span></span> ≈  343&thinsp;103</div><div class="cap">(a) <span class="math">a = 60&thinsp;000</span>; round only at the end</div></div><div class="step-row"><div class="eq math">S<sub>∞</sub> = <span class="frac"><span class="num">60&thinsp;000</span><span class="den">1−0.85</span></span> = 400&thinsp;000</div><div class="cap">(b) <span class="math">|r| = 0.85 &lt; 1</span>, so the sum to infinity exists</div></div><div class="step-row"><div class="eq math">S<sub>n</sub> = 400&thinsp;000(1−0.85<sup>n</sup>)</div><div class="cap">Write <span class="math">S<sub>n</sub></span> using <span class="math"><span class="frac"><span class="num">a</span><span class="den">1−r</span></span> = 400&thinsp;000</span></div></div><div class="step-row final"><div class="eq math">S<sub>n</sub> &lt; 400&thinsp;000</div><div class="cap"><span class="math">0.85<sup>n</sup> &gt; 0</span> for every <span class="math">n</span>, so the total never reaches it</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 6 (continued) <span class="ex-sub">— an exam-style question</span></h3>
+          <p class="q">A mine produces 60,000 tonnes in year 1, then 15% less each year. (a) Find the total for years 1 to 12, to the nearest tonne. (b) Show that the total never reaches 400,000 tonnes. (c) In which year does the total first exceed 390,000 tonnes?</p>
+          <div class="steps"><div class="step-row"><div class="eq math">400&thinsp;000(1−0.85<sup>n</sup>) &gt; 390&thinsp;000</div><div class="cap">(c) The total is above 390,000</div></div><div class="step-row"><div class="eq math">1−0.85<sup>n</sup> &gt; 0.975</div><div class="cap">Divide by 400,000</div></div><div class="step-row"><div class="eq math">0.85<sup>n</sup> &lt; 0.025</div><div class="cap">Rearrange: the power on its own</div></div><div class="step-row"><div class="eq math">n<span class="op">ln</span> 0.85 &lt; <span class="op">ln</span> 0.025</div><div class="cap">Take logs: <span class="math"><span class="op">ln</span>(0.85<sup>n</sup>) = n<span class="op">ln</span> 0.85</span></div></div><div class="step-row"><div class="eq math">n &gt; <span class="frac"><span class="num"><span class="op">ln</span> 0.025</span><span class="den"><span class="op">ln</span> 0.85</span></span> ≈  22.70</div><div class="cap">Divide by <span class="math"><span class="op">ln</span> 0.85 &lt; 0</span>: the sign flips</div></div><div class="step-row final"><div class="eq math">n = 23</div><div class="cap">The first whole year after 22.70</div></div><div class="step-row"><div class="eq math">S<sub>22</sub> ≈  388&thinsp;798 &lt; 390&thinsp;000</div><div class="cap">Check: year 22 is still below</div></div><div class="step-row"><div class="eq math">S<sub>23</sub> ≈  390&thinsp;479 &gt; 390&thinsp;000</div><div class="cap">Year 23 is above, so the answer is year 23</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Your turn (1)</h3>
+          <p class="q">Evaluate <span class="math"><span class="limop"><span class="bigop">∑</span><span class="limstack"><span class="lsup">10</span><span class="lsub">r = 1</span></span></span>3 ×  2<sup>r−1</sup></span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="limop"><span class="bigop">∑</span><span class="limstack"><span class="lsup">10</span><span class="lsub">r = 1</span></span></span>3 ×  2<sup>r−1</sup> = 3 + 6 + 12 + … + 1536</div><div class="cap">Geometric: first term <span class="math">3</span>, ratio <span class="math">2</span></div></div><div class="step-row"><div class="eq math">S<sub>10</sub> = <span class="frac"><span class="num">3(2<sup>10</sup>−1)</span><span class="den">2−1</span></span></div><div class="cap">Ratio above 1: use <span class="math"><span class="frac"><span class="num">a(r<sup>n</sup>−1)</span><span class="den">r−1</span></span></span></div></div><div class="step-row final"><div class="eq math">S<sub>10</sub> = 3 ×  1023 = 3069</div><div class="cap"><span class="math">2<sup>10</sup> = 1024</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Your turn (2)</h3>
+          <p class="q">An arithmetic series has first term 50 and common difference <span class="math">−3</span>. Find the smallest <span class="math">n</span> for which <span class="math">S<sub>n</sub> &lt; 0</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="frac"><span class="num">n</span><span class="den">2</span></span>(100−3(n−1)) &lt; 0</div><div class="cap"><span class="math">S<sub>n</sub></span> with <span class="math">a = 50</span>, <span class="math">d = −3</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">n</span><span class="den">2</span></span>(103−3n) &lt; 0</div><div class="cap">Tidy the bracket</div></div><div class="step-row"><div class="eq math">103−3n &lt; 0</div><div class="cap"><span class="math">n &gt; 0</span>, so dividing by <span class="math"><span class="frac"><span class="num">n</span><span class="den">2</span></span></span> keeps the sign</div></div><div class="step-row"><div class="eq math">n &gt; <span class="frac"><span class="num">103</span><span class="den">3</span></span> ≈  34.33</div><div class="cap">Solve for <span class="math">n</span></div></div><div class="step-row final"><div class="eq math">n = 35</div><div class="cap">The smallest whole number above 34.33</div></div><div class="step-row"><div class="eq math">S<sub>35</sub> = −35 &lt; 0</div><div class="cap">Check: <span class="math">S<sub>34</sub> = 17 &gt; 0</span></div></div></div>
+        </article>
+    </section>
+    <section class="card page-break"><h2>Common Exam Mistakes to Avoid</h2>
+            <div class="m-pair">
+              <div class="m-title">1.  Using <span class="math">n</span> steps instead of <span class="math">n−1</span></div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">u<sub>30</sub> = 7 + 30 ×  4 = 127</div><div class="mnote"><span class="math">7 + 30 ×  4 = u<sub>31</sub></span>, the 31st term</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">u<sub>30</sub> = 7 + 29 ×  4 = 123</div><div class="mnote">29 steps of <span class="math">d</span> after the first term</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">2.  A sum to infinity when <span class="math">|r| ≥  1</span></div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">S<sub>∞</sub> = <span class="frac"><span class="num">3</span><span class="den">1−(−2)</span></span> = 1</div><div class="mnote">the formula gives a number that means nothing</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">|r| = 2 ≥  1</div><div class="mnote">no sum to infinity: totals <span class="math">3</span>, <span class="math">−3</span>, <span class="math">9</span>, <span class="math">−15</span>, ...</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">3.  Miscounting the terms in a sum</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math"><span class="limop"><span class="bigop">∑</span><span class="limstack"><span class="lsup">24</span><span class="lsub">r = 5</span></span></span>(2r−3) = <span class="frac"><span class="num">19</span><span class="den">2</span></span>(7 + 45)</div><div class="mnote"><span class="math">24−5 = 19</span> is one term short</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math"><span class="limop"><span class="bigop">∑</span><span class="limstack"><span class="lsup">24</span><span class="lsub">r = 5</span></span></span>(2r−3) = <span class="frac"><span class="num">20</span><span class="den">2</span></span>(7 + 45)</div><div class="mnote"><span class="math">24−5 + 1 = 20</span> terms</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">4.  Not flipping the inequality</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">0.85<sup>n</sup> &lt; 0.025 ⇒  n &lt; <span class="frac"><span class="num"><span class="op">ln</span> 0.025</span><span class="den"><span class="op">ln</span> 0.85</span></span></div><div class="mnote">divided by <span class="math"><span class="op">ln</span> 0.85 &lt; 0</span> without flipping</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">0.85<sup>n</sup> &lt; 0.025 ⇒  n &gt; <span class="frac"><span class="num"><span class="op">ln</span> 0.025</span><span class="den"><span class="op">ln</span> 0.85</span></span></div><div class="mnote">dividing by a negative turns <span class="math"> &lt; </span> into <span class="math"> &gt; </span></div></div>
+              </div>
+            </div></section>
+    
+    <nav class="pager no-print"><a href="../index.html">← All 25 Topics</a> <a href="binomial-expansion.html">← Binomial Expansion</a> <a href="circles.html">Circles →</a></nav>
+    
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Companion printable revision notes for <strong>A-Level Maths, Step by Step</strong> · All worked examples verified symbolically with SymPy · Free for students and teachers to print.</p>
+  </div>
+</footer>
+</body>
+</html>

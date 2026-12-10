@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Composite and inverse functions – A-Level Maths Printable Cheat Sheet</title>
+<meta name="description" content="Printable A-Level Maths revision notes for Composite and inverse functions: key formulas, 7 SymPy-verified worked examples, common exam mistakes, and practice question.">
+<link rel="canonical" href="https://yuxinshiu63.github.io/alevel-maths-sheets/topics/composite-inverse-functions.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Composite and inverse functions – A-Level Maths Cheat Sheet", "educationalLevel": "A-Level", "learningResourceType": "Study Guide", "description": "Printable A-Level Maths revision sheet for Composite and inverse functions: key formulas, 7 worked examples, common exam mistakes, and practice question.", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<header class="hdr no-print">
+  <div class="wrap hdr-in">
+    <a class="brand" href="../index.html">A-Level Maths Cheat Sheets</a>
+    <nav class="nav">
+      <a href="../index.html">All 25 Topics</a>
+      <a href="../formulas.html">Master Formula Sheet</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+    <div class="crumb no-print"><a href="../index.html">Home</a> / <span>Algebra &amp; Functions</span> / <strong>Composite and inverse functions</strong></div>
+    <div class="topic-head">
+      <div>
+        <span class="strand-pill">Algebra &amp; Functions</span>
+        <h1>Composite and inverse functions</h1>
+        <p class="sub">A-level Maths  ·  Pure</p>
+      </div>
+      <button type="button" class="print-btn no-print" onclick="window.print()">Print / Save PDF</button>
+    </div>
+    
+        <section class="key-box">
+          <div class="key-label">KEY FORMULA &amp; EXAM RECIPE</div>
+          <div class="key-formula math">f(f<sup>−1</sup>(x)) = x</div>
+          <p class="recipe"><span class="math">fg</span>: <span class="math">g</span> first   ·   <span class="math">f<sup>−1</sup></span>: swap <span class="math">x</span> and <span class="math">y</span>   ·   domain of <span class="math">f<sup>−1</sup></span> = range of <span class="math">f</span></p>
+        </section>
+    
+    <section class="card"><h2>The method</h2><div class="m-math math">fg(x) = f(g(x))</div><div class="m-step"><span class="m-num">1</span><span><span class="math">fg(x)</span>: do <span class="math">g</span> first, then <span class="math">f</span>. It is not a product.</span></div><div class="m-step"><span class="m-num">2</span><span>Domain of <span class="math">fg</span>: the <span class="math">x</span> values in the domain of <span class="math">g</span> whose outputs <span class="math">f</span> accepts.</span></div><div class="m-step"><span class="m-num">3</span><span>To find <span class="math">f<sup>−1</sup></span>: write <span class="math">y</span> for <span class="math">f(x)</span>, make <span class="math">x</span> the subject, swap <span class="math">x</span> and <span class="math">y</span>.</span></div><div class="m-step"><span class="m-num">4</span><span>Domain of <span class="math">f<sup>−1</sup></span> = range of <span class="math">f</span>.  Range of <span class="math">f<sup>−1</sup></span> = domain of <span class="math">f</span>.</span></div><div class="m-step"><span class="m-num">5</span><span>Only one-to-one functions have inverses: restrict the domain if needed.</span></div></section>
+    <section class="sec">
+      <h2>Worked Examples (7 Step-by-Step)</h2>
+      
+        <article class="ex-card">
+          <h3>Example 1 <span class="ex-sub">— fg(x) and gf(x)</span></h3>
+          <p class="q"><span class="math">f(x) = 2x + 5</span> and <span class="math">g(x) = x<sup>2</sup>−3</span>. Find <span class="math">fg(x)</span>, <span class="math">gf(x)</span> and <span class="math">ff(x)</span>.</p>
+          <div class="steps"><div class="step-row final"><div class="eq math">fg(x) = f(x<sup>2</sup>−3) = 2(x<sup>2</sup>−3) + 5 = 2x<sup>2</sup>−1</div><div class="cap"><span class="math">g</span> first, then feed <span class="math">x<sup>2</sup>−3</span> into <span class="math">f</span></div></div><div class="step-row final"><div class="eq math">gf(x) = g(2x + 5) = (2x + 5)<sup>2</sup>−3 = 4x<sup>2</sup> + 20x + 22</div><div class="cap"><span class="math">f</span> first this time, then square and subtract 3</div></div><div class="step-row"><div class="eq math">fg(1) = f(−2) = 1</div><div class="cap">Test a value: <span class="math">g(1) = −2</span></div></div><div class="step-row"><div class="eq math">gf(1) = g(7) = 46</div><div class="cap">But <span class="math">f(1) = 7</span>, so the order matters</div></div><div class="step-row final"><div class="eq math">ff(x) = f(2x + 5) = 2(2x + 5) + 5 = 4x + 15</div><div class="cap"><span class="math">ff(x)</span>: apply <span class="math">f</span> twice</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 2 <span class="ex-sub">— domain and range of fg</span></h3>
+          <p class="q"><span class="math">f(x) = <span class="op">ln</span> x</span>, <span class="math">x &gt; 0</span>, and <span class="math">g(x) = 9−x<sup>2</sup></span>. Find <span class="math">fg(x)</span> and <span class="math">gf(x)</span>, each with its domain and range.</p>
+          <div class="steps"><div class="step-row final"><div class="eq math">fg(x) = f(9−x<sup>2</sup>) = <span class="op">ln</span>(9−x<sup>2</sup>)</div><div class="cap"><span class="math">f</span> needs a positive input: <span class="math">9−x<sup>2</sup> &gt; 0</span>, so <span class="math">−3 &lt; x &lt; 3</span></div></div><div class="step-row"><div class="eq math">fg(0) = <span class="op">ln</span> 9 = 2<span class="op">ln</span> 3</div><div class="cap"><span class="math">x<sup>2</sup> ≥  0</span>, so <span class="math">fg(x) ≤  fg(0)</span></div></div><div class="step-row final"><div class="eq math">gf(x) = g(<span class="op">ln</span> x) = 9−(<span class="op">ln</span> x)<sup>2</sup></div><div class="cap">Domain <span class="math">x &gt; 0</span>, the domain of <span class="math">f</span></div></div><div class="step-row"><div class="eq math">gf(1) = 9−(<span class="op">ln</span> 1)<sup>2</sup> = 9</div><div class="cap"><span class="math">(<span class="op">ln</span> x)<sup>2</sup> ≥  0</span>, so <span class="math">gf(x) ≤  9</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 3 <span class="ex-sub">— finding an inverse</span></h3>
+          <p class="q"><span class="math">f(x) = <span class="frac"><span class="num">3x + 2</span><span class="den">x−1</span></span></span>, <span class="math">x ≠  1</span>. Find <span class="math">f<sup>−1</sup>(x)</span> and state its domain.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">y = <span class="frac"><span class="num">3x + 2</span><span class="den">x−1</span></span></div><div class="cap">Write <span class="math">y = f(x)</span></div></div><div class="step-row"><div class="eq math">y(x−1) = 3x + 2</div><div class="cap">Multiply both sides by <span class="math">x−1</span></div></div><div class="step-row"><div class="eq math">xy−3x = y + 2</div><div class="cap">Expand, then collect the <span class="math">x</span> terms on the left</div></div><div class="step-row"><div class="eq math">x(y−3) = y + 2</div><div class="cap">Factorise, so <span class="math">x</span> appears once</div></div><div class="step-row"><div class="eq math">x = <span class="frac"><span class="num">y + 2</span><span class="den">y−3</span></span></div><div class="cap">Divide by <span class="math">y−3</span></div></div><div class="step-row final"><div class="eq math">f<sup>−1</sup>(x) = <span class="frac"><span class="num">x + 2</span><span class="den">x−3</span></span></div><div class="cap">Swap <span class="math">x</span> and <span class="math">y</span>. Check: <span class="math">f(2) = 8</span> and <span class="math">f<sup>−1</sup>(8) = 2</span></div></div><div class="step-row"><div class="eq math">f(x) = 3 + <span class="frac"><span class="num">5</span><span class="den">x−1</span></span></div><div class="cap"><span class="math"><span class="frac"><span class="num">5</span><span class="den">x−1</span></span> ≠  0</span>, so <span class="math">f(x) ≠  3</span>: domain <span class="math">x ≠  3</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 4 <span class="ex-sub">— restricting the domain</span></h3>
+          <p class="q"><span class="math">f(x) = x<sup>2</sup>−4x + 7</span>, <span class="math">x ≥  k</span>.  (a) Find the least <span class="math">k</span> for which <span class="math">f<sup>−1</sup></span> exists.  (b) Find <span class="math">f<sup>−1</sup>(x)</span>, with its domain and range.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">f(x) = (x−2)<sup>2</sup> + 3</div><div class="cap">(a) Least value <span class="math">f(2) = 3</span>, so <span class="math">f(x) ≥  3</span></div></div><div class="step-row"><div class="eq math">f(1) = f(3) = 4</div><div class="cap">Outputs repeat either side of 2, so the least <span class="math">k</span> is 2</div></div><div class="step-row"><div class="eq math">y = f<sup>−1</sup>(x)</div><div class="cap">(b) Swap first: let <span class="math">y = f<sup>−1</sup>(x)</span>, so <span class="math">f(y) = x</span></div></div><div class="step-row"><div class="eq math">(y−2)<sup>2</sup> + 3 = x</div><div class="cap"><span class="math">f(y) = x</span>, in completed-square form</div></div><div class="step-row"><div class="eq math">(y−2)<sup>2</sup> = x−3</div><div class="cap">Subtract 3</div></div><div class="step-row"><div class="eq math">y−2 = <span class="sqrt"><span class="rad">√</span><span class="radicand">x−3</span></span></div><div class="cap">Positive root, because <span class="math">y ≥  2</span></div></div><div class="step-row final"><div class="eq math">f<sup>−1</sup>(x) = 2 + <span class="sqrt"><span class="rad">√</span><span class="radicand">x−3</span></span></div><div class="cap">Domain <span class="math">x ≥  3</span>, the range of <span class="math">f</span>. Range <span class="math">f<sup>−1</sup>(x) ≥  2</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 (exam style) <span class="ex-sub">— exam-style question</span></h3>
+          <p class="q"><span class="math">f(x) = 2e<sup>x</sup> + 1</span> and <span class="math">g(x) = 3x−2</span>, for all real <span class="math">x</span>.  (a) State the range of <span class="math">f</span>.  (b) Find <span class="math">f<sup>−1</sup>(x)</span> and its domain.  (c) Solve <span class="math">fg(x) = 9</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">y = 2e<sup>x</sup> + 1</div><div class="cap">(a) <span class="math">e<sup>x</sup> &gt; 0</span>, so the range is <span class="math">f(x) &gt; 1</span></div></div><div class="step-row"><div class="eq math">e<sup>x</sup> = <span class="frac"><span class="num">y−1</span><span class="den">2</span></span></div><div class="cap">(b) Subtract 1, then halve</div></div><div class="step-row"><div class="eq math">x = <span class="op">ln</span><span class="delim">(</span><span class="frac"><span class="num">y−1</span><span class="den">2</span></span><span class="delim">)</span></div><div class="cap">Take <span class="math"><span class="op">ln</span></span> of both sides</div></div><div class="step-row final"><div class="eq math">f<sup>−1</sup>(x) = <span class="op">ln</span><span class="delim">(</span><span class="frac"><span class="num">x−1</span><span class="den">2</span></span><span class="delim">)</span></div><div class="cap">Swap <span class="math">x</span> and <span class="math">y</span>. Domain <span class="math">x &gt; 1</span>, the range of <span class="math">f</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 (continued) <span class="ex-sub">— exam-style question</span></h3>
+          <p class="q">(c) Solve <span class="math">fg(x) = 9</span>, giving <span class="math">x</span> exactly and to 3 s.f.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">fg(x) = 9</div><div class="cap"><span class="math">g</span> first: <span class="math">fg(x) = f(3x−2)</span></div></div><div class="step-row"><div class="eq math">2e<sup>3x−2</sup> + 1 = 9</div><div class="cap">Feed <span class="math">3x−2</span> into <span class="math">f</span></div></div><div class="step-row"><div class="eq math">e<sup>3x−2</sup> = 4</div><div class="cap">Subtract 1, then halve</div></div><div class="step-row"><div class="eq math">3x−2 = <span class="op">ln</span> 4</div><div class="cap">Take <span class="math"><span class="op">ln</span></span>, or use (b): <span class="math">3x−2 = f<sup>−1</sup>(9)</span> and <span class="math">f<sup>−1</sup>(9) = <span class="op">ln</span> 4</span></div></div><div class="step-row final"><div class="eq math">x = <span class="frac"><span class="num">2 + <span class="op">ln</span> 4</span><span class="den">3</span></span> ≈  1.13</div><div class="cap">Exact answer first, then 3 s.f.</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 6 <span class="ex-sub">— where f meets its inverse</span></h3>
+          <p class="q"><span class="math">f(x) = <span class="frac"><span class="num">x<sup>2</sup> + 6</span><span class="den">5</span></span></span>, <span class="math">x ≥  0</span>. Solve <span class="math">f(x) = f<sup>−1</sup>(x)</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">f(x) = f<sup>−1</sup>(x)</div><div class="cap"><span class="math">f</span> is increasing, so <span class="math">f(x) = f<sup>−1</sup>(x)</span> only where <span class="math">f(x) = x</span></div></div><div class="step-row"><div class="eq math">f(x) = x</div><div class="cap">So solve <span class="math">f(x) = x</span> instead</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">x<sup>2</sup> + 6</span><span class="den">5</span></span> = x</div><div class="cap">Write out <span class="math">f(x)</span></div></div><div class="step-row"><div class="eq math">x<sup>2</sup>−5x + 6 = 0</div><div class="cap">Multiply by 5 and rearrange</div></div><div class="step-row"><div class="eq math">(x−2)(x−3) = 0</div><div class="cap">Factorise</div></div><div class="step-row final"><div class="eq math">x = 2&nbsp;<span class="mtext">or</span>&nbsp;3</div><div class="cap">Both in the domain: <span class="math">f(2) = 2</span> and <span class="math">f(3) = 3</span></div></div></div>
+        </article>
+    </section>
+    <section class="card page-break"><h2>Common Exam Mistakes to Avoid</h2>
+            <div class="m-pair">
+              <div class="m-title">1.  <span class="math">f(x) = x<sup>2</sup></span> and <span class="math">g(x) = x + 4</span>: <span class="math">g</span> acts first</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">fg(x) = x<sup>2</sup> + 4</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">fg(x) = (x + 4)<sup>2</sup></div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">2.  <span class="math">f(x) = 5x−2</span>: inverse, not reciprocal</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">f<sup>−1</sup>(x) = <span class="frac"><span class="num">1</span><span class="den">5x−2</span></span></div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">f<sup>−1</sup>(x) = <span class="frac"><span class="num">x + 2</span><span class="den">5</span></span></div><div class="mnote"><span class="math">f(1) = 3</span> and <span class="math">f<sup>−1</sup>(3) = 1</span></div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">3.  <span class="math">f(x) = 3x + 1</span>: <span class="math">ff</span> is not a square</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">ff(x) = (3x + 1)<sup>2</sup></div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">ff(x) = 3(3x + 1) + 1 = 9x + 4</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">4.  <span class="math">f(x) = e<sup>x</sup> + 2</span>: undo in reverse order</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">f<sup>−1</sup>(x) = <span class="op">ln</span> x−2</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">f<sup>−1</sup>(x) = <span class="op">ln</span>(x−2)</div></div>
+              </div>
+            </div></section>
+    
+        <section class="card practice-card">
+          <h2>Your Turn — Practice Question</h2>
+          <p class="q"><span class="math">f(x) = <span class="frac"><span class="num">6</span><span class="den">x + 1</span></span></span>, <span class="math">x ≠  −1</span>, and <span class="math">g(x) = 2x−1</span>.   (a) Find <span class="math">gf(x)</span>.   (b) Find <span class="math">f<sup>−1</sup>(x)</span> and its domain.</p>
+          <details class="sol-toggle">
+            <summary>Show / Hide Step-by-Step Verified Solution</summary>
+            <div class="steps"><div class="step-row final"><div class="eq math">gf(x) = g<span class="delim">(</span><span class="frac"><span class="num">6</span><span class="den">x + 1</span></span><span class="delim">)</span> = <span class="frac"><span class="num">12</span><span class="den">x + 1</span></span>−1 = <span class="frac"><span class="num">11−x</span><span class="den">x + 1</span></span></div><div class="cap">(a) <span class="math">f</span> first, then double and subtract 1</div></div><div class="step-row"><div class="eq math">y = <span class="frac"><span class="num">6</span><span class="den">x + 1</span></span></div><div class="cap">(b) Write <span class="math">y = f(x)</span></div></div><div class="step-row"><div class="eq math">x + 1 = <span class="frac"><span class="num">6</span><span class="den">y</span></span></div><div class="cap">Multiply by <span class="math">x + 1</span>, divide by <span class="math">y</span></div></div><div class="step-row final"><div class="eq math">f<sup>−1</sup>(x) = <span class="frac"><span class="num">6</span><span class="den">x</span></span>−1</div><div class="cap">Swap. <span class="math">f(x) ≠  0</span>, so the domain is <span class="math">x ≠  0</span></div></div></div>
+          </details>
+        </section>
+    <nav class="pager no-print"><a href="../index.html">← All 25 Topics</a> <a href="partial-fractions.html">← Partial fractions</a> <a href="graph-transformations.html">Graph Transformations →</a></nav>
+    
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Companion printable revision notes for <strong>A-Level Maths, Step by Step</strong> · All worked examples verified symbolically with SymPy · Free for students and teachers to print.</p>
+  </div>
+</footer>
+</body>
+</html>

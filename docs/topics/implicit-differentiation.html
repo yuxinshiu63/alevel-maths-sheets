@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Implicit Differentiation – A-Level Maths Printable Cheat Sheet</title>
+<meta name="description" content="Printable A-Level Maths revision notes for Implicit Differentiation: key formulas, 6 SymPy-verified worked examples, common exam mistakes, and practice question.">
+<link rel="canonical" href="https://yuxinshiu63.github.io/alevel-maths-sheets/topics/implicit-differentiation.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Implicit Differentiation – A-Level Maths Cheat Sheet", "educationalLevel": "A-Level", "learningResourceType": "Study Guide", "description": "Printable A-Level Maths revision sheet for Implicit Differentiation: key formulas, 6 worked examples, common exam mistakes, and practice question.", "isAccessibleForFree": true}</script>
+</head>
+<body>
+<header class="hdr no-print">
+  <div class="wrap hdr-in">
+    <a class="brand" href="../index.html">A-Level Maths Cheat Sheets</a>
+    <nav class="nav">
+      <a href="../index.html">All 25 Topics</a>
+      <a href="../formulas.html">Master Formula Sheet</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+    <div class="crumb no-print"><a href="../index.html">Home</a> / <span>Differentiation</span> / <strong>Implicit Differentiation</strong></div>
+    <div class="topic-head">
+      <div>
+        <span class="strand-pill">Differentiation</span>
+        <h1>Implicit Differentiation</h1>
+        <p class="sub">A-level Maths  ·  Pure</p>
+      </div>
+      <button type="button" class="print-btn no-print" onclick="window.print()">Print / Save PDF</button>
+    </div>
+    
+        <section class="key-box">
+          <div class="key-label">KEY FORMULA &amp; EXAM RECIPE</div>
+          <div class="key-formula math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span><span class="delim">(</span>y<sup>n</sup><span class="delim">)</span> = ny<sup>n−1</sup><span class="frac"><span class="num">dy</span><span class="den">dx</span></span></div>
+          <p class="recipe">Differentiate every term   →   collect <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span>   →   factorise and divide</p>
+        </section>
+    <section class="card yt-card no-print"><h2>Watch the Video Lesson</h2><a class="yt-main" href="https://youtu.be/CJFbv_AeNng" target="_blank" rel="noopener">▶ Watch Full Lesson: Implicit Differentiation Explained | A Level Maths</a><div class="yt-shorts"><p class="yt-sub">60-Second Worked Example Shorts:</p><ul><li><a href="https://youtu.be/B1SfvggH10Y" target="_blank" rel="noopener">⚡ x^2 + y^2 = 25 | Implicit Differentiation Explained</a></li><li><a href="https://youtu.be/iNptH52VS5w" target="_blank" rel="noopener">⚡ x^2 + 3xy − y^2 = 9 | Implicit Differentiation A Level Maths Questions</a></li><li><a href="https://youtu.be/-7BYRJjyzUk" target="_blank" rel="noopener">⚡ e^(2y) = x^2 + y | Implicit Differentiation Tangent Line</a></li><li><a href="https://youtu.be/Ur8LWayI-1U" target="_blank" rel="noopener">⚡ Your Turn: x^3+xy+y^2 = 7 | Implicit Differentiation A Level Maths</a></li><li><a href="https://youtu.be/b7XWBTYEn98" target="_blank" rel="noopener">⚡ Find the normal to x² + 3xy - y² = 9 at (2, 1) | Implicit Differentiation | A-level Maths</a></li></ul></div></section>
+    <section class="card"><h2>The method: y is a function of x</h2><div class="m-math math"><span class="frac"><span class="num">d</span><span class="den">dx</span></span><span class="delim">(</span>y<sup>3</sup><span class="delim">)</span> = 3y<sup>2</sup><span class="frac"><span class="num">dy</span><span class="den">dx</span></span></div><p class="m-note">Chain rule: differentiate with respect to <span class="math">y</span>, then multiply by <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span></p><h3 class="m-sub">Four steps</h3><div class="m-step"><span class="m-num">1</span><span>Differentiate every term, on both sides</span></div><div class="m-step"><span class="m-num">2</span><span>Each <span class="math">y</span> term gains <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span>; use the product rule on <span class="math">xy</span></span></div><div class="m-step"><span class="m-num">3</span><span>Collect the <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span> terms on one side</span></div><div class="m-step"><span class="m-num">4</span><span>Factorise, then divide</span></div></section>
+    <section class="sec">
+      <h2>Worked Examples (6 Step-by-Step)</h2>
+      
+        <article class="ex-card">
+          <h3>Example 1</h3>
+          <p class="q">Find <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span> for the circle <span class="math">x<sup>2</sup> + y<sup>2</sup> = 25</span>, and the gradient at <span class="math">(3,4)</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">2x + 2y<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 0</div><div class="cap">Differentiate each term: <span class="math">y<sup>2</sup></span> gives <span class="math">2y<span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span>, and 25 gives 0</div></div><div class="step-row"><div class="eq math">2y<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = −2x</div><div class="cap">Subtract <span class="math">2x</span> from both sides</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = −<span class="frac"><span class="num">2x</span><span class="den">2y</span></span> = −<span class="frac"><span class="num">x</span><span class="den">y</span></span></div><div class="cap">Divide by <span class="math">2y</span>, then cancel the 2s</div></div><div class="step-row final"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = −<span class="frac"><span class="num">3</span><span class="den">4</span></span></div><div class="cap">At <span class="math">(3,4)</span>: same as the geometry</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 2</h3>
+          <p class="q">The curve <span class="math">x<sup>2</sup> + 3xy−y<sup>2</sup> = 9</span> passes through <span class="math">(2,1)</span>. Find the gradient there.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">2x + 3y + 3x<span class="frac"><span class="num">dy</span><span class="den">dx</span></span>−2y<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 0</div><div class="cap">Product rule on <span class="math">3xy</span>: <span class="math">3y + 3x<span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span></div></div><div class="step-row"><div class="eq math">(3x−2y)<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = −2x−3y</div><div class="cap">Keep the <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span> terms on the left, then factorise</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = <span class="frac"><span class="num">−2x−3y</span><span class="den">3x−2y</span></span> = <span class="frac"><span class="num">2x + 3y</span><span class="den">2y−3x</span></span></div><div class="cap">Divide; multiply top and bottom by <span class="math">−1</span> to tidy</div></div><div class="step-row final"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = <span class="frac"><span class="num">2(2) + 3(1)</span><span class="den">2(1)−3(2)</span></span> = −<span class="frac"><span class="num">7</span><span class="den">4</span></span></div><div class="cap">Substitute <span class="math">x</span> as 2 and <span class="math">y</span> as 1</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 3</h3>
+          <p class="q">Find the normal to <span class="math">x<sup>2</sup> + 3xy−y<sup>2</sup> = 9</span> at <span class="math">(2,1)</span>, with integer coefficients.</p>
+          <div class="steps"><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = −<span class="frac"><span class="num">7</span><span class="den">4</span></span></div><div class="cap">Tangent gradient at <span class="math">(2,1)</span>, from Example 2</div></div><div class="step-row"><div class="eq math">y = 1 + <span class="frac"><span class="num">4</span><span class="den">7</span></span>(x−2)</div><div class="cap">Normal gradient <span class="math"><span class="frac"><span class="num">4</span><span class="den">7</span></span></span>: flip <span class="math">−<span class="frac"><span class="num">7</span><span class="den">4</span></span></span> and change the sign</div></div><div class="step-row"><div class="eq math">7y = 7 + 4x−8</div><div class="cap">Multiply every term by 7 to clear the fraction</div></div><div class="step-row final"><div class="eq math">4x−7y−1 = 0</div><div class="cap">Everything on one side, with integer coefficients</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 4</h3>
+          <p class="q">Find the tangent to <span class="math">e<sup>2y</sup> = x<sup>2</sup> + y</span> at the point <span class="math">(1,0)</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">2e<sup>2y</sup><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 2x + <span class="frac"><span class="num">dy</span><span class="den">dx</span></span></div><div class="cap">Chain rule: <span class="math">e<sup>2y</sup></span> gives <span class="math">2e<sup>2y</sup><span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span></div></div><div class="step-row"><div class="eq math">(2e<sup>2y</sup>−1)<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 2x</div><div class="cap">Subtract <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span> from both sides, then factorise</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = <span class="frac"><span class="num">2x</span><span class="den">2e<sup>2y</sup>−1</span></span></div><div class="cap">Divide by the bracket</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = <span class="frac"><span class="num">2(1)</span><span class="den">2e<sup>0</sup>−1</span></span> = 2</div><div class="cap">At <span class="math">(1,0)</span>: <span class="math">e<sup>0</sup></span> is 1</div></div><div class="step-row"><div class="eq math">y−0 = 2(x−1)</div><div class="cap">Line through <span class="math">(1,0)</span> with gradient 2</div></div><div class="step-row final"><div class="eq math">y = 2x−2</div><div class="cap">Expand the bracket</div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 (exam-style)</h3>
+          <p class="q">Find the points on <span class="math">x<sup>2</sup> + xy + y<sup>2</sup> = 27</span> where the tangent is horizontal.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">2x + y + x<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> + 2y<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 0</div><div class="cap">Product rule on <span class="math">xy</span>: <span class="math">y + x<span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span></div></div><div class="step-row"><div class="eq math">(x + 2y)<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = −(2x + y)</div><div class="cap">Collect the <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span> terms and factorise</div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = −<span class="frac"><span class="num">2x + y</span><span class="den">x + 2y</span></span></div><div class="cap">Zero only when the top is zero: <span class="math">y</span> is <span class="math">−2x</span></div></div></div>
+        </article>
+        <article class="ex-card">
+          <h3>Example 5 (continued)</h3>
+          <p class="q">Now put <span class="math">−2x</span> in place of <span class="math">y</span>: <span class="math">x<sup>2</sup> + x(−2x) + (−2x)<sup>2</sup> = 27</span>.</p>
+          <div class="steps"><div class="step-row"><div class="eq math">x<sup>2</sup>−2x<sup>2</sup> + 4x<sup>2</sup> = 27</div><div class="cap">Expand: <span class="math">(−2x)<sup>2</sup></span> is <span class="math"> + 4x<sup>2</sup></span>, not <span class="math">−4x<sup>2</sup></span></div></div><div class="step-row"><div class="eq math">3x<sup>2</sup> = 27</div><div class="cap">Collect the <span class="math">x<sup>2</sup></span> terms</div></div><div class="step-row"><div class="eq math">x<sup>2</sup> = 9</div><div class="cap">Divide by 3</div></div><div class="step-row final"><div class="eq math">x = 3&nbsp;<span class="mtext">or</span>&nbsp;−3</div><div class="cap">So <span class="math">y</span> is <span class="math">−6</span> or 6: the points <span class="math">(3,−6)</span> and <span class="math">(−3,6)</span></div></div><div class="step-row"><div class="eq math">x + 2(−2x) = −9&nbsp;<span class="mtext">or</span>&nbsp;9</div><div class="cap">Bottom of the fraction, <span class="math">x + 2y</span>, at <span class="math">(3,−6)</span> and <span class="math">(−3,6)</span>: neither is 0</div></div></div>
+        </article>
+    </section>
+    <section class="card page-break"><h2>Common Exam Mistakes to Avoid</h2>
+            <div class="m-pair">
+              <div class="m-title">1.  Forgetting <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span> on <span class="math">y<sup>2</sup></span> in Example 5</div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">2x + y + x<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> + 2y = 0</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">2x + y + x<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> + 2y<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 0</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">2.  Skipping the product rule on <span class="math">3xy</span></div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">2x + 3x<span class="frac"><span class="num">dy</span><span class="den">dx</span></span>−2y<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 0</div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">2x + 3y + 3x<span class="frac"><span class="num">dy</span><span class="den">dx</span></span>−2y<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 0</div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">3.  Losing the chain factor in <span class="math">e<sup>2y</sup></span></div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">e<sup>2y</sup><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 2x + <span class="frac"><span class="num">dy</span><span class="den">dx</span></span></div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">2e<sup>2y</sup><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 2x + <span class="frac"><span class="num">dy</span><span class="den">dx</span></span></div></div>
+              </div>
+            </div>
+            <div class="m-pair">
+              <div class="m-title">4.  Tangent gradient used for the normal at <span class="math">(2,1)</span></div>
+              <div class="m-cols">
+                <div class="m-wrong"><span class="tag-bad">✗ Common Mistake</span><div class="math">y = −<span class="frac"><span class="num">7</span><span class="den">4</span></span>x + <span class="frac"><span class="num">9</span><span class="den">2</span></span></div></div>
+                <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">y = <span class="frac"><span class="num">4</span><span class="den">7</span></span>x−<span class="frac"><span class="num">1</span><span class="den">7</span></span></div></div>
+              </div>
+            </div></section>
+    
+        <section class="card practice-card">
+          <h2>Your Turn — Practice Question</h2>
+          <p class="q">The curve <span class="math">x<sup>3</sup> + xy + y<sup>2</sup> = 7</span> passes through <span class="math">(1,2)</span>.   (a) Find <span class="math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span></span> there.   (b) Find the equation of the tangent there.</p>
+          <details class="sol-toggle">
+            <summary>Show / Hide Step-by-Step Verified Solution</summary>
+            <div class="steps"><div class="step-row"><div class="eq math">3x<sup>2</sup> + y + x<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> + 2y<span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = 0</div><div class="cap">(a)  Differentiate; product rule on <span class="math">xy</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = −<span class="frac"><span class="num">3x<sup>2</sup> + y</span><span class="den">x + 2y</span></span></div><div class="cap">Collect, factorise, divide</div></div><div class="step-row final"><div class="eq math"><span class="frac"><span class="num">dy</span><span class="den">dx</span></span> = −<span class="frac"><span class="num">3 + 2</span><span class="den">1 + 4</span></span> = −1</div><div class="cap">At <span class="math">(1,2)</span></div></div><div class="step-row"><div class="eq math">y−2 = −(x−1)</div><div class="cap">(b)  Line through <span class="math">(1,2)</span> with gradient <span class="math">−1</span></div></div><div class="step-row final"><div class="eq math">y = 3−x</div><div class="cap">Rearrange</div></div></div>
+          </details>
+        </section>
+    <nav class="pager no-print"><a href="../index.html">← All 25 Topics</a> <a href="tangents-and-normals.html">← Tangents and Normals</a> <a href="integration-by-substitution.html">Integration by Substitution →</a></nav>
+    
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Companion printable revision notes for <strong>A-Level Maths, Step by Step</strong> · All worked examples verified symbolically with SymPy · Free for students and teachers to print.</p>
+  </div>
+</footer>
+</body>
+</html>
