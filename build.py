@@ -376,8 +376,8 @@ def render_topic_page(slug, data, strand, yt_info, prev_item, next_item):
     title_scene = next((s for s in scenes if s.get('layout') == 'title'), {})
     subtitle = title_scene.get('subtitle', 'A-level Maths')
     boards = [s for s in scenes if s.get('layout') == 'board']
-    workings = [s for s in scenes if s.get('layout') == 'working' and s.get('id') != 'practice']
-    practice = next((s for s in scenes if s.get('layout') == 'working' and s.get('id') == 'practice'), None)
+    workings = [s for s in scenes if s.get('layout') == 'working' and not str(s.get('id', '')).startswith('practice')]
+    practices = [s for s in scenes if s.get('layout') == 'working' and str(s.get('id', '')).startswith('practice')]
     mistakes = next((s for s in scenes if s.get('layout') == 'mistakes'), None)
     end_scene = next((s for s in scenes if s.get('layout') == 'end'), {})
 
@@ -451,25 +451,31 @@ def render_topic_page(slug, data, strand, yt_info, prev_item, next_item):
             </div>''')
         mistake_html = f'<section class="card page-break"><h2>Common Exam Mistakes to Avoid</h2>{"".join(m_cards)}</section>'
 
-    # 5. Your Turn practice question (interactive toggle)
+    # 5. Your Turn practice question(s) (interactive toggle)
     practice_html = ''
-    if practice:
-        pq = render_inline(practice.get('question', ''))
-        p_rows = []
-        for ln in practice.get('lines', []):
-            eq = format_working_line(ln)
-            cap = render_inline(ln.get('caption') or '')
-            cls = 'step-row final' if ln.get('final') else 'step-row'
-            p_rows.append(f'<div class="{cls}"><div class="eq math">{eq}</div><div class="cap">{cap}</div></div>')
-        practice_html = f'''
-        <section class="card practice-card">
-          <h2>Your Turn — Practice Question</h2>
-          <p class="q">{pq}</p>
-          <details class="sol-toggle">
-            <summary>Show / Hide Step-by-Step Verified Solution</summary>
-            <div class="steps">{"".join(p_rows)}</div>
-          </details>
-        </section>'''
+    if practices:
+        p_blocks = []
+        for idx_p, pr in enumerate(practices):
+            plbl = pr.get('label') or (f'Practice {idx_p + 1}' if len(practices) > 1 else 'Your Turn')
+            pq = render_inline(pr.get('question', ''))
+            p_rows = []
+            for ln in pr.get('lines', []):
+                eq = format_working_line(ln)
+                cap = render_inline(ln.get('caption') or '')
+                cls = 'step-row final' if ln.get('final') else 'step-row'
+                p_rows.append(f'<div class="{cls}"><div class="eq math">{eq}</div><div class="cap">{cap}</div></div>')
+            heading_sub = f'<h3>{html.escape(plbl)}</h3>' if len(practices) > 1 else ''
+            p_blocks.append(f'''
+            <div class="p-item">
+              {heading_sub}
+              <p class="q">{pq}</p>
+              <details class="sol-toggle">
+                <summary>Show / Hide Step-by-Step Verified Solution</summary>
+                <div class="steps">{"".join(p_rows)}</div>
+              </details>
+            </div>''')
+        title_p = f'Your Turn — Practice Questions ({len(practices)})' if len(practices) > 1 else 'Your Turn — Practice Question'
+        practice_html = f'<section class="card practice-card"><h2>{title_p}</h2>{"".join(p_blocks)}</section>'
 
     # 6. Companion YouTube Videos
     yt_html = ''
@@ -581,7 +587,7 @@ def render_formulas_page(ordered_topics, lessons):
 
 def render_index(ordered_topics, lessons, yt_map):
     total_examples = sum(
-        sum(1 for s in lessons[slug]['scenes'] if s.get('layout') == 'working' and s.get('id') != 'practice')
+        sum(1 for s in lessons[slug]['scenes'] if s.get('layout') == 'working' and not str(s.get('id', '')).startswith('practice'))
         for slug, _ in ordered_topics
     )
     total_videos = sum(
@@ -599,7 +605,7 @@ def render_index(ordered_topics, lessons, yt_map):
             t = d['meta']['title']
             ts = next((s for s in d['scenes'] if s.get('layout') == 'title'), {})
             end = next((s for s in d['scenes'] if s.get('layout') == 'end'), {})
-            n_ex = sum(1 for s in d['scenes'] if s.get('layout') == 'working' and s.get('id') != 'practice')
+            n_ex = sum(1 for s in d['scenes'] if s.get('layout') == 'working' and not str(s.get('id', '')).startswith('practice'))
             yt = yt_map.get(slug)
             vcount = (1 if yt and yt.get('long') else 0) + (len(yt['shorts']) if yt else 0)
             vbadge = f'<span class="v-badge">▶ {vcount} video{"s" if vcount != 1 else ""}</span>' if vcount else ''

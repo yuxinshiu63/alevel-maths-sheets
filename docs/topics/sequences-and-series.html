@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sequences and Series: Why the Sum Formulae Work – A-Level Maths Printable Cheat Sheet</title>
-<meta name="description" content="Printable A-Level Maths revision notes for Sequences and Series: Why the Sum Formulae Work: key formulas, 9 SymPy-verified worked examples, common exam mistakes, and practice question.">
+<meta name="description" content="Printable A-Level Maths revision notes for Sequences and Series: Why the Sum Formulae Work: key formulas, 7 SymPy-verified worked examples, common exam mistakes, and practice question.">
 <link rel="canonical" href="https://yuxinshiu63.github.io/alevel-maths-sheets/topics/sequences-and-series.html">
 <link rel="stylesheet" href="../style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Sequences and Series: Why the Sum Formulae Work – A-Level Maths Cheat Sheet", "educationalLevel": "A-Level", "learningResourceType": "Study Guide", "description": "Printable A-Level Maths revision sheet for Sequences and Series: Why the Sum Formulae Work: key formulas, 9 worked examples, common exam mistakes, and practice question.", "isAccessibleForFree": true}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Sequences and Series: Why the Sum Formulae Work – A-Level Maths Cheat Sheet", "educationalLevel": "A-Level", "learningResourceType": "Study Guide", "description": "Printable A-Level Maths revision sheet for Sequences and Series: Why the Sum Formulae Work: key formulas, 7 worked examples, common exam mistakes, and practice question.", "isAccessibleForFree": true}</script>
 </head>
 <body>
 <header class="hdr no-print">
@@ -39,7 +39,7 @@
     
     <section class="card"><h2>The formulae, and one condition</h2><h3 class="m-sub">Arithmetic, add <span class="math">d</span>: <span class="math">u<sub>n</sub> = a + (n−1)d</span></h3><div class="m-math math">S<sub>n</sub> = <span class="frac"><span class="num">n</span><span class="den">2</span></span>(2a + (n−1)d) = <span class="frac"><span class="num">n</span><span class="den">2</span></span>(a + l)</div><h3 class="m-sub">Geometric, multiply by <span class="math">r</span>: <span class="math">u<sub>n</sub> = ar<sup>n−1</sup></span></h3><div class="m-math math">S<sub>n</sub> = <span class="frac"><span class="num">a(1−r<sup>n</sup>)</span><span class="den">1−r</span></span> = <span class="frac"><span class="num">a(r<sup>n</sup>−1)</span><span class="den">r−1</span></span></div><div class="m-math math">S<sub>∞</sub> = <span class="frac"><span class="num">a</span><span class="den">1−r</span></span></div><p class="m-note"><span class="math">S<sub>∞</sub></span> only when <span class="math">|r| &lt; 1</span>. Before substituting, write down <span class="math">a</span>, <span class="math">d</span> or <span class="math">r</span>, and <span class="math">n</span>.</p></section>
     <section class="sec">
-      <h2>Worked Examples (9 Step-by-Step)</h2>
+      <h2>Worked Examples (7 Step-by-Step)</h2>
       
         <article class="ex-card">
           <h3>Example 1 <span class="ex-sub">— nth term and sum</span></h3>
@@ -76,16 +76,6 @@
           <p class="q">A mine produces 60,000 tonnes in year 1, then 15% less each year. (a) Find the total for years 1 to 12, to the nearest tonne. (b) Show that the total never reaches 400,000 tonnes. (c) In which year does the total first exceed 390,000 tonnes?</p>
           <div class="steps"><div class="step-row"><div class="eq math">400&thinsp;000(1−0.85<sup>n</sup>) &gt; 390&thinsp;000</div><div class="cap">(c) The total is above 390,000</div></div><div class="step-row"><div class="eq math">1−0.85<sup>n</sup> &gt; 0.975</div><div class="cap">Divide by 400,000</div></div><div class="step-row"><div class="eq math">0.85<sup>n</sup> &lt; 0.025</div><div class="cap">Rearrange: the power on its own</div></div><div class="step-row"><div class="eq math">n<span class="op">ln</span> 0.85 &lt; <span class="op">ln</span> 0.025</div><div class="cap">Take logs: <span class="math"><span class="op">ln</span>(0.85<sup>n</sup>) = n<span class="op">ln</span> 0.85</span></div></div><div class="step-row"><div class="eq math">n &gt; <span class="frac"><span class="num"><span class="op">ln</span> 0.025</span><span class="den"><span class="op">ln</span> 0.85</span></span> ≈  22.70</div><div class="cap">Divide by <span class="math"><span class="op">ln</span> 0.85 &lt; 0</span>: the sign flips</div></div><div class="step-row final"><div class="eq math">n = 23</div><div class="cap">The first whole year after 22.70</div></div><div class="step-row"><div class="eq math">S<sub>22</sub> ≈  388&thinsp;798 &lt; 390&thinsp;000</div><div class="cap">Check: year 22 is still below</div></div><div class="step-row"><div class="eq math">S<sub>23</sub> ≈  390&thinsp;479 &gt; 390&thinsp;000</div><div class="cap">Year 23 is above, so the answer is year 23</div></div></div>
         </article>
-        <article class="ex-card">
-          <h3>Your turn (1)</h3>
-          <p class="q">Evaluate <span class="math"><span class="limop"><span class="bigop">∑</span><span class="limstack"><span class="lsup">10</span><span class="lsub">r = 1</span></span></span>3 ×  2<sup>r−1</sup></span>.</p>
-          <div class="steps"><div class="step-row"><div class="eq math"><span class="limop"><span class="bigop">∑</span><span class="limstack"><span class="lsup">10</span><span class="lsub">r = 1</span></span></span>3 ×  2<sup>r−1</sup> = 3 + 6 + 12 + … + 1536</div><div class="cap">Geometric: first term <span class="math">3</span>, ratio <span class="math">2</span></div></div><div class="step-row"><div class="eq math">S<sub>10</sub> = <span class="frac"><span class="num">3(2<sup>10</sup>−1)</span><span class="den">2−1</span></span></div><div class="cap">Ratio above 1: use <span class="math"><span class="frac"><span class="num">a(r<sup>n</sup>−1)</span><span class="den">r−1</span></span></span></div></div><div class="step-row final"><div class="eq math">S<sub>10</sub> = 3 ×  1023 = 3069</div><div class="cap"><span class="math">2<sup>10</sup> = 1024</span></div></div></div>
-        </article>
-        <article class="ex-card">
-          <h3>Your turn (2)</h3>
-          <p class="q">An arithmetic series has first term 50 and common difference <span class="math">−3</span>. Find the smallest <span class="math">n</span> for which <span class="math">S<sub>n</sub> &lt; 0</span>.</p>
-          <div class="steps"><div class="step-row"><div class="eq math"><span class="frac"><span class="num">n</span><span class="den">2</span></span>(100−3(n−1)) &lt; 0</div><div class="cap"><span class="math">S<sub>n</sub></span> with <span class="math">a = 50</span>, <span class="math">d = −3</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">n</span><span class="den">2</span></span>(103−3n) &lt; 0</div><div class="cap">Tidy the bracket</div></div><div class="step-row"><div class="eq math">103−3n &lt; 0</div><div class="cap"><span class="math">n &gt; 0</span>, so dividing by <span class="math"><span class="frac"><span class="num">n</span><span class="den">2</span></span></span> keeps the sign</div></div><div class="step-row"><div class="eq math">n &gt; <span class="frac"><span class="num">103</span><span class="den">3</span></span> ≈  34.33</div><div class="cap">Solve for <span class="math">n</span></div></div><div class="step-row final"><div class="eq math">n = 35</div><div class="cap">The smallest whole number above 34.33</div></div><div class="step-row"><div class="eq math">S<sub>35</sub> = −35 &lt; 0</div><div class="cap">Check: <span class="math">S<sub>34</sub> = 17 &gt; 0</span></div></div></div>
-        </article>
     </section>
     <section class="card page-break"><h2>Common Exam Mistakes to Avoid</h2>
             <div class="m-pair">
@@ -116,7 +106,23 @@
                 <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math">0.85<sup>n</sup> &lt; 0.025 ⇒  n &gt; <span class="frac"><span class="num"><span class="op">ln</span> 0.025</span><span class="den"><span class="op">ln</span> 0.85</span></span></div><div class="mnote">dividing by a negative turns <span class="math"> &lt; </span> into <span class="math"> &gt; </span></div></div>
               </div>
             </div></section>
-    
+    <section class="card practice-card"><h2>Your Turn — Practice Questions (2)</h2>
+            <div class="p-item">
+              <h3>Your turn (1)</h3>
+              <p class="q">Evaluate <span class="math"><span class="limop"><span class="bigop">∑</span><span class="limstack"><span class="lsup">10</span><span class="lsub">r = 1</span></span></span>3 ×  2<sup>r−1</sup></span>.</p>
+              <details class="sol-toggle">
+                <summary>Show / Hide Step-by-Step Verified Solution</summary>
+                <div class="steps"><div class="step-row"><div class="eq math"><span class="limop"><span class="bigop">∑</span><span class="limstack"><span class="lsup">10</span><span class="lsub">r = 1</span></span></span>3 ×  2<sup>r−1</sup> = 3 + 6 + 12 + … + 1536</div><div class="cap">Geometric: first term <span class="math">3</span>, ratio <span class="math">2</span></div></div><div class="step-row"><div class="eq math">S<sub>10</sub> = <span class="frac"><span class="num">3(2<sup>10</sup>−1)</span><span class="den">2−1</span></span></div><div class="cap">Ratio above 1: use <span class="math"><span class="frac"><span class="num">a(r<sup>n</sup>−1)</span><span class="den">r−1</span></span></span></div></div><div class="step-row final"><div class="eq math">S<sub>10</sub> = 3 ×  1023 = 3069</div><div class="cap"><span class="math">2<sup>10</sup> = 1024</span></div></div></div>
+              </details>
+            </div>
+            <div class="p-item">
+              <h3>Your turn (2)</h3>
+              <p class="q">An arithmetic series has first term 50 and common difference <span class="math">−3</span>. Find the smallest <span class="math">n</span> for which <span class="math">S<sub>n</sub> &lt; 0</span>.</p>
+              <details class="sol-toggle">
+                <summary>Show / Hide Step-by-Step Verified Solution</summary>
+                <div class="steps"><div class="step-row"><div class="eq math"><span class="frac"><span class="num">n</span><span class="den">2</span></span>(100−3(n−1)) &lt; 0</div><div class="cap"><span class="math">S<sub>n</sub></span> with <span class="math">a = 50</span>, <span class="math">d = −3</span></div></div><div class="step-row"><div class="eq math"><span class="frac"><span class="num">n</span><span class="den">2</span></span>(103−3n) &lt; 0</div><div class="cap">Tidy the bracket</div></div><div class="step-row"><div class="eq math">103−3n &lt; 0</div><div class="cap"><span class="math">n &gt; 0</span>, so dividing by <span class="math"><span class="frac"><span class="num">n</span><span class="den">2</span></span></span> keeps the sign</div></div><div class="step-row"><div class="eq math">n &gt; <span class="frac"><span class="num">103</span><span class="den">3</span></span> ≈  34.33</div><div class="cap">Solve for <span class="math">n</span></div></div><div class="step-row final"><div class="eq math">n = 35</div><div class="cap">The smallest whole number above 34.33</div></div><div class="step-row"><div class="eq math">S<sub>35</sub> = −35 &lt; 0</div><div class="cap">Check: <span class="math">S<sub>34</sub> = 17 &gt; 0</span></div></div></div>
+              </details>
+            </div></section>
     <nav class="pager no-print"><a href="../index.html">← All 25 Topics</a> <a href="binomial-expansion.html">← Binomial Expansion</a> <a href="circles.html">Circles →</a></nav>
     
 </main>

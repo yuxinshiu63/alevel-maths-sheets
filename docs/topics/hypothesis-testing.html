@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hypothesis Testing with the Binomial Distribution – A-Level Maths Printable Cheat Sheet</title>
-<meta name="description" content="Printable A-Level Maths revision notes for Hypothesis Testing with the Binomial Distribution: key formulas, 8 SymPy-verified worked examples, common exam mistakes, and practice question.">
+<meta name="description" content="Printable A-Level Maths revision notes for Hypothesis Testing with the Binomial Distribution: key formulas, 6 SymPy-verified worked examples, common exam mistakes, and practice question.">
 <link rel="canonical" href="https://yuxinshiu63.github.io/alevel-maths-sheets/topics/hypothesis-testing.html">
 <link rel="stylesheet" href="../style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Hypothesis Testing with the Binomial Distribution – A-Level Maths Cheat Sheet", "educationalLevel": "A-Level", "learningResourceType": "Study Guide", "description": "Printable A-Level Maths revision sheet for Hypothesis Testing with the Binomial Distribution: key formulas, 8 worked examples, common exam mistakes, and practice question.", "isAccessibleForFree": true}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Hypothesis Testing with the Binomial Distribution – A-Level Maths Cheat Sheet", "educationalLevel": "A-Level", "learningResourceType": "Study Guide", "description": "Printable A-Level Maths revision sheet for Hypothesis Testing with the Binomial Distribution: key formulas, 6 worked examples, common exam mistakes, and practice question.", "isAccessibleForFree": true}</script>
 </head>
 <body>
 <header class="hdr no-print">
@@ -39,7 +39,7 @@
     
     <section class="card"><h2>A binomial test in six steps</h2><div class="m-step"><span class="m-num">1</span><span>Define <span class="math">p</span>: the proportion in the whole population</span></div><div class="m-step"><span class="m-num">2</span><span>Write <span class="math">H<sub>0</sub></span> and <span class="math">H<sub>1</sub></span> using <span class="math">p</span>; <span class="math">H<sub>1</sub></span> fixes the tail</span></div><div class="m-step"><span class="m-num">3</span><span>State the distribution of <span class="math">X</span> if <span class="math">H<sub>0</sub></span> is true</span></div><div class="m-step"><span class="m-num">4</span><span>Find the p-value, or the critical region</span></div><div class="m-step"><span class="m-num">5</span><span>Compare with the significance level (half of it per tail if two-tailed)</span></div><div class="m-step"><span class="m-num">6</span><span>Conclude in context: evidence, never proof</span></div><div class="m-math math">P(X ≥  x) = 1−P(X ≤  x−1)</div></section>
     <section class="sec">
-      <h2>Worked Examples (8 Step-by-Step)</h2>
+      <h2>Worked Examples (6 Step-by-Step)</h2>
       
         <article class="ex-card">
           <h3>Example 1 <span class="ex-sub">— upper tail with a p-value</span></h3>
@@ -71,16 +71,6 @@
           <p class="q">(b) State the actual significance level. (c) In the sample, 5 adults hold a bus pass. Complete the test.</p>
           <div class="steps"><div class="step-row"><div class="eq math">P(X ≤  6) + P(X ≥  18) ≈  0.0384 = 3.84%</div><div class="cap">(b) Actual significance level: both tails</div></div><div class="step-row"><div class="eq math">5 ≤  6</div><div class="cap">(c) The observed 5 is in the critical region</div></div><div class="step-row final"><div class="eq math"><span class="mtext">Reject </span>H<sub>0</sub></div><div class="cap">Evidence at the 5% level that the proportion with a pass has changed</div></div></div>
         </article>
-        <article class="ex-card">
-          <h3>Your turn (1)</h3>
-          <p class="q">At a gym, 35% of members cycle there. Using a random sample of 25 members, find the critical region for a 5% test of whether this proportion has fallen.</p>
-          <div class="steps"><div class="step-row"><div class="eq math">H<sub>0</sub>:&nbsp;p = 0.35</div><div class="cap"><span class="math">p</span>: proportion of all members who cycle</div></div><div class="step-row"><div class="eq math">H<sub>1</sub>:&nbsp;p &lt; 0.35</div><div class="cap">A fall: lower tail</div></div><div class="step-row"><div class="eq math">X ∼  B(25,&nbsp;0.35)</div><div class="cap">Under <span class="math">H<sub>0</sub></span></div></div><div class="step-row"><div class="eq math">P(X ≤  4) ≈  0.0320</div><div class="cap"><span class="math">0.0320 &lt; 0.05</span>: 4 is in the region</div></div><div class="step-row"><div class="eq math">P(X ≤  5) ≈  0.0826</div><div class="cap"><span class="math">0.0826 &gt; 0.05</span>: 5 is not</div></div><div class="step-row final"><div class="eq math"><span class="mtext">CR: </span>X ≤  4</div><div class="cap">Critical region</div></div></div>
-        </article>
-        <article class="ex-card">
-          <h3>Your turn (2)</h3>
-          <p class="q">A spinner should land on red with probability 0.2. In 15 spins it lands on red 7 times. Test, at the 1% level, whether it lands on red more often than it should.</p>
-          <div class="steps"><div class="step-row"><div class="eq math">H<sub>0</sub>:&nbsp;p = 0.2</div><div class="cap"><span class="math">p</span>: probability that the spinner lands on red</div></div><div class="step-row"><div class="eq math">H<sub>1</sub>:&nbsp;p &gt; 0.2</div><div class="cap">More often: upper tail</div></div><div class="step-row"><div class="eq math">X ∼  B(15,&nbsp;0.2)</div><div class="cap">Under <span class="math">H<sub>0</sub></span></div></div><div class="step-row"><div class="eq math">P(X ≥  7) = 1−P(X ≤  6) ≈  0.0181</div><div class="cap">The p-value</div></div><div class="step-row"><div class="eq math">0.0181 &gt; 0.01</div><div class="cap">Compare with 1%</div></div><div class="step-row final"><div class="eq math"><span class="mtext">Do not reject </span>H<sub>0</sub></div><div class="cap">Not enough evidence at the 1% level that red comes up more often</div></div></div>
-        </article>
     </section>
     <section class="card page-break"><h2>Common Exam Mistakes to Avoid</h2>
             <div class="m-pair">
@@ -111,7 +101,23 @@
                 <div class="m-right"><span class="tag-ok">✓ Correct Method</span><div class="math"><span class="mtext">Not enough evidence to reject </span>H<sub>0</sub></div><div class="mnote">as in Example 2</div></div>
               </div>
             </div></section>
-    
+    <section class="card practice-card"><h2>Your Turn — Practice Questions (2)</h2>
+            <div class="p-item">
+              <h3>Your turn (1)</h3>
+              <p class="q">At a gym, 35% of members cycle there. Using a random sample of 25 members, find the critical region for a 5% test of whether this proportion has fallen.</p>
+              <details class="sol-toggle">
+                <summary>Show / Hide Step-by-Step Verified Solution</summary>
+                <div class="steps"><div class="step-row"><div class="eq math">H<sub>0</sub>:&nbsp;p = 0.35</div><div class="cap"><span class="math">p</span>: proportion of all members who cycle</div></div><div class="step-row"><div class="eq math">H<sub>1</sub>:&nbsp;p &lt; 0.35</div><div class="cap">A fall: lower tail</div></div><div class="step-row"><div class="eq math">X ∼  B(25,&nbsp;0.35)</div><div class="cap">Under <span class="math">H<sub>0</sub></span></div></div><div class="step-row"><div class="eq math">P(X ≤  4) ≈  0.0320</div><div class="cap"><span class="math">0.0320 &lt; 0.05</span>: 4 is in the region</div></div><div class="step-row"><div class="eq math">P(X ≤  5) ≈  0.0826</div><div class="cap"><span class="math">0.0826 &gt; 0.05</span>: 5 is not</div></div><div class="step-row final"><div class="eq math"><span class="mtext">CR: </span>X ≤  4</div><div class="cap">Critical region</div></div></div>
+              </details>
+            </div>
+            <div class="p-item">
+              <h3>Your turn (2)</h3>
+              <p class="q">A spinner should land on red with probability 0.2. In 15 spins it lands on red 7 times. Test, at the 1% level, whether it lands on red more often than it should.</p>
+              <details class="sol-toggle">
+                <summary>Show / Hide Step-by-Step Verified Solution</summary>
+                <div class="steps"><div class="step-row"><div class="eq math">H<sub>0</sub>:&nbsp;p = 0.2</div><div class="cap"><span class="math">p</span>: probability that the spinner lands on red</div></div><div class="step-row"><div class="eq math">H<sub>1</sub>:&nbsp;p &gt; 0.2</div><div class="cap">More often: upper tail</div></div><div class="step-row"><div class="eq math">X ∼  B(15,&nbsp;0.2)</div><div class="cap">Under <span class="math">H<sub>0</sub></span></div></div><div class="step-row"><div class="eq math">P(X ≥  7) = 1−P(X ≤  6) ≈  0.0181</div><div class="cap">The p-value</div></div><div class="step-row"><div class="eq math">0.0181 &gt; 0.01</div><div class="cap">Compare with 1%</div></div><div class="step-row final"><div class="eq math"><span class="mtext">Do not reject </span>H<sub>0</sub></div><div class="cap">Not enough evidence at the 1% level that red comes up more often</div></div></div>
+              </details>
+            </div></section>
     <nav class="pager no-print"><a href="../index.html">← All 25 Topics</a> <a href="binomial-distribution.html">← The Binomial Distribution</a> <a href="suvat-equations.html">SUVAT Equations →</a></nav>
     
 </main>
