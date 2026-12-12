@@ -16,6 +16,7 @@ EDU_LESSONS = Path('/Users/anshuman/edu-demo/lessons')
 EDU_PKGS = Path('/Users/anshuman/edu-demo/tmp/upload/pkgs')
 SITE_URL = 'https://yuxinshiu63.github.io/alevel-maths-sheets'
 SITE_TITLE = 'A-Level Maths Cheat Sheets'
+INDEXNOW_KEY = '7c4e9f2a81d64b35a0f29e6d1c84b3a7'
 
 SKIP_FILES = {'thumbs.json', 'first-principles.json'}
 
@@ -341,6 +342,11 @@ def layout_shell(title, desc, canonical, body_html, depth=0, extra_ld=None):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
+<meta property="og:title" content="{html.escape(title)}">
+<meta property="og:description" content="{html.escape(desc)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{canonical}">
+<meta name="twitter:card" content="summary">
 <link rel="canonical" href="{canonical}">
 <link rel="stylesheet" href="{prefix}style.css">
 {ld}
@@ -803,6 +809,7 @@ def main():
     (DOCS / 'formulas.html').write_text(render_formulas_page(ordered, lessons), encoding='utf-8')
     (DOCS / 'index.html').write_text(render_index(ordered, lessons, yt_map), encoding='utf-8')
     (DOCS / 'style.css').write_text(CSS, encoding='utf-8')
+    (DOCS / f'{INDEXNOW_KEY}.txt').write_text(INDEXNOW_KEY + '\n', encoding='utf-8')
     (DOCS / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n', encoding='utf-8')
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
